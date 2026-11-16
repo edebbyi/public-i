@@ -1,0 +1,238 @@
+{
+  "city": {
+    "name": "Detroit",
+    "state": "MI",
+    "display_name": "Detroit, MI"
+  },
+  "_bodies_comment": "Public bodies whose agendas you audit. Put each body's PDFs in data/<city>/records/<body id>/. Files directly in records/ count as the first body.",
+  "bodies": [
+    {
+      "id": "city-council",
+      "label": {
+        "en": "Detroit City Council",
+        "es": "Concejo Municipal de Detroit",
+        "ar": "مجلس مدينة ديترويت"
+      }
+    },
+    {
+      "id": "bopc",
+      "label": {
+        "en": "Board of Police Commissioners",
+        "es": "Junta de Comisionados de Policía",
+        "ar": "مجلس مفوضي الشرطة"
+      }
+    }
+  ],
+  "_bbox_comment": "[south, west, north, east]. Deliberately a bit wider than city limits: cameras just over the line (Westland, Dearborn Heights, Wayne) still read your plates.",
+  "bbox": [
+    42.255,
+    -83.288,
+    42.451,
+    -82.91
+  ],
+  "_languages_comment": "First language is the default. Supported UI/card languages: en, es, ht (Haitian Creole), ar (Arabic, right-to-left).",
+  "languages": [
+    "en",
+    "es",
+    "ar"
+  ],
+  "site_url": "",
+  "llm": {
+    "backend": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:3b-instruct",
+    "temperature": 0,
+    "num_ctx": 8192,
+    "timeout_s": 300
+  },
+  "_landmarks_comment": "kind=point counts cameras within radius_m of the place; kind=corridor counts cameras within radius_m of the street line. 'osm' tells fetch_cameras.py how to find the geometry; 'fallback' [lat, lon] is used if OSM lookup fails. Verify every fallback before going live.",
+  "landmarks": [
+    {
+      "id": "w-vernor",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "West Vernor Highway"
+      },
+      "fallback": null,
+      "label": {
+        "en": "W. Vernor Hwy (Southwest)",
+        "es": "W. Vernor Hwy (Suroeste)",
+        "ar": "شارع ويست فيرنور (الجنوب الغربي)"
+      }
+    },
+    {
+      "id": "michigan-ave",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Michigan Avenue"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Michigan Ave corridor",
+        "es": "Corredor de Michigan Ave",
+        "ar": "ممر شارع ميشيغان"
+      }
+    },
+    {
+      "id": "w-warren",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "West Warren Avenue"
+      },
+      "fallback": null,
+      "label": {
+        "en": "W. Warren Ave corridor",
+        "es": "Corredor de W. Warren Ave",
+        "ar": "ممر شارع ويست وارن"
+      }
+    },
+    {
+      "id": "woodward",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Woodward Avenue"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Woodward Ave corridor",
+        "es": "Corredor de Woodward Ave",
+        "ar": "ممر شارع وودوارد"
+      }
+    },
+    {
+      "id": "cayman",
+      "kind": "point",
+      "radius_m": 800,
+      "osm": {
+        "tag": [
+          "amenity",
+          "townhall"
+        ],
+        "name_contains": "Coleman"
+      },
+      "fallback": null,
+      "label": {
+        "en": "City Hall (CAYMC)",
+        "es": "Ayuntamiento (CAYMC)",
+        "ar": "مبنى البلدية (CAYMC)"
+      }
+    }
+  ],
+  "_call_targets_comment": "Public office numbers only. Leave phone empty until verified; the site hides the dial button for empty numbers.",
+  "call_targets": [
+    {
+      "label": {
+        "en": "City Council (public comment)",
+        "es": "Concejo Municipal (comentario público)",
+        "ar": "مجلس المدينة (التعليق العام)"
+      },
+      "phone": ""
+    },
+    {
+      "label": {
+        "en": "Board of Police Commissioners",
+        "es": "Junta de Comisionados de Policía",
+        "ar": "مجلس مفوضي الشرطة"
+      },
+      "phone": ""
+    }
+  ],
+  "call_script": {
+    "en": "Hi, I live in {city}. I'm calling about license plate reader cameras. Please publish the full list of agencies that can search Detroit's camera data, prohibit any search connected to immigration enforcement in writing, require a case number for every search, and hold a public hearing before any new or renewed contract. Thank you.",
+    "es": "Hola, vivo en {city}. Llamo por las cámaras lectoras de placas. Por favor publiquen la lista completa de agencias que pueden buscar en los datos de las cámaras de Detroit, prohíban por escrito cualquier búsqueda relacionada con el control migratorio, exijan un número de caso para cada búsqueda y hagan una audiencia pública antes de cualquier contrato nuevo o renovado. Gracias.",
+    "ar": "مرحباً، أنا أسكن في {city}. أتصل بخصوص كاميرات قراءة لوحات السيارات. أرجو نشر القائمة الكاملة للجهات التي تستطيع البحث في بيانات كاميرات ديترويت، ومنع أي بحث مرتبط بإنفاذ قوانين الهجرة كتابياً، واشتراط رقم قضية لكل عملية بحث، وعقد جلسة استماع علنية قبل أي عقد جديد أو تجديد. شكراً."
+  },
+  "external_map_url": "https://deflock.me/map",
+  "alert_window_days": 21,
+  "_partners_comment": "Groups running this pilot, shown in the site footer. Only list a group once it has agreed to be named publicly.",
+  "partners": [],
+  "_watch_comment": "Policy items you track by hand (no scraping). An item only appears on the public site once verified=true and 'checked' is today's date of your last check.",
+  "watch": [
+    {
+      "id": "council-alpr-report",
+      "verified": false,
+      "checked": "2026-11-15",
+      "_verify_note": "FRAMING CHECK NEEDED: Status says 'department policy bars use for immigration enforcement.' Verify whether this is (a) a written DPD policy, (b) a city ordinance, or (c) an informal statement. The distinction matters — a policy can be changed without a vote; an ordinance requires council action. Update status text to reflect the correct framing before setting verified:true.",
+      "label": {
+        "en": "Council request for a report on how plate-reader data is used and shared",
+        "es": "Solicitud del concejo de un informe sobre cómo se usan y comparten los datos de las cámaras",
+        "ar": "طلب المجلس تقريراً عن كيفية استخدام بيانات الكاميرات ومشاركتها"
+      },
+      "status": {
+        "en": "Council members requested the report in early 2026. Police say they do not share data with ICE; department policy bars use for immigration enforcement. NOTE: Verify whether this is a written DPD policy or a city ordinance — framing needs confirmation before publishing.",
+        "es": "Miembros del concejo pidieron el informe a principios de 2026. La policía dice que no comparte datos con ICE; su política prohíbe usarlos para control migratorio. NOTA: Verificar si es una política escrita del DPD o una ordenanza municipal.",
+        "ar": "طلب أعضاء المجلس التقرير مطلع 2026. تقول الشرطة إنها لا تشارك البيانات مع ICE، وتمنع سياسة القسم استخدامها لإنفاذ قوانين الهجرة. ملاحظة: تحقق مما إذا كانت هذه سياسة مكتوبة للشرطة أم مرسوماً بلدياً."
+      },
+      "source_name": "Bridge Michigan",
+      "source_url": "https://civicmedia.us/news/2026/02/02/michigan-license-plate-cameras-face-backlash-big-help-or-big-brother"
+    },
+    {
+      "id": "tlaib-federal-funding-bill",
+      "verified": false,
+      "checked": "2026-11-15",
+      "label": {
+        "en": "Federal bill to bar federal funding for Flock-style surveillance",
+        "es": "Proyecto de ley federal para prohibir fondos federales para vigilancia tipo Flock",
+        "ar": "مشروع قانون فيدرالي لمنع التمويل الفيدرالي لمراقبة على غرار Flock"
+      },
+      "status": {
+        "en": "Introduced by Rep. Rashida Tlaib on Oct 14, 2026.",
+        "es": "Presentado por la representante Rashida Tlaib el 14 de octubre de 2026.",
+        "ar": "قدّمته النائبة رشيدة طليب في 14 أكتوبر 2026."
+      },
+      "source_name": "Michigan Advance",
+      "source_url": "https://www.newsfromthestates.com/node/432712"
+    }
+  ],
+  "_glossary_comment": "Community-approved wording, added by native speakers in each chapter. Every translation the model writes must use these terms. Example: \"license plate reader\": \"<your chapter's word>\"",
+  "glossary": {
+    "_glossary_instructions": "Add native-speaker-approved translations here. Each entry: \"english term\": {\"translation\": \"...\", \"_needs_review\": true/false, \"note\": \"optional context\"}. Set _needs_review to false once a native speaker approves.",
+    "es": {
+      "license plate reader": {"translation": "lector de placas de matrícula", "_needs_review": true, "note": "also seen as 'cámara lectora de placas'; confirm preferred term with Southwest Detroit chapter"},
+      "ALPR": {"translation": "ALPR (lector automático de matrículas)", "_needs_review": true, "note": "keep acronym + parenthetical on first use"},
+      "Flock Safety": {"translation": "Flock Safety", "_needs_review": false, "note": "proper noun — do not translate"},
+      "surveillance": {"translation": "vigilancia", "_needs_review": true, "note": ""},
+      "data sharing agreement": {"translation": "acuerdo de intercambio de datos", "_needs_review": true, "note": ""},
+      "search log": {"translation": "registro de búsquedas", "_needs_review": true, "note": ""},
+      "immigrant community": {"translation": "comunidad inmigrante", "_needs_review": true, "note": ""},
+      "immigration enforcement": {"translation": "aplicación de las leyes de inmigración", "_needs_review": true, "note": "some chapters prefer 'control migratorio'"},
+      "camera network": {"translation": "red de cámaras", "_needs_review": true, "note": ""},
+      "public hearing": {"translation": "audiencia pública", "_needs_review": true, "note": ""}
+    },
+    "ar": {
+      "license plate reader": {"translation": "كاميرا قراءة لوحات السيارات", "_needs_review": true, "note": "confirm with Arabic-speaking community members"},
+      "ALPR": {"translation": "ALPR (نظام قراءة لوحات السيارات تلقائياً)", "_needs_review": true, "note": "keep acronym + parenthetical on first use"},
+      "Flock Safety": {"translation": "Flock Safety", "_needs_review": false, "note": "proper noun — do not translate"},
+      "surveillance": {"translation": "مراقبة", "_needs_review": true, "note": ""},
+      "data sharing agreement": {"translation": "اتفاقية مشاركة البيانات", "_needs_review": true, "note": ""},
+      "search log": {"translation": "سجل عمليات البحث", "_needs_review": true, "note": ""},
+      "immigrant community": {"translation": "المجتمع المهاجر", "_needs_review": true, "note": ""},
+      "immigration enforcement": {"translation": "تطبيق قوانين الهجرة", "_needs_review": true, "note": ""},
+      "camera network": {"translation": "شبكة الكاميرات", "_needs_review": true, "note": ""},
+      "public hearing": {"translation": "جلسة استماع عامة", "_needs_review": true, "note": ""}
+    }
+  },
+  "_multi_body_example_comment": "To add a third body (e.g., a school board), add to the 'bodies' array: {\"id\": \"school-board\", \"label\": {\"en\": \"Detroit Public Schools Board\", \"es\": \"...\", \"ar\": \"...\"}}. Then place agendas in data/detroit/records/school-board/. The pipeline processes all bodies in one run.",
+  "call_script_support": {
+    "en": "Hi, I live in {city}. I'm calling to support ending the license plate reader camera program. Please vote yes to remove the cameras and delete the data they've collected. Thank you.",
+    "es": "Hola, vivo en {city}. Llamo para apoyar que se termine el programa de cámaras lectoras de placas. Por favor voten sí para retirar las cámaras y borrar los datos que han recopilado. Gracias.",
+    "ar": "مرحباً، أنا أسكن في {city}. أتصل لدعم إنهاء برنامج كاميرات قراءة لوحات السيارات. أرجو التصويت بنعم لإزالة الكاميرات وحذف البيانات التي جمعتها. شكراً."
+  },
+  "_tips_comment": "Where people can send thoughts from the tip page. All optional; empty ones hide their button. Use a chapter Signal number or group link you control. The page never sends anything itself.",
+  "tips": {
+    "signal_url": "",
+    "whatsapp_number": "",
+    "email": "unwatchedorg@proton.me"
+  },
+  "_census_comment": "FIPS codes for the placement comparison (scripts/placement.py). Wayne County, MI = 26/163; Miami-Dade County, FL = 12/086.",
+  "census": {
+    "state": "26",
+    "counties": [
+      "163"
+    ]
+  }
+}

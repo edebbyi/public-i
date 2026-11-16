@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Same rule as the main page: nothing may load from or be sent to another site. There is no form action. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#C3D6FB">
+  <title>PublicEye · Share your thoughts</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="tip.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a id="back" class="brand back" href="city.html"><svg class="eye" width="30" height="22" viewBox="0 0 32 24" aria-hidden="true"><path d="M4 12 Q16 22 28 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.4 13.8 L4 17 M10 15.75 L8.5 19.6 M16 17 L16 21.2 M22 15.75 L23.5 19.6 M25.6 13.8 L28 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> PublicEye <span id="city" class="city"></span></a>
+    <nav id="langs" class="langs" aria-label="Language"></nav>
+  </header>
+
+  <main id="main">
+    <section>
+      <h1 id="title"></h1>
+      <p id="intro" class="hint"></p>
+    </section>
+
+    <section class="promise" aria-labelledby="promise-h">
+      <h2 id="promise-h"></h2>
+      <ul id="promise"></ul>
+    </section>
+
+    <section aria-labelledby="write-h">
+      <h2 id="write-h"></h2>
+      <p id="starters-hint" class="hint"></p>
+      <div id="starters" class="starters"></div>
+
+      <label id="tip-label" for="tip" class="label"></label>
+      <textarea id="tip" class="tip" rows="8" maxlength="2000" autocomplete="off" autocorrect="on" spellcheck="true"></textarea>
+      <div class="row between"><span id="count" class="muted small"></span></div>
+      <div id="warnings" class="warnings" aria-live="polite"></div>
+
+      <label id="area-label" for="area" class="label"></label>
+      <select id="area" class="select"></select>
+    </section>
+
+    <section aria-labelledby="share-h">
+      <h2 id="share-h"></h2>
+      <p id="share-hint" class="hint"></p>
+      <div class="share-grid">
+        <button type="button" id="copy" class="btn primary"></button>
+        <a id="signal" class="btn" rel="noopener noreferrer" target="_blank" hidden></a>
+        <a id="whatsapp" class="btn" rel="noopener noreferrer" target="_blank" hidden></a>
+        <a id="email" class="btn" hidden></a>
+      </div>
+      <p id="status" class="copied" role="status"></p>
+      <p id="sender-note" class="hint small"></p>
+      <div class="meeting-box">
+        <p id="meeting-h" class="label"></p>
+        <p id="meeting" class="meet-date"></p>
+      </div>
+    </section>
+
+    <section>
+      <button type="button" id="clear" class="btn ghost-light"></button>
+    </section>
+  </main>
+
+  <footer class="foot"><p id="foot"></p></footer>
+  <noscript><p class="noscript">This page needs JavaScript. It sends nothing anywhere.</p></noscript>
+</body>
+</html>

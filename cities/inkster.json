@@ -1,0 +1,211 @@
+{
+  "city": {
+    "name": "Inkster",
+    "state": "MI",
+    "display_name": "Inkster, MI"
+  },
+  "_bodies_comment": "Public bodies whose agendas you audit. Put each body's PDFs in data/<city>/records/<body id>/. Files directly in records/ count as the first body.",
+  "bodies": [
+    {
+      "id": "city-council",
+      "label": {
+        "en": "Inkster City Council",
+        "es": "Concejo Municipal de Inkster",
+        "ht": "Konsèy Minisipal Inkster",
+        "ar": "مجلس مدينة إنكستر"
+      }
+    }
+  ],
+  "_bbox_comment": "[south, west, north, east]. Deliberately a bit wider than city limits: cameras just over the line (Westland, Dearborn Heights, Wayne) still read your plates.",
+  "bbox": [
+    42.255,
+    -83.355,
+    42.33,
+    -83.265
+  ],
+  "_languages_comment": "First language is the default. Supported UI/card languages: en, es, ht (Haitian Creole), ar (Arabic, right-to-left).",
+  "languages": [
+    "en",
+    "es",
+    "ar"
+  ],
+  "site_url": "",
+  "llm": {
+    "backend": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:3b-instruct",
+    "temperature": 0,
+    "num_ctx": 8192,
+    "timeout_s": 300
+  },
+  "_landmarks_comment": "kind=point counts cameras within radius_m of the place; kind=corridor counts cameras within radius_m of the street line. 'osm' tells fetch_cameras.py how to find the geometry; 'fallback' [lat, lon] is used if OSM lookup fails. Verify every fallback before going live.",
+  "landmarks": [
+    {
+      "id": "michigan-ave",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Michigan Avenue"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Michigan Ave corridor",
+        "es": "Corredor de Michigan Ave",
+        "ht": "Koridò Michigan Ave",
+        "ar": "ممر شارع ميشيغان"
+      }
+    },
+    {
+      "id": "inkster-rd",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Inkster Road"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Inkster Rd corridor",
+        "es": "Corredor de Inkster Rd",
+        "ht": "Koridò Inkster Rd",
+        "ar": "ممر طريق إنكستر"
+      }
+    },
+    {
+      "id": "library",
+      "kind": "point",
+      "radius_m": 800,
+      "osm": {
+        "tag": [
+          "amenity",
+          "library"
+        ],
+        "name_contains": "Hicks"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Public library",
+        "es": "Biblioteca pública",
+        "ht": "Bibliyotèk piblik",
+        "ar": "المكتبة العامة"
+      }
+    },
+    {
+      "id": "city-hall",
+      "kind": "point",
+      "radius_m": 800,
+      "osm": {
+        "tag": [
+          "amenity",
+          "townhall"
+        ],
+        "name_contains": "Inkster"
+      },
+      "fallback": null,
+      "label": {
+        "en": "City Hall",
+        "es": "Ayuntamiento",
+        "ht": "Meri",
+        "ar": "مبنى البلدية"
+      }
+    }
+  ],
+  "_call_targets_comment": "Public office numbers only. Leave phone empty until verified; the site hides the dial button for empty numbers.",
+  "call_targets": [
+    {
+      "label": {
+        "en": "City Clerk (public comment)",
+        "es": "Secretaría municipal (comentario público)",
+        "ht": "Grefye vil la (kòmantè piblik)",
+        "ar": "كاتب المدينة (التعليق العام)"
+      },
+      "phone": ""
+    },
+    {
+      "label": {
+        "en": "Mayor's office",
+        "es": "Oficina del alcalde",
+        "ht": "Biwo majistra a",
+        "ar": "مكتب العمدة"
+      },
+      "phone": ""
+    }
+  ],
+  "call_script": {
+    "en": "Hi, I live in {city}. I'm calling about license plate reader cameras. I'd like the council to publish every agency that can search our camera data, block access for immigration enforcement and out-of-state agencies, and hold a public vote before any new surveillance contract. Thank you.",
+    "es": "Hola, vivo en {city}. Llamo por las cámaras lectoras de placas. Pido que el concejo publique todas las agencias que pueden buscar en los datos de nuestras cámaras, bloquee el acceso a las autoridades de inmigración y a agencias de otros estados, y someta a votación pública cualquier nuevo contrato de vigilancia. Gracias.",
+    "ht": "Bonjou, mwen rete {city}. M ap rele pou kamera ki li plak machin yo. Mwen mande konsèy la pibliye tout ajans ki ka fouye done kamera nou yo, bloke aksè pou ajans imigrasyon ak ajans lòt eta, epi fè yon vòt piblik anvan nenpòt nouvo kontra siveyans. Mèsi.",
+    "ar": "مرحباً، أنا أسكن في {city}. أتصل بخصوص كاميرات قراءة لوحات السيارات. أطلب من المجلس نشر قائمة بكل جهة تستطيع البحث في بيانات كاميراتنا، ومنع وصول سلطات الهجرة والجهات من خارج الولاية، وإجراء تصويت علني قبل أي عقد مراقبة جديد. شكراً."
+  },
+  "external_map_url": "https://deflock.me/map",
+  "alert_window_days": 21,
+  "_partners_comment": "Groups running this pilot, shown in the site footer. Only list a group once it has agreed to be named publicly.",
+  "partners": [],
+  "_watch_comment": "Policy items you track by hand (no scraping). An item only appears on the public site once verified=true and 'checked' is today's date of your last check.",
+  "watch": [
+    {
+      "id": "tlaib-federal-funding-bill",
+      "verified": false,
+      "checked": "2026-11-15",
+      "label": {
+        "en": "Federal bill to bar federal funding for Flock-style surveillance",
+        "es": "Proyecto de ley federal para prohibir fondos federales para vigilancia tipo Flock",
+        "ht": "Pwojè lwa federal pou entèdi lajan federal pou siveyans tip Flock",
+        "ar": "مشروع قانون فيدرالي لمنع التمويل الفيدرالي لمراقبة على غرار Flock"
+      },
+      "status": {
+        "en": "Introduced by Rep. Rashida Tlaib at a press conference in Inkster on Oct 14, 2026.",
+        "es": "Presentado por la representante Rashida Tlaib en una conferencia de prensa en Inkster el 14 de octubre de 2026.",
+        "ht": "Rep. Rashida Tlaib prezante l nan yon konferans pou laprès nan Inkster 14 oktòb 2026.",
+        "ar": "قدّمته النائبة رشيدة طليب في مؤتمر صحفي في إنكستر في 14 أكتوبر 2026."
+      },
+      "source_name": "Michigan Advance",
+      "source_url": "https://www.newsfromthestates.com/node/432712"
+    }
+  ],
+  "_glossary_comment": "Community-approved wording, added by native speakers in each chapter. Every translation the model writes must use these terms. Example: \"license plate reader\": \"<your chapter's word>\"",
+  "glossary": {
+    "_glossary_instructions": "Add native-speaker-approved translations here. Each entry: \"english term\": {\"translation\": \"...\", \"_needs_review\": true/false, \"note\": \"optional context\"}. Set _needs_review to false once a native speaker approves.",
+    "es": {
+      "license plate reader": {"translation": "lector de placas de matrícula", "_needs_review": true, "note": "confirm preferred term with local chapter"},
+      "ALPR": {"translation": "ALPR (lector automático de matrículas)", "_needs_review": true, "note": "keep acronym + parenthetical on first use"},
+      "Flock Safety": {"translation": "Flock Safety", "_needs_review": false, "note": "proper noun — do not translate"},
+      "surveillance": {"translation": "vigilancia", "_needs_review": true, "note": ""},
+      "data sharing agreement": {"translation": "acuerdo de intercambio de datos", "_needs_review": true, "note": ""},
+      "search log": {"translation": "registro de búsquedas", "_needs_review": true, "note": ""},
+      "immigrant community": {"translation": "comunidad inmigrante", "_needs_review": true, "note": ""},
+      "immigration enforcement": {"translation": "aplicación de las leyes de inmigración", "_needs_review": true, "note": ""},
+      "camera network": {"translation": "red de cámaras", "_needs_review": true, "note": ""},
+      "public hearing": {"translation": "audiencia pública", "_needs_review": true, "note": ""}
+    },
+    "ar": {
+      "license plate reader": {"translation": "كاميرا قراءة لوحات السيارات", "_needs_review": true, "note": "confirm with Arabic-speaking community members"},
+      "ALPR": {"translation": "ALPR (نظام قراءة لوحات السيارات تلقائياً)", "_needs_review": true, "note": "keep acronym + parenthetical on first use"},
+      "Flock Safety": {"translation": "Flock Safety", "_needs_review": false, "note": "proper noun — do not translate"},
+      "surveillance": {"translation": "مراقبة", "_needs_review": true, "note": ""},
+      "data sharing agreement": {"translation": "اتفاقية مشاركة البيانات", "_needs_review": true, "note": ""},
+      "search log": {"translation": "سجل عمليات البحث", "_needs_review": true, "note": ""},
+      "immigrant community": {"translation": "المجتمع المهاجر", "_needs_review": true, "note": ""},
+      "immigration enforcement": {"translation": "تطبيق قوانين الهجرة", "_needs_review": true, "note": ""},
+      "camera network": {"translation": "شبكة الكاميرات", "_needs_review": true, "note": ""},
+      "public hearing": {"translation": "جلسة استماع عامة", "_needs_review": true, "note": ""}
+    }
+  },
+  "call_script_support": {
+    "en": "Hi, I live in {city}. I'm calling to support ending the license plate reader camera program. Please vote yes to remove the cameras and delete the data they've collected. Thank you.",
+    "es": "Hola, vivo en {city}. Llamo para apoyar que se termine el programa de cámaras lectoras de placas. Por favor voten sí para retirar las cámaras y borrar los datos que han recopilado. Gracias.",
+    "ar": "مرحباً، أنا أسكن في {city}. أتصل لدعم إنهاء برنامج كاميرات قراءة لوحات السيارات. أرجو التصويت بنعم لإزالة الكاميرات وحذف البيانات التي جمعتها. شكراً."
+  },
+  "_tips_comment": "Where people can send thoughts from the tip page. All optional; empty ones hide their button. Use a chapter Signal number or group link you control. The page never sends anything itself.",
+  "tips": {
+    "signal_url": "",
+    "whatsapp_number": "",
+    "email": "unwatchedorg@proton.me"
+  },
+  "_census_comment": "FIPS codes for the placement comparison (scripts/placement.py). Wayne County, MI = 26/163; Miami-Dade County, FL = 12/086.",
+  "census": {
+    "state": "26",
+    "counties": [
+      "163"
+    ]
+  }
+}

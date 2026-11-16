@@ -1,0 +1,28 @@
+# Never include private data in the image
+data/*/records/
+data/*/findings.json
+data/*/raw/
+data/*/alerts/
+data/*/pilot_log.csv
+data/*/tips/
+tests/fixtures/
+training/*.jsonl
+reports/
+
+# Git history
+.git/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

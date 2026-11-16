@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Zero third-party requests, enforced by the browser: everything must come from this site. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#C3D6FB">
+  <title>PublicEye</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="sample-banner" class="sample" hidden></div>
+
+  <header class="top">
+    <a class="brand back" href="index.html"><svg class="eye" width="30" height="22" viewBox="0 0 32 24" aria-hidden="true"><path d="M4 12 Q16 22 28 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.4 13.8 L4 17 M10 15.75 L8.5 19.6 M16 17 L16 21.2 M22 15.75 L23.5 19.6 M25.6 13.8 L28 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> PublicEye <span id="city" class="city"></span></a>
+    <div class="controls">
+      <select id="city-select" class="city-select" hidden></select>
+      <nav id="langs" class="langs" aria-label="Language"></nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="alerts" class="alerts" aria-live="polite" hidden></section>
+
+    <section class="hero" aria-labelledby="hero-label">
+      <p class="big" id="cam-count">–</p>
+      <h1 id="hero-label" data-i18n="cams"></h1>
+      <p id="hero-sub" class="hint"></p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+        <section aria-labelledby="find-h">
+      <h2 id="find-h" data-i18n="findings_h"></h2>
+      <p class="hint" data-i18n="findings_hint"></p>
+      <ol class="findings" id="findings"></ol>
+      <p class="empty" id="findings-empty" data-i18n="findings_empty" hidden></p>
+    </section>
+
+    <section id="place-sec" aria-labelledby="placement-h" hidden>
+      <h2 id="placement-h" data-i18n="placement_h"></h2>
+      <p class="hint" data-i18n="placement_hint"></p>
+      <div id="bars" class="bars"></div>
+      <p id="placement-ratio" class="placement-ratio"></p>
+      <p class="hint small" data-i18n="placement_note"></p>
+    </section>
+
+    <section id="voices-sec" aria-labelledby="voices-h">
+      <h2 id="voices-h" data-i18n="voices_h"></h2>
+      <p id="voices-count" class="hint"></p>
+      <div id="themes" class="themes"></div>
+      <ul id="voices" class="voices"></ul>
+      <div class="tip-cta"><a id="tip-link" class="btn primary" href="tip.html" data-i18n="tip_cta"></a></div>
+    </section>
+
+<section aria-labelledby="places-h">
+      <h2 id="places-h" data-i18n="places_h"></h2>
+      <p class="hint" data-i18n="places_hint"></p>
+      <div class="places" id="places" role="group"></div>
+      <div class="place-detail" id="place-detail" aria-live="polite" hidden></div>
+    </section>
+
+    <section id="watch-sec" aria-labelledby="watch-h" hidden>
+      <h2 id="watch-h" data-i18n="watch_h"></h2>
+      <p class="hint" data-i18n="watch_hint"></p>
+      <ul class="watch" id="watch"></ul>
+    </section>
+
+    <section aria-labelledby="meet-h" class="meeting">
+      <h2 id="meet-h" data-i18n="meeting_h"></h2>
+      <p class="meet-date" id="meet-date"></p>
+    </section>
+
+    <section aria-labelledby="act-h" class="act">
+      <h2 id="act-h" data-i18n="act_h"></h2>
+      <p class="hint" data-i18n="act_hint"></p>
+      <blockquote id="script" class="script"></blockquote>
+      <div class="row">
+        <button type="button" id="copy" class="btn primary" data-i18n="copy"></button>
+        <span id="copied" class="copied" role="status"></span>
+      </div>
+      <div class="dial" id="dial"></div>
+    </section>
+
+    <section aria-labelledby="share-h">
+      <h2 id="share-h" data-i18n="share_h"></h2>
+      <p class="hint" data-i18n="share_hint"></p>
+      <img id="summary-card" class="card-preview" alt="" width="1080" height="1350">
+      <div class="row wrap">
+        <a id="summary-dl" class="btn primary" download data-i18n="dl_card"></a>
+        <a id="handout-dl" class="btn" download data-i18n="dl_handout"></a>
+      </div>
+    </section>
+
+    <section aria-labelledby="priv-h" class="privacy">
+      <h2 id="priv-h" data-i18n="privacy_h"></h2>
+      <ul id="privacy"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p id="partners" hidden></p>
+    <p id="sources"></p>
+    <p><a id="map-link" rel="noopener noreferrer" target="_blank" data-i18n="map_link"></a></p>
+    <p data-i18n="open_source"></p>
+  </footer>
+
+  <noscript><p class="noscript">This page needs JavaScript to show local data. It loads nothing from other websites.</p></noscript>
+</body>
+</html>

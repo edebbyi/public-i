@@ -1,0 +1,43 @@
+services:
+  app:
+    build: .
+    volumes:
+      # Persist organizer data (PDFs, findings, feeds) on the host
+      - ./data:/app/data
+      - ./site/data:/app/site/data
+      - ./training:/app/training
+      - ./reports:/app/reports
+    environment:
+      - PUBLICEYE_CITY=${PUBLICEYE_CITY:-inkster}
+    # Ollama runs as a sidecar; app connects to it at http://ollama:11434
+    depends_on:
+      ollama:
+        condition: service_healthy
+    network_mode: host
+    stdin_open: true
+    tty: true
+
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_models:/root/.ollama
+    ports:
+      - "11434:11434"
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:11434/api/tags"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  # Preview server — run with: docker compose up site
+  site:
+    build: .
+    command: ["python3", "-m", "http.server", "8000", "--bind", "0.0.0.0", "--directory", "site"]
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./site:/app/site
+
+volumes:
+  ollama_models:

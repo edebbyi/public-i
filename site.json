@@ -1,0 +1,7 @@
+{
+  "_comment": "Site-wide settings for the landing page. partners: only groups that agreed to be named publicly. repo_url: the public GitHub repo, shown to funders and organizers.",
+  "name": "PublicEye",
+  "partners": ["PublicEye Local"],
+  "repo_url": "https://github.com/edebbyi/public-i",
+  "contact_signal_url": ""
+}

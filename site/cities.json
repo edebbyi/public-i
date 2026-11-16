@@ -1,0 +1,11 @@
+{
+  "site": {
+    "name": "PublicEye",
+    "partners": [
+      "PublicEye Local"
+    ],
+    "repo_url": "https://github.com/edebbyi/public-i",
+    "contact_signal_url": ""
+  },
+  "cities": []
+}

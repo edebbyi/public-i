@@ -1,0 +1,25 @@
+# Raw records can contain license plates and officer names. Never commit them.
+data/*/records/
+# Unreviewed model output and raw API responses stay on the organizer's machine.
+data/*/findings.json
+data/*/raw/
+data/*/alerts/
+tests/fixtures/
+__pycache__/
+*.tmp
+.venv/
+.DS_Store
+# Pilot feedback can contain quotes from community members; keep it local.
+data/*/pilot_log.csv
+# Community comments: raw inbox and processed tips stay on the organizer's laptop.
+data/*/tips/
+data/*/tips.json
+# Generated camera/landmark data stays on the organizer's machine (re-fetched with make cameras)
+data/*/cameras.geojson
+data/*/landmarks.json
+data/*/placement.json
+data/*/outcomes.csv
+# Training examples contain approved excerpts — regenerated with make model
+training/*.jsonl
+# Generated reports — regenerated with make report / make model
+reports/

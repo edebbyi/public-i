@@ -1,0 +1,32 @@
+# Deploys ONLY the site/ folder to GitHub Pages. Refuses to deploy sample data.
+name: Deploy site
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check city configs
+        run: python3 scripts/check_config.py --warn-only
+      - name: Block sample data
+        run: |
+          python3 -c "import json,sys,glob; bad=[p for p in glob.glob('site/data/*/public_feed.json') if json.load(open(p)).get('sample')]; sys.exit(f'SAMPLE data in {bad}. Run the real pipeline (or delete those folders) first.' if bad else 0)"
+      - name: Block third-party URLs in page code
+        run: |
+          ! grep -nE '(src|href)=\"https?://' site/*.html
+          ! grep -nE 'https?://' site/app.js site/style.css | grep -v -E '^\s*//|\*'
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: d
+        uses: actions/deploy-pages@v4

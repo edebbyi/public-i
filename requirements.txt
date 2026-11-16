@@ -1,0 +1,8 @@
+requests>=2.31
+pypdf>=4.0
+Pillow>=10.0
+qrcode>=7.4
+pyshp>=2.3      # reads Census tract boundaries (placement.py)
+# dev / testing only
+reportlab>=4.0     # builds the synthetic test PDF
+playwright>=1.40   # tests/check_site.py (then: playwright install chromium)

@@ -1,0 +1,261 @@
+{
+  "city": {
+    "name": "Miami-Dade",
+    "state": "FL",
+    "display_name": "Miami-Dade, FL"
+  },
+  "_bodies_comment": "Public bodies whose agendas you audit. Put each body's PDFs in data/<city>/records/<body id>/. Files directly in records/ count as the first body.",
+  "bodies": [
+    {
+      "id": "miami-dade-county",
+      "label": {
+        "en": "Miami-Dade County Commission",
+        "es": "Comisión del Condado Miami-Dade",
+        "ht": "Komisyon Konte Miami-Dade"
+      }
+    },
+    {
+      "id": "city-of-miami",
+      "label": {
+        "en": "City of Miami Commission",
+        "es": "Comisión de la Ciudad de Miami",
+        "ht": "Komisyon Vil Miami"
+      }
+    },
+    {
+      "id": "miami-beach",
+      "label": {
+        "en": "Miami Beach Commission",
+        "es": "Comisión de Miami Beach",
+        "ht": "Komisyon Miami Beach"
+      }
+    },
+    {
+      "id": "doral",
+      "label": {
+        "en": "Doral City Council",
+        "es": "Concejo Municipal de Doral",
+        "ht": "Konsèy Minisipal Doral"
+      }
+    },
+    {
+      "id": "coral-gables",
+      "label": {
+        "en": "Coral Gables Commission",
+        "es": "Comisión de Coral Gables",
+        "ht": "Komisyon Coral Gables"
+      }
+    }
+  ],
+  "_bbox_comment": "[south, west, north, east]. Deliberately a bit wider than city limits: cameras just over the line (Westland, Dearborn Heights, Wayne) still read your plates.",
+  "bbox": [
+    25.55,
+    -80.5,
+    25.98,
+    -80.11
+  ],
+  "_languages_comment": "First language is the default. Supported UI/card languages: en, es, ht (Haitian Creole), ar (Arabic, right-to-left).",
+  "languages": [
+    "en",
+    "es",
+    "ht"
+  ],
+  "site_url": "",
+  "llm": {
+    "backend": "ollama",
+    "base_url": "http://localhost:11434",
+    "model": "qwen2.5:3b-instruct",
+    "temperature": 0,
+    "num_ctx": 8192,
+    "timeout_s": 300
+  },
+  "_landmarks_comment": "kind=point counts cameras within radius_m of the place; kind=corridor counts cameras within radius_m of the street line. 'osm' tells fetch_cameras.py how to find the geometry; 'fallback' [lat, lon] is used if OSM lookup fails. Verify every fallback before going live.",
+  "landmarks": [
+    {
+      "id": "calle-ocho",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Southwest 8th Street"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Calle Ocho (SW 8th St)",
+        "es": "Calle Ocho",
+        "ht": "Calle Ocho (SW 8th St)"
+      }
+    },
+    {
+      "id": "ne-2nd-ave",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Northeast 2nd Avenue"
+      },
+      "fallback": null,
+      "label": {
+        "en": "NE 2nd Ave (Little Haiti)",
+        "es": "NE 2nd Ave (Pequeño Haití)",
+        "ht": "NE 2nd Ave (Ti Ayiti)"
+      }
+    },
+    {
+      "id": "collins",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Collins Avenue"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Collins Ave (Miami Beach)",
+        "es": "Collins Ave (Miami Beach)",
+        "ht": "Collins Ave (Miami Beach)"
+      }
+    },
+    {
+      "id": "nw-36th",
+      "kind": "corridor",
+      "radius_m": 150,
+      "osm": {
+        "highway_name": "Northwest 36th Street"
+      },
+      "fallback": null,
+      "label": {
+        "en": "NW 36th St (Doral)",
+        "es": "NW 36th St (Doral)",
+        "ht": "NW 36th St (Doral)"
+      }
+    },
+    {
+      "id": "miami-city-hall",
+      "kind": "point",
+      "radius_m": 800,
+      "osm": {
+        "tag": [
+          "amenity",
+          "townhall"
+        ],
+        "name_contains": "Miami City Hall"
+      },
+      "fallback": null,
+      "label": {
+        "en": "Miami City Hall",
+        "es": "Ayuntamiento de Miami",
+        "ht": "Meri Miami"
+      }
+    }
+  ],
+  "_call_targets_comment": "Public office numbers only. Leave phone empty until verified; the site hides the dial button for empty numbers.",
+  "call_targets": [
+    {
+      "label": {
+        "en": "County Commission (public comment)",
+        "es": "Comisión del Condado (comentario público)",
+        "ht": "Komisyon Konte a (kòmantè piblik)"
+      },
+      "phone": ""
+    },
+    {
+      "label": {
+        "en": "Your city commission",
+        "es": "La comisión de su ciudad",
+        "ht": "Komisyon vil ou"
+      },
+      "phone": ""
+    }
+  ],
+  "call_script": {
+    "en": "Hi, I live in {city}. I'm calling about license plate reader cameras. Please don't reinstall or expand them on local roads, publish every agency that can search the data, and put in writing that it will never be used for immigration enforcement. Thank you.",
+    "es": "Hola, vivo en {city}. Llamo por las cámaras lectoras de placas. Por favor no las vuelvan a instalar ni las amplíen en las calles locales, publiquen todas las agencias que pueden buscar en los datos y pongan por escrito que nunca se usarán para el control migratorio. Gracias.",
+    "ht": "Bonjou, mwen rete {city}. M ap rele pou kamera ki li plak machin yo. Tanpri pa reyenstale yo ni ogmante yo sou wout lokal yo, pibliye tout ajans ki ka fouye done yo, epi mete alekri yo p ap janm sèvi ak yo pou kontwòl imigrasyon. Mèsi."
+  },
+  "external_map_url": "https://deflock.me/map",
+  "alert_window_days": 21,
+  "_partners_comment": "Groups running this pilot, shown in the site footer. Only list a group once it has agreed to be named publicly.",
+  "partners": [],
+  "_watch_comment": "Policy items you track by hand (no scraping). An item only appears on the public site once verified=true and 'checked' is today's date of your last check.",
+  "watch": [
+    {
+      "id": "fdot-state-road-ban",
+      "verified": false,
+      "checked": "2026-11-15",
+      "_verify_note": "POST-DEADLINE: Removal deadline was Sept 30, 2026. As of Nov 2026 this has passed. Verify: (1) Were cameras actually removed? (2) Has any legislation reversed the ban? Update status and set verified:true only after confirming current state.",
+      "label": {
+        "en": "Florida ban on plate readers on state roads",
+        "es": "Prohibición de Florida de lectores de placas en carreteras estatales",
+        "ht": "Florid entèdi kamera plak sou wout eta yo"
+      },
+      "status": {
+        "en": "FDOT revoked permits for plate readers on state roads; removal deadline was Sept 30, 2026. Cameras on county and city roads are not covered. Post-deadline status unverified — confirm whether cameras were actually removed and whether any reversal legislation has passed.",
+        "es": "FDOT revocó los permisos de lectores de placas en carreteras estatales; el plazo para retirarlos fue el 30 de septiembre de 2026. Las cámaras en calles del condado y la ciudad no están incluidas. Estado post-fecha límite sin verificar — confirmar si las cámaras fueron retiradas y si se aprobó legislación para revertir la prohibición.",
+        "ht": "FDOT anile pèmi kamera plak sou wout eta yo; dat limit pou retire yo te 30 septanm 2026. Kamera sou wout konte ak vil yo pa ladan l. Estati apre dat limit la pa verifye — konfime si kamera yo te retire epi si gen lwa ki revèse entèdiksyon an."
+      },
+      "source_name": "Florida Phoenix",
+      "source_url": "https://floridaphoenix.com/2026/09/30/deadline-hits-for-law-agencies-to-remove-license-plate-readers-from-state-roads/"
+    },
+    {
+      "id": "miami-beach-take-back-control",
+      "verified": false,
+      "checked": "2026-11-15",
+      "label": {
+        "en": "Miami Beach push to \"take back control\" from the state",
+        "es": "Miami Beach busca \"retomar el control\" frente al estado",
+        "ht": "Miami Beach vle \"repran kontwòl\" sou eta a"
+      },
+      "status": {
+        "en": "Mayor Steven Meiner vowed legislation to keep plate readers; seven Miami-Dade mayors asked the state to reverse the ban.",
+        "es": "El alcalde Steven Meiner prometió una ley para mantener las cámaras; siete alcaldes de Miami-Dade pidieron al estado revertir la prohibición.",
+        "ht": "Majistra Steven Meiner pwomèt yon lwa pou kenbe kamera yo; sèt majistra Miami-Dade mande eta a anile entèdiksyon an."
+      },
+      "source_name": "Axios Miami",
+      "source_url": "https://www.axios.com/local/miami/2026/09/02/florida-flock-license-plate-reader-ban-miami-beach-mayors"
+    }
+  ],
+  "_glossary_comment": "Community-approved wording, added by native speakers in each chapter. Every translation the model writes must use these terms. Example: \"license plate reader\": \"<your chapter's word>\"",
+  "glossary": {
+    "_glossary_instructions": "Add native-speaker-approved translations here. Each entry: \"english term\": {\"translation\": \"...\", \"_needs_review\": true/false, \"note\": \"optional context\"}. Set _needs_review to false once a native speaker approves.",
+    "es": {
+      "license plate reader": {"translation": "lector de placas de matrícula", "_needs_review": true, "note": "also seen as 'cámara lectora de placas'; confirm preferred term"},
+      "ALPR": {"translation": "ALPR (lector automático de matrículas)", "_needs_review": true, "note": "keep acronym + parenthetical on first use"},
+      "Flock Safety": {"translation": "Flock Safety", "_needs_review": false, "note": "proper noun — do not translate"},
+      "surveillance": {"translation": "vigilancia", "_needs_review": true, "note": ""},
+      "data sharing agreement": {"translation": "acuerdo de intercambio de datos", "_needs_review": true, "note": ""},
+      "search log": {"translation": "registro de búsquedas", "_needs_review": true, "note": ""},
+      "immigrant community": {"translation": "comunidad inmigrante", "_needs_review": true, "note": ""},
+      "immigration enforcement": {"translation": "aplicación de las leyes de inmigración", "_needs_review": true, "note": "some chapters prefer 'control migratorio'"},
+      "camera network": {"translation": "red de cámaras", "_needs_review": true, "note": ""},
+      "public hearing": {"translation": "audiencia pública", "_needs_review": true, "note": ""}
+    },
+    "ht": {
+      "license plate reader": {"translation": "kamera ki li plak machin", "_needs_review": true, "note": "confirm with Haitian Creole speakers"},
+      "ALPR": {"translation": "ALPR (kamera ki li plak machin otomatikman)", "_needs_review": true, "note": "keep acronym + parenthetical on first use"},
+      "Flock Safety": {"translation": "Flock Safety", "_needs_review": false, "note": "proper noun — do not translate"},
+      "surveillance": {"translation": "siveyans", "_needs_review": true, "note": ""},
+      "data sharing agreement": {"translation": "akò pou pataje done", "_needs_review": true, "note": ""},
+      "search log": {"translation": "jounal rechèch yo", "_needs_review": true, "note": ""},
+      "immigrant community": {"translation": "kominote imigran", "_needs_review": true, "note": ""},
+      "immigration enforcement": {"translation": "aplike lwa imigrasyon", "_needs_review": true, "note": ""},
+      "camera network": {"translation": "rezo kamera", "_needs_review": true, "note": ""},
+      "public hearing": {"translation": "odyans piblik", "_needs_review": true, "note": ""}
+    }
+  },
+  "call_script_support": {
+    "en": "Hi, I live in {city}. I'm calling to support ending the license plate reader camera program. Please vote yes to remove the cameras and delete the data they've collected. Thank you.",
+    "es": "Hola, vivo en {city}. Llamo para apoyar que se termine el programa de cámaras lectoras de placas. Por favor voten sí para retirar las cámaras y borrar los datos que han recopilado. Gracias.",
+    "ht": "Bonjou, mwen rete {city}. M ap rele pou m sipòte fen pwogram kamera ki li plak machin yo. Tanpri vote wi pou retire kamera yo epi efase done yo te ranmase yo. Mèsi."
+  },
+  "_tips_comment": "Where people can send thoughts from the tip page. All optional; empty ones hide their button. Use a chapter Signal number or group link you control. The page never sends anything itself.",
+  "tips": {
+    "signal_url": "",
+    "whatsapp_number": "",
+    "email": "unwatchedorg@proton.me"
+  },
+  "_census_comment": "FIPS codes for the placement comparison (scripts/placement.py). Wayne County, MI = 26/163; Miami-Dade County, FL = 12/086.",
+  "census": {
+    "state": "12",
+    "counties": [
+      "086"
+    ]
+  }
+}
