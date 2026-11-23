@@ -1,9 +1,10 @@
 import { useState, useEffect, useMemo } from "react";
 import { Link } from "react-router";
 
-const CHAR_SPEED  = 16;  // ms per character
-const LINE_PAUSE  = 320; // pause after a line before next line starts
+const CHAR_SPEED  = 16;   // ms per character
+const LINE_PAUSE  = 320;  // pause after a line before next line starts
 const SLIDE_PAUSE = 2800; // pause after last line before advancing
+const ACT_PAUSE   = 8000; // longer pause on the act slide so the logo is visible
 
 type TerminalSlide = {
   id: string;
@@ -23,18 +24,19 @@ function makeSlides(cityBase: string): TerminalSlide[] {
         "A police department two towns over hands that to ICE.",
         "No warrant. No notice.",
       ],
+      source: { label: "404 Media, 2026", href: "https://www.404media.co/ice-taps-into-nationwide-ai-enabled-camera-network-data-shows/" },
     },
     {
       id: "proof",
       label: "The proof",
-      lines: ['4,000+ searches listed "immigration" or "ICE" as the reason.'],
-      source: { label: "404 Media, 2026", href: "https://404media.co/flock-license-plate-readers-ice-immigration/" },
+      lines: ["11,935 immigration searches found in records from just eight college police departments."],
+      source: { label: "Fortune, Oct 2026", href: "https://fortune.com/2026/10/03/flock-cameras-cbp-access-data-sharing/?rand=8593" },
     },
     {
       id: "network",
       label: "The network",
-      lines: ["6,000+ agencies. 49 states. 120,000 cameras.", "All sharing your location data."],
-      source: { label: "InvestigateTV, Nov 2026", href: "https://www.valleynewslive.com/2026/11/investigatetv-flock-safety/" },
+      lines: ["6,000+ agencies. 49 states. 120,000 cameras.", "One searchable network that logs where your car has been."],
+      source: { label: "Pew Research, Nov 2026", href: "https://www.pewresearch.org/short-reads/2026/11/09/what-we-know-and-dont-know-about-flocks-license-plate-cameras/" },
     },
     {
       id: "racial",
@@ -52,15 +54,10 @@ function makeSlides(cityBase: string): TerminalSlide[] {
       source: { label: "Detroit News, 2026", href: "https://www.detroitnews.com/story/news/local/michigan/2026/10/06/michigan-law-enforcement-agencies-used-flock-license-readers-immigration-searches/91874901007/" },
     },
     {
-      id: "feeling",
-      label: "The feeling",
-      lines: ["Every street is a checkpoint.", "Your commute shouldn't be."],
-    },
-    {
       id: "hope",
       label: "It's winnable",
-      lines: ["200+ cities canceled their Flock contracts.", "Detroit and Miami are next."],
-      source: { label: "Common Dreams / Data for Progress, 2026", href: "https://commondreams.org/news/flock-safety-canceled-contracts" },
+      lines: ["214 cities canceled their Flock contracts.", "Detroit and Miami are next."],
+      source: { label: "Institute for Justice, 2026", href: "https://ij.org/article/institute-for-justice-unveils-new-database-tracking-cancelations-of-license-plate-reader-contracts/" },
     },
     {
       id: "act",
@@ -84,10 +81,11 @@ function makeSlides(cityBase: string): TerminalSlide[] {
 export function CarouselSection({ cityBase }: { cityBase: string }) {
   const slides = useMemo(() => makeSlides(cityBase), [cityBase]);
 
-  const [slideIdx, setSlideIdx]     = useState(0);
-  const [lineIdx, setLineIdx]       = useState(0);
-  const [typedChars, setTypedChars] = useState(0);
-  const [paused, setPaused]         = useState(false);
+  const [slideIdx, setSlideIdx]       = useState(0);
+  const [lineIdx, setLineIdx]         = useState(0);
+  const [typedChars, setTypedChars]   = useState(0);
+  const [paused, setPaused]           = useState(false);
+  const [sourceVisible, setSourceVisible] = useState(false);
 
   const slide    = slides[slideIdx];
   const lineText = slide.lines[lineIdx] ?? "";
@@ -99,7 +97,15 @@ export function CarouselSection({ cityBase }: { cityBase: string }) {
   useEffect(() => {
     setLineIdx(0);
     setTypedChars(0);
+    setSourceVisible(false);
   }, [slideIdx]);
+
+  // Fade in source/logo after typing completes
+  useEffect(() => {
+    if (!allDone) return;
+    const t = setTimeout(() => setSourceVisible(true), 80);
+    return () => clearTimeout(t);
+  }, [allDone]);
 
   // Single typing + advance engine
   useEffect(() => {
@@ -121,7 +127,7 @@ export function CarouselSection({ cityBase }: { cityBase: string }) {
     // All lines done — advance to next slide
     const t = setTimeout(
       () => setSlideIdx(i => (i + 1) % slides.length),
-      SLIDE_PAUSE,
+      slide.id === "act" ? ACT_PAUSE : SLIDE_PAUSE,
     );
     return () => clearTimeout(t);
   }, [typedChars, lineIdx, lineDone, lastLine, paused, slides.length]);
@@ -162,15 +168,15 @@ export function CarouselSection({ cityBase }: { cityBase: string }) {
           })}
         </div>
 
-        {slide.source && (
-          <div className={`ct-right${allDone ? " ct-right--visible" : ""}`}>
+        {sourceVisible && slide.id === "act" && (
+          <div className="ct-right ct-right--logo">
+            <img src="./assets/logo-u.png" alt="Unwatched logo" className="ct-logo-img" />
+          </div>
+        )}
+        {sourceVisible && slide.source && slide.id !== "act" && (
+          <div className="ct-right">
             {slide.source.href ? (
-              <a
-                className="ct-source"
-                href={slide.source.href}
-                target="_blank"
-                rel="noreferrer"
-              >
+              <a className="ct-source" href={slide.source.href} target="_blank" rel="noreferrer">
                 {slide.source.label}&nbsp;↗
               </a>
             ) : (

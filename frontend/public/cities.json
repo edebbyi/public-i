@@ -1,0 +1,72 @@
+{
+  "site": {
+    "name": "PublicEye",
+    "partners": [
+      "PublicEye Local"
+    ],
+    "repo_url": "https://github.com/edebbyi/public-i",
+    "contact_signal_url": ""
+  },
+  "cities": [
+    {
+      "id": "detroit",
+      "display_name": "Detroit, MI",
+      "name": "Detroit",
+      "languages": [
+        "en",
+        "es",
+        "ar"
+      ],
+      "sample": true,
+      "lead": {
+        "kind": "immigration_search",
+        "count": 28,
+        "total_searches": 420,
+        "date_range": "Aug 1, 2026 – Oct 29, 2026",
+        "agencies": [
+          "ICE ERO (sample)",
+          "HSI (sample)",
+          "Sample City PD MI"
+        ]
+      },
+      "cameras": 787,
+      "next_vote": {
+        "date": "2026-11-24",
+        "days_until": 6,
+        "action": "new_contract",
+        "ask": "oppose"
+      },
+      "alerts": 2
+    },
+    {
+      "id": "miami-dade",
+      "display_name": "Miami-Dade, FL",
+      "name": "Miami-Dade",
+      "languages": [
+        "en",
+        "es",
+        "ht"
+      ],
+      "sample": true,
+      "lead": {
+        "kind": "immigration_search",
+        "count": 19,
+        "total_searches": 420,
+        "date_range": "Aug 1, 2026 – Oct 29, 2026",
+        "agencies": [
+          "ICE ERO (sample)",
+          "HSI (sample)",
+          "Sample City PD FL"
+        ]
+      },
+      "cameras": 668,
+      "next_vote": {
+        "date": "2026-11-24",
+        "days_until": 6,
+        "action": "new_contract",
+        "ask": "oppose"
+      },
+      "alerts": 2
+    }
+  ]
+}

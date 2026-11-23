@@ -15,9 +15,5 @@ export default defineConfig({
   },
   server: {
     port: 5173,
-    proxy: {
-      "/data": "http://localhost:8000",
-      "/cities.json": "http://localhost:8000",
-    },
   },
 });

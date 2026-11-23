@@ -295,9 +295,10 @@ export function HomePage() {
   const { locale } = useApp();
   const copy = homeCopy[locale] ?? homeCopy.en;
   const [cities, setCities] = useState<CityMeta[]>([]);
+  const [citiesLoaded, setCitiesLoaded] = useState(false);
 
   useEffect(() => {
-    fetchCities().then(setCities).catch(() => {});
+    fetchCities().then(c => { setCities(c); setCitiesLoaded(true); }).catch(() => { setCitiesLoaded(true); });
   }, []);
 
   const firstCity = cities[0];
@@ -335,8 +336,8 @@ export function HomePage() {
           <h1>{copy.heroTitle}</h1>
           <p>{copy.heroBody}</p>
           <div className="home-hero-actions">
-            <Link className="button primary" to={cityBase}>
-              {copy.findCity} →
+            <Link className="button primary" to={firstCity ? cityBase : "#"} aria-disabled={!citiesLoaded || !firstCity}>
+              {!citiesLoaded ? "Loading…" : copy.findCity + " →"}
             </Link>
           </div>
         </div>
@@ -359,19 +360,19 @@ export function HomePage() {
               <CountUp to={totalCameras} />
             </strong>
             <p>{factLabels[0][0]}</p>
-            <Link to={factLinks[0]}>{factLabels[0][1]} ↗</Link>
+            {firstCity && <Link to={factLinks[0]}>{factLabels[0][1]} ↗</Link>}
           </article>
           <article>
             <strong><AgencyCycler /></strong>
             <p>{factLabels[1][0]}</p>
-            <Link to={factLinks[1]}>{factLabels[1][1]} ↗</Link>
+            {firstCity && <Link to={factLinks[1]}>{factLabels[1][1]} ↗</Link>}
           </article>
           <article>
             <strong className="urgent-number">
               <CountUp to={1} />
             </strong>
             <p>{factLabels[2][0]}</p>
-            <Link to={factLinks[2]}>{factLabels[2][1]} ↗</Link>
+            {firstCity && <Link to={factLinks[2]}>{factLabels[2][1]} ↗</Link>}
           </article>
         </div>
         <div className="home-about-copy">

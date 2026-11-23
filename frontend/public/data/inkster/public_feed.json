@@ -1,0 +1,819 @@
+{
+  "generated_at": "2026-11-18T21:00",
+  "city_id": "inkster",
+  "sample": false,
+  "city": {
+    "name": "Inkster",
+    "state": "MI",
+    "display_name": "Inkster, MI"
+  },
+  "bbox": [
+    42.255,
+    -83.355,
+    42.33,
+    -83.265
+  ],
+  "languages": [
+    "en",
+    "es",
+    "ar"
+  ],
+  "bodies": {
+    "city-council": {
+      "en": "Inkster City Council",
+      "es": "Concejo Municipal de Inkster",
+      "ht": "Konsèy Minisipal Inkster",
+      "ar": "مجلس مدينة إنكستر"
+    }
+  },
+  "lead": {
+    "kind": "immigration_search",
+    "count": 26,
+    "total_searches": 420,
+    "date_range": "Aug 1, 2026 – Oct 29, 2026",
+    "agencies": [
+      "ICE ERO (sample)",
+      "HSI (sample)",
+      "Sample City PD MI"
+    ]
+  },
+  "totals": {
+    "cameras": 60,
+    "immigration_searches": 26,
+    "federal_searches": 7,
+    "out_of_state_searches": 52,
+    "unjustified_searches": 207,
+    "agenda_items": 2
+  },
+  "camera_operators": [
+    "Dearborn Heights Police Department",
+    "Dearborn Police Department",
+    "Flock Safety",
+    "Garden City Police Department",
+    "Inkster Police Department",
+    "Romulus Police Department",
+    "Taylor Police Department",
+    "Wayne Police Department"
+  ],
+  "cameras": [
+    {
+      "lat": 42.2982113,
+      "lng": -83.2829898,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3118122,
+      "lng": -83.3111527,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3116346,
+      "lng": -83.3093797,
+      "operator": "Inkster Police Department"
+    },
+    {
+      "lat": 42.3255219,
+      "lng": -83.3296097,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3253791,
+      "lng": -83.3310859,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3256453,
+      "lng": -83.3337616,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.2607781,
+      "lng": -83.2707838,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2607705,
+      "lng": -83.2705243,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2616095,
+      "lng": -83.2701532,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2620588,
+      "lng": -83.2703726,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2675514,
+      "lng": -83.3091336,
+      "operator": "Romulus Police Department"
+    },
+    {
+      "lat": 42.2687476,
+      "lng": -83.30887,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2692432,
+      "lng": -83.289416,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2685192,
+      "lng": -83.2896951,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2685808,
+      "lng": -83.2883913,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2553116,
+      "lng": -83.2836648,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2714686,
+      "lng": -83.2700478,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2715494,
+      "lng": -83.2703217,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2610447,
+      "lng": -83.3093475,
+      "operator": "Romulus Police Department"
+    },
+    {
+      "lat": 42.2666944,
+      "lng": -83.3482287,
+      "operator": "Romulus Police Department"
+    },
+    {
+      "lat": 42.2661575,
+      "lng": -83.3290127,
+      "operator": "Romulus Police Department"
+    },
+    {
+      "lat": 42.2800128,
+      "lng": -83.3386482,
+      "operator": "Inkster Police Department"
+    },
+    {
+      "lat": 42.2752808,
+      "lng": -83.3286207,
+      "operator": "Inkster Police Department"
+    },
+    {
+      "lat": 42.296116,
+      "lng": -83.3297997,
+      "operator": "Inkster Police Department"
+    },
+    {
+      "lat": 42.2826804,
+      "lng": -83.309017,
+      "operator": "Inkster Police Department"
+    },
+    {
+      "lat": 42.3001479,
+      "lng": -83.3106119,
+      "operator": "Inkster Police Department"
+    },
+    {
+      "lat": 42.3263241,
+      "lng": -83.3121481,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.326021,
+      "lng": -83.3131263,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3128176,
+      "lng": -83.3110362,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3114652,
+      "lng": -83.3304024,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.311953,
+      "lng": -83.3306874,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3112898,
+      "lng": -83.3400273,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3115449,
+      "lng": -83.3494096,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3116069,
+      "lng": -83.3497001,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.283331,
+      "lng": -83.2712715,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2833918,
+      "lng": -83.2710809,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2970645,
+      "lng": -83.2715267,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.297446,
+      "lng": -83.284947,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2976053,
+      "lng": -83.2853027,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2977151,
+      "lng": -83.2853594,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.304958,
+      "lng": -83.2859515,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3122701,
+      "lng": -83.28595,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3121416,
+      "lng": -83.2859447,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3257956,
+      "lng": -83.2729087,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3255111,
+      "lng": -83.2726281,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3249618,
+      "lng": -83.2724455,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3264867,
+      "lng": -83.2722716,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2815207,
+      "lng": -83.2830553,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3264152,
+      "lng": -83.2871558,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3263284,
+      "lng": -83.3307742,
+      "operator": "Garden City Police Department"
+    },
+    {
+      "lat": 42.3265097,
+      "lng": -83.3024275,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3271649,
+      "lng": -83.2730478,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3018334,
+      "lng": -83.2717692,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3262873,
+      "lng": -83.300471,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2675775,
+      "lng": -83.3484026,
+      "operator": "Wayne Police Department"
+    },
+    {
+      "lat": 42.3039286,
+      "lng": -83.3298383,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3041431,
+      "lng": -83.3303509,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.31022,
+      "lng": -83.301047,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.2959309,
+      "lng": -83.3002512,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3266581,
+      "lng": -83.2858016,
+      "operator": "Flock Safety"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "michigan-ave",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "Michigan Ave corridor",
+        "es": "Corredor de Michigan Ave",
+        "ht": "Koridò Michigan Ave",
+        "ar": "ممر شارع ميشيغان"
+      },
+      "camera_count": 5,
+      "nearest_m": 9,
+      "operators": [
+        "Dearborn Police Department",
+        "Flock Safety"
+      ]
+    },
+    {
+      "id": "inkster-rd",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "Inkster Rd corridor",
+        "es": "Corredor de Inkster Rd",
+        "ht": "Koridò Inkster Rd",
+        "ar": "ممر طريق إنكستر"
+      },
+      "camera_count": 10,
+      "nearest_m": 10,
+      "operators": [
+        "Dearborn Heights Police Department",
+        "Garden City Police Department",
+        "Inkster Police Department",
+        "Romulus Police Department"
+      ]
+    },
+    {
+      "id": "library",
+      "kind": "point",
+      "radius_m": 800,
+      "label": {
+        "en": "Public library",
+        "es": "Biblioteca pública",
+        "ht": "Bibliyotèk piblik",
+        "ar": "المكتبة العامة"
+      },
+      "camera_count": 2,
+      "nearest_m": 458,
+      "operators": [
+        "Flock Safety",
+        "Inkster Police Department"
+      ]
+    },
+    {
+      "id": "city-hall",
+      "kind": "point",
+      "radius_m": 800,
+      "label": {
+        "en": "City Hall",
+        "es": "Ayuntamiento",
+        "ht": "Meri",
+        "ar": "مبنى البلدية"
+      },
+      "camera_count": 2,
+      "nearest_m": 508,
+      "operators": [
+        "Flock Safety",
+        "Inkster Police Department"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "4e2f6fb2b6",
+      "event_type": "out_of_state_search",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "Toledo OH PD (sample); Dallas TX PD (sample); Harris County TX SO (sample)",
+      "count": 52,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 52 searches by agencies in other states, out of 420 searches in total. Agencies include: Toledo OH PD (sample), Dallas TX PD (sample), Harris County TX SO (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 52 searches by agencies in other states, out of 420 searches in total. Agencies include: Toledo OH PD (sample), Dallas TX PD (sample), Harris County TX SO (sample).",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 52 searches by agencies in other states, out of 420 searches in total. Agencies include: Toledo OH PD (sample), Dallas TX PD (sample), Harris County TX SO (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "Toledo OH PD (sample)": 22,
+          "Dallas TX PD (sample)": 21,
+          "Harris County TX SO (sample)": 9
+        },
+        "by_month": {
+          "2026-08": 16,
+          "2026-09": 22,
+          "2026-10": 14
+        },
+        "terms": {
+          "TX": 30,
+          "OH": 22
+        },
+        "by_location": {},
+        "networks_searched_median": 1432
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/finding-4e2f6fb2b6.png",
+        "es": "data/inkster/cards/es/finding-4e2f6fb2b6.png",
+        "ar": "data/inkster/cards/ar/finding-4e2f6fb2b6.png"
+      }
+    },
+    {
+      "id": "6655b8f88f",
+      "event_type": "federal_search",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "FBI (sample)",
+      "count": 7,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 7 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 7 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample).",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 7 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "FBI (sample)": 7
+        },
+        "by_month": {
+          "2026-08": 1,
+          "2026-09": 4,
+          "2026-10": 2
+        },
+        "terms": {
+          "FBI": 7
+        },
+        "by_location": {},
+        "networks_searched_median": 2069
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/finding-6655b8f88f.png",
+        "es": "data/inkster/cards/es/finding-6655b8f88f.png",
+        "ar": "data/inkster/cards/ar/finding-6655b8f88f.png"
+      }
+    },
+    {
+      "id": "717ea32f1d",
+      "event_type": "no_justification",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "Sample City PD MI; Sample County Sheriff MI; Dallas TX PD (sample); Toledo OH PD (sample); ICE ERO (sample)",
+      "count": 207,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 207 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD MI, Sample County Sheriff MI, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 207 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD MI, Sample County Sheriff MI, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample).",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 207 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD MI, Sample County Sheriff MI, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "Sample City PD MI": 118,
+          "Sample County Sheriff MI": 39,
+          "Dallas TX PD (sample)": 13,
+          "Toledo OH PD (sample)": 12,
+          "ICE ERO (sample)": 9,
+          "FBI (sample)": 5,
+          "Harris County TX SO (sample)": 4,
+          "HSI (sample)": 4,
+          "Sample Township PD MI": 3
+        },
+        "by_month": {
+          "2026-08": 68,
+          "2026-09": 84,
+          "2026-10": 55
+        },
+        "terms": {
+          "no case number": 84,
+          "vague reason": 148
+        },
+        "by_location": {},
+        "networks_searched_median": 1790
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/finding-717ea32f1d.png",
+        "es": "data/inkster/cards/es/finding-717ea32f1d.png",
+        "ar": "data/inkster/cards/ar/finding-717ea32f1d.png"
+      }
+    },
+    {
+      "id": "f3ca28bf3b",
+      "event_type": "immigration_search",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "ICE ERO (sample); HSI (sample); Sample City PD MI",
+      "count": 26,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 26 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD MI.",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 26 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD MI.",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 26 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD MI."
+      },
+      "breakdown": {
+        "by_agency": {
+          "ICE ERO (sample)": 14,
+          "HSI (sample)": 10,
+          "Sample City PD MI": 2
+        },
+        "by_month": {
+          "2026-08": 7,
+          "2026-09": 11,
+          "2026-10": 8
+        },
+        "terms": {
+          "ICE": 14,
+          "HSI": 10,
+          "IMMIGRATION": 2
+        },
+        "by_location": {},
+        "networks_searched_median": 2505
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/finding-f3ca28bf3b.png",
+        "es": "data/inkster/cards/es/finding-f3ca28bf3b.png",
+        "ar": "data/inkster/cards/ar/finding-f3ca28bf3b.png"
+      }
+    },
+    {
+      "id": "1b21449ee8",
+      "event_type": "alpr_contract",
+      "action": "new_contract",
+      "ask": "oppose",
+      "risk_level": "medium",
+      "body": "city-council",
+      "source_file": "SAMPLE_agenda.pdf",
+      "page": 7,
+      "meeting_date": "November 24, 2026",
+      "agency": "Police Department",
+      "vendor": "Flock Safety",
+      "summaries": {
+        "en": "[mock] The agenda includes a license plate camera item.",
+        "es": "[mock Spanish] [mock] The agenda includes a license plate camera item.",
+        "ar": "[mock Arabic] [mock] The agenda includes a license plate camera item."
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/finding-1b21449ee8.png",
+        "es": "data/inkster/cards/es/finding-1b21449ee8.png",
+        "ar": "data/inkster/cards/ar/finding-1b21449ee8.png"
+      }
+    },
+    {
+      "id": "861b71d002",
+      "event_type": "alpr_contract",
+      "action": "new_contract",
+      "ask": "oppose",
+      "risk_level": "medium",
+      "body": "city-council",
+      "source_file": "SAMPLE_agenda.pdf",
+      "page": 11,
+      "meeting_date": "November 24, 2026",
+      "agency": "Police Department",
+      "vendor": "Flock Safety",
+      "summaries": {
+        "en": "[mock] The agenda includes a license plate camera item.",
+        "es": "[mock Spanish] [mock] The agenda includes a license plate camera item.",
+        "ar": "[mock Arabic] [mock] The agenda includes a license plate camera item."
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/finding-861b71d002.png",
+        "es": "data/inkster/cards/es/finding-861b71d002.png",
+        "ar": "data/inkster/cards/ar/finding-861b71d002.png"
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "finding_id": "1b21449ee8",
+      "date": "2026-11-24",
+      "days_until": 6,
+      "body": "city-council",
+      "event_type": "alpr_contract",
+      "action": "new_contract",
+      "ask": "oppose",
+      "risk_level": "medium",
+      "summaries": {
+        "en": "[mock] The agenda includes a license plate camera item.",
+        "es": "[mock Spanish] [mock] The agenda includes a license plate camera item.",
+        "ar": "[mock Arabic] [mock] The agenda includes a license plate camera item."
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/alert-1b21449ee8.png",
+        "es": "data/inkster/cards/es/alert-1b21449ee8.png",
+        "ar": "data/inkster/cards/ar/alert-1b21449ee8.png"
+      }
+    },
+    {
+      "finding_id": "861b71d002",
+      "date": "2026-11-24",
+      "days_until": 6,
+      "body": "city-council",
+      "event_type": "alpr_contract",
+      "action": "new_contract",
+      "ask": "oppose",
+      "risk_level": "medium",
+      "summaries": {
+        "en": "[mock] The agenda includes a license plate camera item.",
+        "es": "[mock Spanish] [mock] The agenda includes a license plate camera item.",
+        "ar": "[mock Arabic] [mock] The agenda includes a license plate camera item."
+      },
+      "cards": {
+        "en": "data/inkster/cards/en/alert-861b71d002.png",
+        "es": "data/inkster/cards/es/alert-861b71d002.png",
+        "ar": "data/inkster/cards/ar/alert-861b71d002.png"
+      }
+    }
+  ],
+  "next_meeting": "2026-11-24",
+  "watch": [
+    {
+      "id": "tlaib-federal-funding-bill",
+      "label": {
+        "en": "Federal bill to bar federal funding for Flock-style surveillance",
+        "es": "Proyecto de ley federal para prohibir fondos federales para vigilancia tipo Flock",
+        "ht": "Pwojè lwa federal pou entèdi lajan federal pou siveyans tip Flock",
+        "ar": "مشروع قانون فيدرالي لمنع التمويل الفيدرالي لمراقبة على غرار Flock"
+      },
+      "status": {
+        "en": "Introduced by Rep. Rashida Tlaib at a press conference in Inkster on Oct 14, 2026.",
+        "es": "Presentado por la representante Rashida Tlaib en una conferencia de prensa en Inkster el 14 de octubre de 2026.",
+        "ht": "Rep. Rashida Tlaib prezante l nan yon konferans pou laprès nan Inkster 14 oktòb 2026.",
+        "ar": "قدّمته النائبة رشيدة طليب في مؤتمر صحفي في إنكستر في 14 أكتوبر 2026."
+      },
+      "checked": "2026-11-15",
+      "source_name": "Michigan Advance",
+      "source_url": "https://www.newsfromthestates.com/node/432712",
+      "unverified": true
+    }
+  ],
+  "placement": {
+    "groups": [
+      {
+        "fb_low": 1,
+        "fb_high": 8,
+        "per_10km_road": 0.72,
+        "cameras": 3,
+        "tracts": 9
+      },
+      {
+        "fb_low": 9,
+        "fb_high": 25,
+        "per_10km_road": 3.69,
+        "cameras": 15,
+        "tracts": 9
+      },
+      {
+        "fb_low": 26,
+        "fb_high": 39,
+        "per_10km_road": 1.83,
+        "cameras": 8,
+        "tracts": 9
+      },
+      {
+        "fb_low": 40,
+        "fb_high": 51,
+        "per_10km_road": 0.64,
+        "cameras": 3,
+        "tracts": 9
+      }
+    ],
+    "ratio": 0.89,
+    "acs_year": "SAMPLE",
+    "chart": "data/inkster/cards/placement.png"
+  },
+  "partners": [],
+  "tips": {
+    "email": "unwatchedorg@proton.me"
+  },
+  "voices": {
+    "count": 0,
+    "stances": {},
+    "themes": {},
+    "quotes": []
+  },
+  "call_script": {
+    "en": "Hi, I live in Inkster, MI. I'm calling about license plate reader cameras. I'd like the council to publish every agency that can search our camera data, block access for immigration enforcement and out-of-state agencies, and hold a public vote before any new surveillance contract. Thank you.",
+    "es": "Hola, vivo en Inkster, MI. Llamo por las cámaras lectoras de placas. Pido que el concejo publique todas las agencias que pueden buscar en los datos de nuestras cámaras, bloquee el acceso a las autoridades de inmigración y a agencias de otros estados, y someta a votación pública cualquier nuevo contrato de vigilancia. Gracias.",
+    "ar": "مرحباً، أنا أسكن في Inkster, MI. أتصل بخصوص كاميرات قراءة لوحات السيارات. أطلب من المجلس نشر قائمة بكل جهة تستطيع البحث في بيانات كاميراتنا، ومنع وصول سلطات الهجرة والجهات من خارج الولاية، وإجراء تصويت علني قبل أي عقد مراقبة جديد. شكراً."
+  },
+  "call_script_support": {
+    "en": "Hi, I live in Inkster, MI. I'm calling to support ending the license plate reader camera program. Please vote yes to remove the cameras and delete the data they've collected. Thank you.",
+    "es": "Hola, vivo en Inkster, MI. Llamo para apoyar que se termine el programa de cámaras lectoras de placas. Por favor voten sí para retirar las cámaras y borrar los datos que han recopilado. Gracias.",
+    "ar": "مرحباً، أنا أسكن في Inkster, MI. أتصل لدعم إنهاء برنامج كاميرات قراءة لوحات السيارات. أرجو التصويت بنعم لإزالة الكاميرات وحذف البيانات التي جمعتها. شكراً."
+  },
+  "call_targets": [
+    {
+      "label": {
+        "en": "Inkster City Clerk",
+        "es": "Secretaria Municipal de Inkster",
+        "ar": "كاتب مدينة إنكستر"
+      },
+      "phone": "3135639770",
+      "email": "clerk@cityofinkster.com",
+      "role": "Agendas and council records"
+    },
+    {
+      "label": {
+        "en": "Inkster City Hall",
+        "es": "Ayuntamiento de Inkster",
+        "ar": "دار بلدية إنكستر"
+      },
+      "phone": "3135634232"
+    },
+    {
+      "label": {
+        "en": "Rep. Rashida Tlaib (district office)",
+        "es": "Rep. Rashida Tlaib (oficina distrital)",
+        "ar": "النائبة رشيدة طليب"
+      },
+      "phone": "3134636220"
+    }
+  ],
+  "cards": {
+    "summary": {
+      "en": "data/inkster/cards/en/summary.png",
+      "es": "data/inkster/cards/es/summary.png",
+      "ar": "data/inkster/cards/ar/summary.png"
+    },
+    "handout": "data/inkster/cards/handout.pdf",
+    "map": "data/inkster/cards/map.png"
+  },
+  "sources": {
+    "cameras": "OpenStreetMap contributors (ODbL) via Overpass; DeFlock mapping",
+    "cameras_as_of": "2026-11-19T00:46:27Z",
+    "records_model": "mock"
+  },
+  "external_map_url": "https://deflock.me/map",
+  "site_url": "",
+  "historical_votes": [
+    {
+      "date": "2026",
+      "date_display": "2026",
+      "body": "Inkster City Council",
+      "body_id": "city-council",
+      "title": "10-year Flock contract — 20 cameras, drone, gunshot detection",
+      "result": "loss",
+      "summaries": {
+        "en": "Inkster City Council approved a 10-year Flock Safety contract (~$241K/year): expanding from 6 to 20 license plate readers, plus 5 security cameras, 48 gunshot detectors, and a drone.",
+        "es": "El Concejo de Inkster aprobó un contrato de 10 años con Flock Safety (~$241K/año): expansión de 6 a 20 lectores, más cámaras, detectores de disparos y un dron.",
+        "ar": "وافق مجلس مدينة إنكستر على عقد 10 سنوات مع Flock Safety."
+      },
+      "source": "https://www.wxyz.com/news/inkster-expands-flock-camera-program-with-license-plate-readers-drone-and-gunshot-detection-tech"
+    }
+  ]
+}

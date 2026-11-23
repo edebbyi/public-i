@@ -1,0 +1,3176 @@
+[
+  {
+    "id": "detroit-nov-2026",
+    "isSample": true,
+    "city": "Detroit",
+    "citySlug": "detroit",
+    "release": "Nov 2026",
+    "range": "Aug 1 – Oct 29",
+    "total": 420,
+    "counts": {
+      "immigration": 29,
+      "federal": 30,
+      "out_of_state": 27,
+      "no_case_number": 196
+    },
+    "weekly_immigration": [
+      2,
+      6,
+      0,
+      2,
+      3,
+      2,
+      4,
+      0,
+      1,
+      0,
+      5,
+      2,
+      2
+    ],
+    "agencies": [
+      {
+        "name": "ICE ERO",
+        "slug": "ice-ero",
+        "n": 15,
+        "kind": "Federal",
+        "base": "Michigan",
+        "aliases": [
+          "ICE",
+          "ERO",
+          "Immigration Enforcement",
+          "Deportation Unit"
+        ],
+        "description": "Immigration and Customs Enforcement, Enforcement and Removal Operations. Runs the national ALPR network with the highest search volume among federal agencies.",
+        "typicalReach": 2140,
+        "first": "Aug 2",
+        "last": "Oct 24",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 7
+          },
+          {
+            "month": "Sep",
+            "n": 4
+          },
+          {
+            "month": "Oct",
+            "n": 4
+          }
+        ],
+        "noCaseNumber": 8
+      },
+      {
+        "name": "HSI Detroit",
+        "slug": "hsi-detroit",
+        "n": 14,
+        "kind": "Federal",
+        "base": "Michigan",
+        "aliases": [
+          "HSI",
+          "Homeland Security Investigations"
+        ],
+        "description": "Homeland Security Investigations field office. Primarily investigates cross-border crime and human trafficking.",
+        "typicalReach": 1880,
+        "first": "Aug 7",
+        "last": "Oct 22",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 4
+          },
+          {
+            "month": "Sep",
+            "n": 5
+          },
+          {
+            "month": "Oct",
+            "n": 5
+          }
+        ],
+        "noCaseNumber": 7
+      },
+      {
+        "name": "DEA Detroit",
+        "slug": "dea-detroit",
+        "n": 1,
+        "kind": "Federal",
+        "base": "Michigan",
+        "aliases": [
+          "DEA",
+          "Drug Enforcement"
+        ],
+        "description": "Drug Enforcement Administration Detroit field division.",
+        "typicalReach": 1540,
+        "first": "Aug 9",
+        "last": "Aug 9",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 1
+          },
+          {
+            "month": "Sep",
+            "n": 0
+          },
+          {
+            "month": "Oct",
+            "n": 0
+          }
+        ],
+        "noCaseNumber": 1
+      },
+      {
+        "name": "Detroit Police Dept",
+        "slug": "detroit-pd",
+        "n": 294,
+        "kind": "Local police",
+        "base": "Michigan",
+        "aliases": [
+          "DPD",
+          "Detroit PD"
+        ],
+        "description": "Detroit Police Department, the primary local law enforcement agency.",
+        "typicalReach": 420,
+        "first": "Aug 1",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 96
+          },
+          {
+            "month": "Sep",
+            "n": 94
+          },
+          {
+            "month": "Oct",
+            "n": 104
+          }
+        ],
+        "noCaseNumber": 142
+      },
+      {
+        "name": "Wayne County Sheriff",
+        "slug": "wayne-county-sheriff",
+        "n": 69,
+        "kind": "County sheriff",
+        "base": "Michigan",
+        "aliases": [
+          "WCSO",
+          "Wayne County SO"
+        ],
+        "description": "Wayne County Sheriff's Office, with jurisdiction over unincorporated Wayne County and county jails.",
+        "typicalReach": 580,
+        "first": "Aug 2",
+        "last": "Oct 26",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 25
+          },
+          {
+            "month": "Sep",
+            "n": 24
+          },
+          {
+            "month": "Oct",
+            "n": 20
+          }
+        ],
+        "noCaseNumber": 25
+      },
+      {
+        "name": "Ohio State Highway Patrol",
+        "slug": "ohio-shp",
+        "n": 16,
+        "kind": "Out-of-state police",
+        "base": "Ohio",
+        "aliases": [
+          "OSHP",
+          "Ohio Highway Patrol"
+        ],
+        "description": "Ohio's statewide patrol agency, regularly accessing Michigan camera networks.",
+        "typicalReach": 1200,
+        "first": "Aug 1",
+        "last": "Oct 28",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 4
+          },
+          {
+            "month": "Sep",
+            "n": 6
+          },
+          {
+            "month": "Oct",
+            "n": 6
+          }
+        ],
+        "noCaseNumber": 10
+      },
+      {
+        "name": "Indiana State Police",
+        "slug": "indiana-sp",
+        "n": 11,
+        "kind": "Out-of-state police",
+        "base": "Indiana",
+        "aliases": [
+          "ISP",
+          "Indiana SP"
+        ],
+        "description": "Indiana State Police, an out-of-state agency with ALPR network access.",
+        "typicalReach": 980,
+        "first": "Sep 2",
+        "last": "Oct 27",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 0
+          },
+          {
+            "month": "Sep",
+            "n": 4
+          },
+          {
+            "month": "Oct",
+            "n": 7
+          }
+        ],
+        "noCaseNumber": 3
+      }
+    ],
+    "reasons": [
+      {
+        "text": "robbery investigation",
+        "n": 31
+      },
+      {
+        "text": "traffic stop",
+        "n": 29
+      },
+      {
+        "text": "missing persons",
+        "n": 28
+      },
+      {
+        "text": "BOLO",
+        "n": 28
+      },
+      {
+        "text": "misc",
+        "n": 28
+      },
+      {
+        "text": "other",
+        "n": 27
+      },
+      {
+        "text": "suspicious vehicle",
+        "n": 27
+      },
+      {
+        "text": "investigation",
+        "n": 26
+      },
+      {
+        "text": "N/A",
+        "n": 22
+      },
+      {
+        "text": "probation check",
+        "n": 21
+      },
+      {
+        "text": "(no reason given)",
+        "n": 21
+      },
+      {
+        "text": "general inquiry",
+        "n": 21
+      }
+    ],
+    "searches": [
+      {
+        "id": "search-844411ae",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 281,
+        "hasCaseNumber": false,
+        "sourceRow": 1656,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-a6be06b2",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 472,
+        "hasCaseNumber": true,
+        "sourceRow": 1752,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-189a9650",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 252,
+        "hasCaseNumber": true,
+        "sourceRow": 2538,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-39762a46",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 255,
+        "hasCaseNumber": true,
+        "sourceRow": 3061,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-14dd6203",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 583,
+        "hasCaseNumber": false,
+        "sourceRow": 3506,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-8899b5d6",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 423,
+        "hasCaseNumber": true,
+        "sourceRow": 3689,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-e2a89edf",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Ohio State Highway Patrol",
+        "agencySlug": "ohio-shp",
+        "reason": "N/A",
+        "type": "General",
+        "networks": 1343,
+        "hasCaseNumber": false,
+        "sourceRow": 1159,
+        "street": ""
+      },
+      {
+        "id": "search-0db91639",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 258,
+        "hasCaseNumber": false,
+        "sourceRow": 3301,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-5da27077",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 386,
+        "hasCaseNumber": true,
+        "sourceRow": 3425,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-d4aadc67",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 493,
+        "hasCaseNumber": true,
+        "sourceRow": 1061,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-cc83b582",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Indiana State Police",
+        "agencySlug": "indiana-sp",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 1143,
+        "hasCaseNumber": true,
+        "sourceRow": 2638,
+        "street": ""
+      },
+      {
+        "id": "search-8f1df083",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 276,
+        "hasCaseNumber": true,
+        "sourceRow": 2849,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-2dfd46a5",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 318,
+        "hasCaseNumber": true,
+        "sourceRow": 2877,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-f4f90659",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 281,
+        "hasCaseNumber": true,
+        "sourceRow": 3740,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-16a98661",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 410,
+        "hasCaseNumber": true,
+        "sourceRow": 2015,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-f187beda",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 242,
+        "hasCaseNumber": false,
+        "sourceRow": 3110,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-cc626309",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 429,
+        "hasCaseNumber": false,
+        "sourceRow": 3265,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-c10bc324",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 357,
+        "hasCaseNumber": true,
+        "sourceRow": 3672,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-1eff4452",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 560,
+        "hasCaseNumber": false,
+        "sourceRow": 1394,
+        "street": ""
+      },
+      {
+        "id": "search-19b70f36",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 386,
+        "hasCaseNumber": true,
+        "sourceRow": 1617,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-4cd59298",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "felony stop",
+        "type": "General",
+        "networks": 600,
+        "hasCaseNumber": false,
+        "sourceRow": 2048,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-6e44ff55",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "other",
+        "type": "General",
+        "networks": 462,
+        "hasCaseNumber": true,
+        "sourceRow": 2155,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-2cc49377",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 599,
+        "hasCaseNumber": false,
+        "sourceRow": 2260,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-dc0f937a",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 378,
+        "hasCaseNumber": false,
+        "sourceRow": 2387,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-f8944016",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "N/A",
+        "type": "General",
+        "networks": 489,
+        "hasCaseNumber": false,
+        "sourceRow": 2509,
+        "street": ""
+      },
+      {
+        "id": "search-2adcde67",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 473,
+        "hasCaseNumber": true,
+        "sourceRow": 1868,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-4e616e12",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "ICE ERO",
+        "agencySlug": "ice-ero",
+        "reason": "ICE",
+        "type": "Immigration",
+        "networks": 2291,
+        "hasCaseNumber": true,
+        "sourceRow": 1964,
+        "street": "W. Warren Ave"
+      },
+      {
+        "id": "search-b38bb3f3",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 235,
+        "hasCaseNumber": true,
+        "sourceRow": 2113,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-a89f4c00",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 359,
+        "hasCaseNumber": false,
+        "sourceRow": 2202,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-186bdd88",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "ICE ERO",
+        "agencySlug": "ice-ero",
+        "reason": "ICE",
+        "type": "Immigration",
+        "networks": 1974,
+        "hasCaseNumber": false,
+        "sourceRow": 3100,
+        "street": "W. Warren Ave"
+      },
+      {
+        "id": "search-9a2b4cb7",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 257,
+        "hasCaseNumber": true,
+        "sourceRow": 3453,
+        "street": ""
+      },
+      {
+        "id": "search-0313021f",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 321,
+        "hasCaseNumber": true,
+        "sourceRow": 3530,
+        "street": ""
+      },
+      {
+        "id": "search-578b5bd4",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 521,
+        "hasCaseNumber": false,
+        "sourceRow": 1016,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-d31feb0d",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 482,
+        "hasCaseNumber": true,
+        "sourceRow": 1546,
+        "street": ""
+      },
+      {
+        "id": "search-ee61e5f6",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 519,
+        "hasCaseNumber": false,
+        "sourceRow": 1773,
+        "street": "7 Mile Rd"
+      },
+      {
+        "id": "search-8e23b1b6",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "misc",
+        "type": "General",
+        "networks": 523,
+        "hasCaseNumber": true,
+        "sourceRow": 2050,
+        "street": ""
+      },
+      {
+        "id": "search-8489b70f",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "felony stop",
+        "type": "General",
+        "networks": 490,
+        "hasCaseNumber": true,
+        "sourceRow": 2144,
+        "street": "Ford Rd"
+      },
+      {
+        "id": "search-17c32ad1",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Indiana State Police",
+        "agencySlug": "indiana-sp",
+        "reason": "other",
+        "type": "General",
+        "networks": 1144,
+        "hasCaseNumber": false,
+        "sourceRow": 3662,
+        "street": ""
+      },
+      {
+        "id": "search-b154c093",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 591,
+        "hasCaseNumber": true,
+        "sourceRow": 3728,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-50ff9f3f",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 588,
+        "hasCaseNumber": false,
+        "sourceRow": 3893,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-19148971",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 282,
+        "hasCaseNumber": false,
+        "sourceRow": 2067,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-e78a0dd9",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 390,
+        "hasCaseNumber": false,
+        "sourceRow": 2072,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-aded7262",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 236,
+        "hasCaseNumber": true,
+        "sourceRow": 2607,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-22da7e22",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 557,
+        "hasCaseNumber": false,
+        "sourceRow": 2705,
+        "street": ""
+      },
+      {
+        "id": "search-3becf190",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Ohio State Highway Patrol",
+        "agencySlug": "ohio-shp",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 1180,
+        "hasCaseNumber": false,
+        "sourceRow": 3220,
+        "street": ""
+      },
+      {
+        "id": "search-5845e47f",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "HSI Detroit",
+        "agencySlug": "hsi-detroit",
+        "reason": "BOLO",
+        "type": "Immigration",
+        "networks": 1900,
+        "hasCaseNumber": true,
+        "sourceRow": 3471,
+        "street": "Jefferson Ave"
+      },
+      {
+        "id": "search-e92cabb2",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "other",
+        "type": "General",
+        "networks": 759,
+        "hasCaseNumber": true,
+        "sourceRow": 3514,
+        "street": ""
+      },
+      {
+        "id": "search-009e1788",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 470,
+        "hasCaseNumber": true,
+        "sourceRow": 3578,
+        "street": "Grand River Ave"
+      },
+      {
+        "id": "search-7c323a2d",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Indiana State Police",
+        "agencySlug": "indiana-sp",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 1135,
+        "hasCaseNumber": false,
+        "sourceRow": 1912,
+        "street": ""
+      },
+      {
+        "id": "search-7c0b1033",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 375,
+        "hasCaseNumber": false,
+        "sourceRow": 2698,
+        "street": ""
+      },
+      {
+        "id": "search-16b098be",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 264,
+        "hasCaseNumber": true,
+        "sourceRow": 2977,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-cd51e42a",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "HSI Detroit",
+        "agencySlug": "hsi-detroit",
+        "reason": "suspicious vehicle",
+        "type": "Immigration",
+        "networks": 1688,
+        "hasCaseNumber": true,
+        "sourceRow": 3247,
+        "street": ""
+      },
+      {
+        "id": "search-c1169c68",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 274,
+        "hasCaseNumber": false,
+        "sourceRow": 3352,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-16a9c932",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 520,
+        "hasCaseNumber": true,
+        "sourceRow": 3548,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-e0e95933",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 344,
+        "hasCaseNumber": true,
+        "sourceRow": 1442,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-f001a581",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 570,
+        "hasCaseNumber": true,
+        "sourceRow": 1578,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-911092f1",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 379,
+        "hasCaseNumber": true,
+        "sourceRow": 1816,
+        "street": "Woodward Ave"
+      },
+      {
+        "id": "search-5311f858",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 237,
+        "hasCaseNumber": true,
+        "sourceRow": 1984,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-4b3cecbb",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Detroit Police Dept",
+        "agencySlug": "detroit-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 446,
+        "hasCaseNumber": false,
+        "sourceRow": 2321,
+        "street": "Mack Ave"
+      },
+      {
+        "id": "search-b6a87fb3",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "misc",
+        "type": "General",
+        "networks": 715,
+        "hasCaseNumber": false,
+        "sourceRow": 2838,
+        "street": ""
+      }
+    ],
+    "source": "Detroit Police Department ALPR search log, obtained via FOIA request.",
+    "sourceDocument": "DPD ALPR Network Audit Log, Aug–Oct 2026",
+    "sourceUrl": "",
+    "verifiedBy": "PublicEye volunteer team (sample data)"
+  },
+  {
+    "id": "inkster-nov-2026",
+    "isSample": true,
+    "city": "Inkster",
+    "citySlug": "inkster",
+    "release": "Nov 2026",
+    "range": "Aug 1 – Oct 29",
+    "total": 180,
+    "counts": {
+      "immigration": 9,
+      "federal": 9,
+      "out_of_state": 16,
+      "no_case_number": 94
+    },
+    "weekly_immigration": [
+      2,
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    "agencies": [
+      {
+        "name": "ICE ERO",
+        "slug": "ice-ero",
+        "n": 9,
+        "kind": "Federal",
+        "base": "Michigan",
+        "aliases": [
+          "ICE",
+          "ERO"
+        ],
+        "description": "Immigration and Customs Enforcement, Enforcement and Removal Operations.",
+        "typicalReach": 2140,
+        "first": "Aug 1",
+        "last": "Oct 26",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 4
+          },
+          {
+            "month": "Sep",
+            "n": 2
+          },
+          {
+            "month": "Oct",
+            "n": 3
+          }
+        ],
+        "noCaseNumber": 2
+      },
+      {
+        "name": "Inkster Police Dept",
+        "slug": "inkster-pd",
+        "n": 111,
+        "kind": "Local police",
+        "base": "Michigan",
+        "aliases": [
+          "IPD",
+          "Inkster PD"
+        ],
+        "description": "Inkster Police Department, the primary local law enforcement agency.",
+        "typicalReach": 180,
+        "first": "Aug 1",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 42
+          },
+          {
+            "month": "Sep",
+            "n": 39
+          },
+          {
+            "month": "Oct",
+            "n": 30
+          }
+        ],
+        "noCaseNumber": 54
+      },
+      {
+        "name": "Wayne County Sheriff",
+        "slug": "wayne-county-sheriff",
+        "n": 44,
+        "kind": "County sheriff",
+        "base": "Michigan",
+        "aliases": [
+          "WCSO"
+        ],
+        "description": "Wayne County Sheriff's Office.",
+        "typicalReach": 580,
+        "first": "Aug 4",
+        "last": "Oct 26",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 18
+          },
+          {
+            "month": "Sep",
+            "n": 8
+          },
+          {
+            "month": "Oct",
+            "n": 18
+          }
+        ],
+        "noCaseNumber": 26
+      },
+      {
+        "name": "Dearborn Heights PD",
+        "slug": "dearborn-heights-pd",
+        "n": 14,
+        "kind": "Out-of-state police",
+        "base": "Michigan",
+        "aliases": [
+          "DHPD"
+        ],
+        "description": "Dearborn Heights Police Department, a neighboring city agency accessing the network.",
+        "typicalReach": 310,
+        "first": "Aug 2",
+        "last": "Oct 27",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 5
+          },
+          {
+            "month": "Sep",
+            "n": 2
+          },
+          {
+            "month": "Oct",
+            "n": 7
+          }
+        ],
+        "noCaseNumber": 10
+      },
+      {
+        "name": "Ohio State Highway Patrol",
+        "slug": "ohio-shp",
+        "n": 2,
+        "kind": "Out-of-state police",
+        "base": "Ohio",
+        "aliases": [
+          "OSHP"
+        ],
+        "description": "Ohio's statewide patrol agency.",
+        "typicalReach": 1200,
+        "first": "Oct 2",
+        "last": "Oct 23",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 0
+          },
+          {
+            "month": "Sep",
+            "n": 0
+          },
+          {
+            "month": "Oct",
+            "n": 2
+          }
+        ],
+        "noCaseNumber": 2
+      }
+    ],
+    "reasons": [
+      {
+        "text": "narcotics",
+        "n": 17
+      },
+      {
+        "text": "(no reason given)",
+        "n": 14
+      },
+      {
+        "text": "BOLO",
+        "n": 13
+      },
+      {
+        "text": "parole check",
+        "n": 12
+      },
+      {
+        "text": "robbery investigation",
+        "n": 12
+      },
+      {
+        "text": "missing persons",
+        "n": 12
+      },
+      {
+        "text": "suspicious vehicle",
+        "n": 11
+      },
+      {
+        "text": "investigation",
+        "n": 10
+      },
+      {
+        "text": "general inquiry",
+        "n": 10
+      },
+      {
+        "text": "other",
+        "n": 9
+      },
+      {
+        "text": "probation check",
+        "n": 9
+      },
+      {
+        "text": "felony stop",
+        "n": 8
+      }
+    ],
+    "searches": [
+      {
+        "id": "search-9de9d0a2",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 338,
+        "hasCaseNumber": false,
+        "sourceRow": 1149,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-d1bfaa41",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 175,
+        "hasCaseNumber": false,
+        "sourceRow": 1927,
+        "street": ""
+      },
+      {
+        "id": "search-088e905e",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 352,
+        "hasCaseNumber": false,
+        "sourceRow": 1750,
+        "street": ""
+      },
+      {
+        "id": "search-9b25a5d6",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 230,
+        "hasCaseNumber": true,
+        "sourceRow": 1325,
+        "street": ""
+      },
+      {
+        "id": "search-4eef76f2",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 284,
+        "hasCaseNumber": false,
+        "sourceRow": 1345,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-79134269",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 490,
+        "hasCaseNumber": false,
+        "sourceRow": 1933,
+        "street": ""
+      },
+      {
+        "id": "search-90cb9268",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 168,
+        "hasCaseNumber": true,
+        "sourceRow": 2004,
+        "street": ""
+      },
+      {
+        "id": "search-e9d8b54e",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 32,
+        "hasCaseNumber": false,
+        "sourceRow": 1476,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-08c5b994",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 368,
+        "hasCaseNumber": false,
+        "sourceRow": 1693,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-9afd04e5",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "ICE ERO",
+        "agencySlug": "ice-ero",
+        "reason": "deportation",
+        "type": "Immigration",
+        "networks": 2054,
+        "hasCaseNumber": true,
+        "sourceRow": 1747,
+        "street": "Middlebelt Rd"
+      },
+      {
+        "id": "search-057808ed",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 265,
+        "hasCaseNumber": true,
+        "sourceRow": 1760,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-54f62ce1",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "",
+        "type": "General",
+        "networks": 471,
+        "hasCaseNumber": true,
+        "sourceRow": 1886,
+        "street": ""
+      },
+      {
+        "id": "search-25314aad",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 515,
+        "hasCaseNumber": false,
+        "sourceRow": 1218,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-3da70018",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "ICE ERO",
+        "agencySlug": "ice-ero",
+        "reason": "ICE",
+        "type": "Immigration",
+        "networks": 2282,
+        "hasCaseNumber": true,
+        "sourceRow": 1675,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-c04b4cfc",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 290,
+        "hasCaseNumber": false,
+        "sourceRow": 1649,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-4bfd1786",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 604,
+        "hasCaseNumber": false,
+        "sourceRow": 1704,
+        "street": ""
+      },
+      {
+        "id": "search-5704d4f6",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "other",
+        "type": "General",
+        "networks": 49,
+        "hasCaseNumber": true,
+        "sourceRow": 2076,
+        "street": ""
+      },
+      {
+        "id": "search-0a79825b",
+        "date": "Oct 23",
+        "dateIso": "2026-10-23",
+        "agency": "Ohio State Highway Patrol",
+        "agencySlug": "ohio-shp",
+        "reason": "",
+        "type": "General",
+        "networks": 1123,
+        "hasCaseNumber": false,
+        "sourceRow": 1999,
+        "street": ""
+      },
+      {
+        "id": "search-0dda2e37",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "misc",
+        "type": "General",
+        "networks": 615,
+        "hasCaseNumber": true,
+        "sourceRow": 1471,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-9d6c6da2",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 279,
+        "hasCaseNumber": true,
+        "sourceRow": 2057,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-040f5c5f",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 93,
+        "hasCaseNumber": false,
+        "sourceRow": 2103,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-356d8565",
+        "date": "Oct 22",
+        "dateIso": "2026-10-22",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 755,
+        "hasCaseNumber": false,
+        "sourceRow": 2143,
+        "street": ""
+      },
+      {
+        "id": "search-6bbcf05c",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "N/A",
+        "type": "General",
+        "networks": 474,
+        "hasCaseNumber": false,
+        "sourceRow": 1495,
+        "street": ""
+      },
+      {
+        "id": "search-64377867",
+        "date": "Oct 21",
+        "dateIso": "2026-10-21",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 533,
+        "hasCaseNumber": false,
+        "sourceRow": 1519,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-f099ba36",
+        "date": "Oct 20",
+        "dateIso": "2026-10-20",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 156,
+        "hasCaseNumber": true,
+        "sourceRow": 1590,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-06f11c66",
+        "date": "Oct 19",
+        "dateIso": "2026-10-19",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 211,
+        "hasCaseNumber": false,
+        "sourceRow": 1805,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-9b2d9928",
+        "date": "Oct 18",
+        "dateIso": "2026-10-18",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 181,
+        "hasCaseNumber": true,
+        "sourceRow": 1827,
+        "street": ""
+      },
+      {
+        "id": "search-033c8237",
+        "date": "Oct 16",
+        "dateIso": "2026-10-16",
+        "agency": "ICE ERO",
+        "agencySlug": "ice-ero",
+        "reason": "immigration enforcement",
+        "type": "Immigration",
+        "networks": 2181,
+        "hasCaseNumber": false,
+        "sourceRow": 1130,
+        "street": "Middlebelt Rd"
+      },
+      {
+        "id": "search-32e17949",
+        "date": "Oct 16",
+        "dateIso": "2026-10-16",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 226,
+        "hasCaseNumber": true,
+        "sourceRow": 1483,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-9d645108",
+        "date": "Oct 16",
+        "dateIso": "2026-10-16",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 448,
+        "hasCaseNumber": true,
+        "sourceRow": 1968,
+        "street": ""
+      },
+      {
+        "id": "search-c3d159ab",
+        "date": "Oct 15",
+        "dateIso": "2026-10-15",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 236,
+        "hasCaseNumber": false,
+        "sourceRow": 2180,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-36ff6170",
+        "date": "Oct 14",
+        "dateIso": "2026-10-14",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 555,
+        "hasCaseNumber": true,
+        "sourceRow": 1516,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-b10cf93d",
+        "date": "Oct 12",
+        "dateIso": "2026-10-12",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 693,
+        "hasCaseNumber": false,
+        "sourceRow": 1204,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-ae40b7f4",
+        "date": "Oct 10",
+        "dateIso": "2026-10-10",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 50,
+        "hasCaseNumber": false,
+        "sourceRow": 1108,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-3d92ee9e",
+        "date": "Oct 10",
+        "dateIso": "2026-10-10",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "felony stop",
+        "type": "General",
+        "networks": 482,
+        "hasCaseNumber": true,
+        "sourceRow": 1876,
+        "street": ""
+      },
+      {
+        "id": "search-a36ae7db",
+        "date": "Oct 10",
+        "dateIso": "2026-10-10",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 474,
+        "hasCaseNumber": true,
+        "sourceRow": 1977,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-a8863200",
+        "date": "Oct 10",
+        "dateIso": "2026-10-10",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 776,
+        "hasCaseNumber": false,
+        "sourceRow": 2170,
+        "street": ""
+      },
+      {
+        "id": "search-168e11b1",
+        "date": "Oct 9",
+        "dateIso": "2026-10-09",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 11,
+        "hasCaseNumber": false,
+        "sourceRow": 1318,
+        "street": ""
+      },
+      {
+        "id": "search-e0ae4271",
+        "date": "Oct 9",
+        "dateIso": "2026-10-09",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "",
+        "type": "General",
+        "networks": 726,
+        "hasCaseNumber": false,
+        "sourceRow": 2083,
+        "street": ""
+      },
+      {
+        "id": "search-88927694",
+        "date": "Oct 8",
+        "dateIso": "2026-10-08",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 715,
+        "hasCaseNumber": false,
+        "sourceRow": 1374,
+        "street": ""
+      },
+      {
+        "id": "search-010428e9",
+        "date": "Oct 8",
+        "dateIso": "2026-10-08",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 247,
+        "hasCaseNumber": true,
+        "sourceRow": 1896,
+        "street": "Michigan Ave"
+      },
+      {
+        "id": "search-5a20abde",
+        "date": "Oct 8",
+        "dateIso": "2026-10-08",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 453,
+        "hasCaseNumber": false,
+        "sourceRow": 2027,
+        "street": ""
+      },
+      {
+        "id": "search-0f22af37",
+        "date": "Oct 7",
+        "dateIso": "2026-10-07",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 175,
+        "hasCaseNumber": true,
+        "sourceRow": 1117,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-843aeb21",
+        "date": "Oct 7",
+        "dateIso": "2026-10-07",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 719,
+        "hasCaseNumber": false,
+        "sourceRow": 1178,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-56317dc1",
+        "date": "Oct 7",
+        "dateIso": "2026-10-07",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 482,
+        "hasCaseNumber": false,
+        "sourceRow": 1420,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-251fa3bb",
+        "date": "Oct 6",
+        "dateIso": "2026-10-06",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 287,
+        "hasCaseNumber": true,
+        "sourceRow": 1500,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-c159d7e1",
+        "date": "Oct 6",
+        "dateIso": "2026-10-06",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 331,
+        "hasCaseNumber": false,
+        "sourceRow": 1603,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-19248747",
+        "date": "Oct 5",
+        "dateIso": "2026-10-05",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 639,
+        "hasCaseNumber": false,
+        "sourceRow": 1416,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-a1cec1e4",
+        "date": "Oct 5",
+        "dateIso": "2026-10-05",
+        "agency": "Dearborn Heights PD",
+        "agencySlug": "dearborn-heights-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 241,
+        "hasCaseNumber": false,
+        "sourceRow": 1684,
+        "street": ""
+      },
+      {
+        "id": "search-959fcedc",
+        "date": "Oct 4",
+        "dateIso": "2026-10-04",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 270,
+        "hasCaseNumber": false,
+        "sourceRow": 1014,
+        "street": ""
+      },
+      {
+        "id": "search-f25d8bf2",
+        "date": "Oct 4",
+        "dateIso": "2026-10-04",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 3,
+        "hasCaseNumber": false,
+        "sourceRow": 1597,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-64d39217",
+        "date": "Oct 4",
+        "dateIso": "2026-10-04",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 24,
+        "hasCaseNumber": false,
+        "sourceRow": 2066,
+        "street": ""
+      },
+      {
+        "id": "search-d9ab3e1a",
+        "date": "Oct 4",
+        "dateIso": "2026-10-04",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 773,
+        "hasCaseNumber": true,
+        "sourceRow": 2166,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-87234070",
+        "date": "Oct 4",
+        "dateIso": "2026-10-04",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "other",
+        "type": "General",
+        "networks": 294,
+        "hasCaseNumber": true,
+        "sourceRow": 2188,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-750e9336",
+        "date": "Oct 2",
+        "dateIso": "2026-10-02",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 178,
+        "hasCaseNumber": true,
+        "sourceRow": 1121,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-504ab30a",
+        "date": "Oct 2",
+        "dateIso": "2026-10-02",
+        "agency": "Ohio State Highway Patrol",
+        "agencySlug": "ohio-shp",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 1206,
+        "hasCaseNumber": false,
+        "sourceRow": 1609,
+        "street": ""
+      },
+      {
+        "id": "search-b037006f",
+        "date": "Oct 2",
+        "dateIso": "2026-10-02",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "misc",
+        "type": "General",
+        "networks": 12,
+        "hasCaseNumber": false,
+        "sourceRow": 1737,
+        "street": "Cherry Hill Rd"
+      },
+      {
+        "id": "search-20eb0b9c",
+        "date": "Oct 1",
+        "dateIso": "2026-10-01",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 331,
+        "hasCaseNumber": true,
+        "sourceRow": 1239,
+        "street": "Inkster Rd"
+      },
+      {
+        "id": "search-8aea08a4",
+        "date": "Oct 1",
+        "dateIso": "2026-10-01",
+        "agency": "Wayne County Sheriff",
+        "agencySlug": "wayne-county-sheriff",
+        "reason": "warrant",
+        "type": "General",
+        "networks": 629,
+        "hasCaseNumber": false,
+        "sourceRow": 2198,
+        "street": "Telegraph Rd"
+      },
+      {
+        "id": "search-cfc29285",
+        "date": "Oct 1",
+        "dateIso": "2026-10-01",
+        "agency": "Inkster Police Dept",
+        "agencySlug": "inkster-pd",
+        "reason": "other",
+        "type": "General",
+        "networks": 190,
+        "hasCaseNumber": true,
+        "sourceRow": 2253,
+        "street": "Inkster Rd"
+      }
+    ],
+    "source": "Inkster Police Department ALPR search log, obtained via FOIA request.",
+    "sourceDocument": "IPD ALPR Network Audit Log, Aug–Oct 2026",
+    "sourceUrl": "",
+    "verifiedBy": "PublicEye volunteer team (sample data)"
+  },
+  {
+    "id": "miami-dade-nov-2026",
+    "isSample": true,
+    "city": "Miami-Dade",
+    "citySlug": "miami-dade",
+    "release": "Nov 2026",
+    "range": "Aug 1 – Oct 29",
+    "total": 850,
+    "counts": {
+      "immigration": 79,
+      "federal": 99,
+      "out_of_state": 64,
+      "no_case_number": 414
+    },
+    "weekly_immigration": [
+      5,
+      4,
+      4,
+      9,
+      9,
+      4,
+      6,
+      6,
+      8,
+      4,
+      8,
+      10,
+      2
+    ],
+    "agencies": [
+      {
+        "name": "ICE ERO Miami",
+        "slug": "ice-ero-miami",
+        "n": 61,
+        "kind": "Federal",
+        "base": "Florida",
+        "aliases": [
+          "ICE",
+          "ERO",
+          "ICE Miami",
+          "Immigration"
+        ],
+        "description": "ICE Enforcement and Removal Operations, Miami Field Office. One of the busiest ERO offices in the country.",
+        "typicalReach": 2140,
+        "first": "Aug 1",
+        "last": "Oct 28",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 20
+          },
+          {
+            "month": "Sep",
+            "n": 23
+          },
+          {
+            "month": "Oct",
+            "n": 18
+          }
+        ],
+        "noCaseNumber": 25
+      },
+      {
+        "name": "HSI Miami",
+        "slug": "hsi-miami",
+        "n": 18,
+        "kind": "Federal",
+        "base": "Florida",
+        "aliases": [
+          "HSI",
+          "Homeland Security Investigations"
+        ],
+        "description": "Homeland Security Investigations Miami field office.",
+        "typicalReach": 1880,
+        "first": "Aug 6",
+        "last": "Oct 20",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 5
+          },
+          {
+            "month": "Sep",
+            "n": 3
+          },
+          {
+            "month": "Oct",
+            "n": 10
+          }
+        ],
+        "noCaseNumber": 10
+      },
+      {
+        "name": "DEA Miami",
+        "slug": "dea-miami",
+        "n": 20,
+        "kind": "Federal",
+        "base": "Florida",
+        "aliases": [
+          "DEA",
+          "Drug Enforcement"
+        ],
+        "description": "DEA Miami Field Division, one of the highest-volume field offices nationally.",
+        "typicalReach": 1540,
+        "first": "Aug 4",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 9
+          },
+          {
+            "month": "Sep",
+            "n": 8
+          },
+          {
+            "month": "Oct",
+            "n": 3
+          }
+        ],
+        "noCaseNumber": 10
+      },
+      {
+        "name": "Miami-Dade Police",
+        "slug": "miami-dade-pd",
+        "n": 535,
+        "kind": "Local police",
+        "base": "Florida",
+        "aliases": [
+          "MDPD",
+          "Miami PD"
+        ],
+        "description": "Miami-Dade Police Department, the primary county law enforcement agency.",
+        "typicalReach": 850,
+        "first": "Aug 1",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 179
+          },
+          {
+            "month": "Sep",
+            "n": 180
+          },
+          {
+            "month": "Oct",
+            "n": 176
+          }
+        ],
+        "noCaseNumber": 264
+      },
+      {
+        "name": "City of Miami PD",
+        "slug": "miami-city-pd",
+        "n": 116,
+        "kind": "Local police",
+        "base": "Florida",
+        "aliases": [
+          "MPD",
+          "City of Miami Police"
+        ],
+        "description": "City of Miami Police Department, covering the city of Miami proper.",
+        "typicalReach": 650,
+        "first": "Aug 2",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 38
+          },
+          {
+            "month": "Sep",
+            "n": 41
+          },
+          {
+            "month": "Oct",
+            "n": 37
+          }
+        ],
+        "noCaseNumber": 52
+      },
+      {
+        "name": "Broward County Sheriff",
+        "slug": "broward-so",
+        "n": 64,
+        "kind": "Out-of-state police",
+        "base": "Florida",
+        "aliases": [
+          "BSO",
+          "Broward SO"
+        ],
+        "description": "Broward County Sheriff's Office, a neighboring county regularly accessing Miami-Dade networks.",
+        "typicalReach": 720,
+        "first": "Aug 4",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 26
+          },
+          {
+            "month": "Sep",
+            "n": 21
+          },
+          {
+            "month": "Oct",
+            "n": 17
+          }
+        ],
+        "noCaseNumber": 36
+      },
+      {
+        "name": "Florida Highway Patrol",
+        "slug": "fhp",
+        "n": 36,
+        "kind": "Local police",
+        "base": "Florida",
+        "aliases": [
+          "FHP"
+        ],
+        "description": "Florida Highway Patrol, the state's law enforcement agency for traffic and criminal enforcement.",
+        "typicalReach": 1100,
+        "first": "Aug 3",
+        "last": "Oct 29",
+        "monthly": [
+          {
+            "month": "Aug",
+            "n": 11
+          },
+          {
+            "month": "Sep",
+            "n": 14
+          },
+          {
+            "month": "Oct",
+            "n": 11
+          }
+        ],
+        "noCaseNumber": 17
+      }
+    ],
+    "reasons": [
+      {
+        "text": "suspicious vehicle",
+        "n": 70
+      },
+      {
+        "text": "narcotics",
+        "n": 59
+      },
+      {
+        "text": "missing persons",
+        "n": 57
+      },
+      {
+        "text": "investigation",
+        "n": 57
+      },
+      {
+        "text": "stolen vehicle",
+        "n": 52
+      },
+      {
+        "text": "misc",
+        "n": 50
+      },
+      {
+        "text": "parole check",
+        "n": 49
+      },
+      {
+        "text": "BOLO",
+        "n": 45
+      },
+      {
+        "text": "N/A",
+        "n": 45
+      },
+      {
+        "text": "felony stop",
+        "n": 44
+      },
+      {
+        "text": "other",
+        "n": 43
+      },
+      {
+        "text": "traffic stop",
+        "n": 43
+      }
+    ],
+    "searches": [
+      {
+        "id": "search-bf53e7ef",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 854,
+        "hasCaseNumber": false,
+        "sourceRow": 1222,
+        "street": ""
+      },
+      {
+        "id": "search-3254bd51",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 793,
+        "hasCaseNumber": true,
+        "sourceRow": 1297,
+        "street": "NW 7th Ave"
+      },
+      {
+        "id": "search-802a05e0",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Florida Highway Patrol",
+        "agencySlug": "fhp",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 1223,
+        "hasCaseNumber": true,
+        "sourceRow": 1418,
+        "street": ""
+      },
+      {
+        "id": "search-38422552",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 851,
+        "hasCaseNumber": true,
+        "sourceRow": 1766,
+        "street": "Palmetto Expy"
+      },
+      {
+        "id": "search-7b42b252",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 551,
+        "hasCaseNumber": false,
+        "sourceRow": 2307,
+        "street": ""
+      },
+      {
+        "id": "search-386e5ac7",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 752,
+        "hasCaseNumber": true,
+        "sourceRow": 2453,
+        "street": ""
+      },
+      {
+        "id": "search-9933a2b7",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 830,
+        "hasCaseNumber": true,
+        "sourceRow": 3234,
+        "street": "SW 8th St"
+      },
+      {
+        "id": "search-ff8dc5bc",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 771,
+        "hasCaseNumber": false,
+        "sourceRow": 3663,
+        "street": "US-1"
+      },
+      {
+        "id": "search-d6ebfdf0",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 680,
+        "hasCaseNumber": true,
+        "sourceRow": 4215,
+        "street": ""
+      },
+      {
+        "id": "search-6ce7b990",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "DEA Miami",
+        "agencySlug": "dea-miami",
+        "reason": "other",
+        "type": "General",
+        "networks": 1483,
+        "hasCaseNumber": true,
+        "sourceRow": 4496,
+        "street": "NW 36th St"
+      },
+      {
+        "id": "search-cda645b9",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 982,
+        "hasCaseNumber": true,
+        "sourceRow": 4526,
+        "street": "SW 8th St"
+      },
+      {
+        "id": "search-b949f8a8",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 748,
+        "hasCaseNumber": false,
+        "sourceRow": 4538,
+        "street": "SW 8th St"
+      },
+      {
+        "id": "search-f70ca66c",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Florida Highway Patrol",
+        "agencySlug": "fhp",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 1225,
+        "hasCaseNumber": false,
+        "sourceRow": 5163,
+        "street": "Florida Turnpike"
+      },
+      {
+        "id": "search-bdd0bc38",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Florida Highway Patrol",
+        "agencySlug": "fhp",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 999,
+        "hasCaseNumber": false,
+        "sourceRow": 5457,
+        "street": "I-75"
+      },
+      {
+        "id": "search-e324c15a",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Florida Highway Patrol",
+        "agencySlug": "fhp",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 1066,
+        "hasCaseNumber": false,
+        "sourceRow": 5662,
+        "street": "I-75"
+      },
+      {
+        "id": "search-0266dec7",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 921,
+        "hasCaseNumber": true,
+        "sourceRow": 5672,
+        "street": "SW 8th St"
+      },
+      {
+        "id": "search-f44a15f9",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 939,
+        "hasCaseNumber": false,
+        "sourceRow": 6075,
+        "street": ""
+      },
+      {
+        "id": "search-747183c6",
+        "date": "Oct 29",
+        "dateIso": "2026-10-29",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 712,
+        "hasCaseNumber": true,
+        "sourceRow": 6945,
+        "street": "Palmetto Expy"
+      },
+      {
+        "id": "search-d87bf0be",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 740,
+        "hasCaseNumber": true,
+        "sourceRow": 2102,
+        "street": ""
+      },
+      {
+        "id": "search-72085c04",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 909,
+        "hasCaseNumber": false,
+        "sourceRow": 2166,
+        "street": "Flagler St"
+      },
+      {
+        "id": "search-31554c69",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 601,
+        "hasCaseNumber": false,
+        "sourceRow": 2919,
+        "street": ""
+      },
+      {
+        "id": "search-97770edc",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 955,
+        "hasCaseNumber": true,
+        "sourceRow": 3265,
+        "street": "Flagler St"
+      },
+      {
+        "id": "search-8eb1c28e",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "ICE ERO Miami",
+        "agencySlug": "ice-ero-miami",
+        "reason": "robbery investigation",
+        "type": "Immigration",
+        "networks": 2172,
+        "hasCaseNumber": true,
+        "sourceRow": 4584,
+        "street": ""
+      },
+      {
+        "id": "search-7318eb65",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "other",
+        "type": "General",
+        "networks": 876,
+        "hasCaseNumber": false,
+        "sourceRow": 4647,
+        "street": "Flagler St"
+      },
+      {
+        "id": "search-65181488",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 842,
+        "hasCaseNumber": true,
+        "sourceRow": 5639,
+        "street": ""
+      },
+      {
+        "id": "search-64ef1883",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 778,
+        "hasCaseNumber": false,
+        "sourceRow": 6355,
+        "street": ""
+      },
+      {
+        "id": "search-50a3edbd",
+        "date": "Oct 28",
+        "dateIso": "2026-10-28",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "missing persons",
+        "type": "General",
+        "networks": 1004,
+        "hasCaseNumber": false,
+        "sourceRow": 6590,
+        "street": "US-1"
+      },
+      {
+        "id": "search-a6f5ec3d",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 752,
+        "hasCaseNumber": true,
+        "sourceRow": 1232,
+        "street": ""
+      },
+      {
+        "id": "search-51583dbe",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 832,
+        "hasCaseNumber": false,
+        "sourceRow": 1558,
+        "street": "NW 7th Ave"
+      },
+      {
+        "id": "search-28dd57de",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "other",
+        "type": "General",
+        "networks": 738,
+        "hasCaseNumber": true,
+        "sourceRow": 1905,
+        "street": ""
+      },
+      {
+        "id": "search-3aaa669c",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 826,
+        "hasCaseNumber": false,
+        "sourceRow": 3717,
+        "street": "NW 2nd Ave"
+      },
+      {
+        "id": "search-304fb979",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "N/A",
+        "type": "General",
+        "networks": 704,
+        "hasCaseNumber": true,
+        "sourceRow": 3879,
+        "street": "NW 7th Ave"
+      },
+      {
+        "id": "search-3b1a452d",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 1016,
+        "hasCaseNumber": true,
+        "sourceRow": 4085,
+        "street": "US-1"
+      },
+      {
+        "id": "search-45d967ef",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "felony stop",
+        "type": "General",
+        "networks": 857,
+        "hasCaseNumber": true,
+        "sourceRow": 5844,
+        "street": "Palmetto Expy"
+      },
+      {
+        "id": "search-39710738",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "",
+        "type": "General",
+        "networks": 869,
+        "hasCaseNumber": true,
+        "sourceRow": 5960,
+        "street": ""
+      },
+      {
+        "id": "search-ddc148bb",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "ICE ERO Miami",
+        "agencySlug": "ice-ero-miami",
+        "reason": "ERO case",
+        "type": "Immigration",
+        "networks": 2250,
+        "hasCaseNumber": true,
+        "sourceRow": 6467,
+        "street": "Flagler St"
+      },
+      {
+        "id": "search-31f67a8e",
+        "date": "Oct 27",
+        "dateIso": "2026-10-27",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 999,
+        "hasCaseNumber": false,
+        "sourceRow": 6509,
+        "street": "Palmetto Expy"
+      },
+      {
+        "id": "search-06f80092",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "felony stop",
+        "type": "General",
+        "networks": 542,
+        "hasCaseNumber": false,
+        "sourceRow": 1061,
+        "street": ""
+      },
+      {
+        "id": "search-606b3d5f",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "probation check",
+        "type": "General",
+        "networks": 796,
+        "hasCaseNumber": true,
+        "sourceRow": 2594,
+        "street": "Biscayne Blvd"
+      },
+      {
+        "id": "search-d1d8a89b",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "felony stop",
+        "type": "General",
+        "networks": 946,
+        "hasCaseNumber": false,
+        "sourceRow": 2730,
+        "street": "SW 8th St"
+      },
+      {
+        "id": "search-1b8f138e",
+        "date": "Oct 26",
+        "dateIso": "2026-10-26",
+        "agency": "Florida Highway Patrol",
+        "agencySlug": "fhp",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 964,
+        "hasCaseNumber": true,
+        "sourceRow": 4460,
+        "street": ""
+      },
+      {
+        "id": "search-5d285185",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 742,
+        "hasCaseNumber": false,
+        "sourceRow": 1534,
+        "street": ""
+      },
+      {
+        "id": "search-eafdbc4d",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 742,
+        "hasCaseNumber": false,
+        "sourceRow": 1676,
+        "street": "US-1"
+      },
+      {
+        "id": "search-b061ff37",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 919,
+        "hasCaseNumber": true,
+        "sourceRow": 1840,
+        "street": "Flagler St"
+      },
+      {
+        "id": "search-ece53d6e",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "investigation",
+        "type": "General",
+        "networks": 658,
+        "hasCaseNumber": false,
+        "sourceRow": 2436,
+        "street": ""
+      },
+      {
+        "id": "search-cbb576b6",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 873,
+        "hasCaseNumber": false,
+        "sourceRow": 3507,
+        "street": "US-1"
+      },
+      {
+        "id": "search-3012503d",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "traffic stop",
+        "type": "General",
+        "networks": 745,
+        "hasCaseNumber": false,
+        "sourceRow": 3990,
+        "street": "NW 7th Ave"
+      },
+      {
+        "id": "search-d6f7e13b",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 842,
+        "hasCaseNumber": false,
+        "sourceRow": 4532,
+        "street": "Flagler St"
+      },
+      {
+        "id": "search-d99b5d9b",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Florida Highway Patrol",
+        "agencySlug": "fhp",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 1199,
+        "hasCaseNumber": false,
+        "sourceRow": 5168,
+        "street": ""
+      },
+      {
+        "id": "search-8bb6c764",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "robbery investigation",
+        "type": "General",
+        "networks": 719,
+        "hasCaseNumber": false,
+        "sourceRow": 5491,
+        "street": ""
+      },
+      {
+        "id": "search-c05e5ae1",
+        "date": "Oct 25",
+        "dateIso": "2026-10-25",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "misc",
+        "type": "General",
+        "networks": 793,
+        "hasCaseNumber": false,
+        "sourceRow": 6533,
+        "street": ""
+      },
+      {
+        "id": "search-6f7d0790",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "stolen vehicle",
+        "type": "General",
+        "networks": 830,
+        "hasCaseNumber": false,
+        "sourceRow": 1017,
+        "street": ""
+      },
+      {
+        "id": "search-2219ae63",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "other",
+        "type": "General",
+        "networks": 808,
+        "hasCaseNumber": false,
+        "sourceRow": 1113,
+        "street": "Biscayne Blvd"
+      },
+      {
+        "id": "search-0626103f",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "DEA Miami",
+        "agencySlug": "dea-miami",
+        "reason": "other",
+        "type": "General",
+        "networks": 1356,
+        "hasCaseNumber": false,
+        "sourceRow": 1617,
+        "street": "NW 36th St"
+      },
+      {
+        "id": "search-c40f197d",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "general inquiry",
+        "type": "General",
+        "networks": 830,
+        "hasCaseNumber": false,
+        "sourceRow": 1681,
+        "street": "Palmetto Expy"
+      },
+      {
+        "id": "search-0cd070b5",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Broward County Sheriff",
+        "agencySlug": "broward-so",
+        "reason": "parole check",
+        "type": "General",
+        "networks": 848,
+        "hasCaseNumber": false,
+        "sourceRow": 2445,
+        "street": ""
+      },
+      {
+        "id": "search-c36e03a5",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 553,
+        "hasCaseNumber": true,
+        "sourceRow": 3417,
+        "street": ""
+      },
+      {
+        "id": "search-0ec6daf0",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "City of Miami PD",
+        "agencySlug": "miami-city-pd",
+        "reason": "suspicious vehicle",
+        "type": "General",
+        "networks": 526,
+        "hasCaseNumber": false,
+        "sourceRow": 3835,
+        "street": "Biscayne Blvd"
+      },
+      {
+        "id": "search-072b997b",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "narcotics",
+        "type": "General",
+        "networks": 652,
+        "hasCaseNumber": true,
+        "sourceRow": 3867,
+        "street": "Palmetto Expy"
+      },
+      {
+        "id": "search-b07b7add",
+        "date": "Oct 24",
+        "dateIso": "2026-10-24",
+        "agency": "Miami-Dade Police",
+        "agencySlug": "miami-dade-pd",
+        "reason": "BOLO",
+        "type": "General",
+        "networks": 956,
+        "hasCaseNumber": false,
+        "sourceRow": 4509,
+        "street": "SW 8th St"
+      }
+    ],
+    "source": "Miami-Dade Police Department ALPR search log, obtained via public records request.",
+    "sourceDocument": "MDPD ALPR Network Audit Log, Aug–Oct 2026",
+    "sourceUrl": "",
+    "verifiedBy": "PublicEye volunteer team (sample data)"
+  }
+]

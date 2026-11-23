@@ -1,76 +1,21 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <!-- Zero third-party requests, enforced by the browser. -->
-  <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-  <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#C3D6FB">
-  <meta name="description" content="PublicEye shows who is searching your city's license plate cameras and warns neighbors before surveillance votes. No tracking, no sign-up.">
-  <title>PublicEye · Who's searching your plate?</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="landing.js" defer></script>
-</head>
-<body class="landing">
-  <div id="sample-banner" class="sample" hidden></div>
-
-  <header class="top">
-    <a class="brand back" href="index.html"><svg class="eye" width="30" height="22" viewBox="0 0 32 24" aria-hidden="true"><path d="M4 12 Q16 22 28 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.4 13.8 L4 17 M10 15.75 L8.5 19.6 M16 17 L16 21.2 M22 15.75 L23.5 19.6 M25.6 13.8 L28 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> PublicEye</a>
-    <nav id="langs" class="langs" aria-label="Language"></nav>
-  </header>
-
-  <main id="main">
-    <section class="l-hero">
-      <div class="l-logo">
-        <svg class="l-eye" viewBox="0 0 32 24" role="img" aria-label="PublicEye logo: a closed eye"><path d="M4 12 Q16 22 28 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M6.4 13.8 L4 17 M10 15.75 L8.5 19.6 M16 17 L16 21.2 M22 15.75 L23.5 19.6 M25.6 13.8 L28 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-        <span class="l-word">PublicEye</span>
-        <span class="l-tag" id="plate-top"></span>
-      </div>
-      <h1 id="headline"></h1>
-      <p id="subhead" class="l-sub"></p>
-      <a href="#cities" class="btn primary l-cta" id="cta"></a>
-    </section>
-
-    <section id="cities" aria-labelledby="cities-h">
-      <h2 id="cities-h"></h2>
-      <p id="cities-hint" class="hint"></p>
-      <ul id="city-list" class="city-list"></ul>
-    </section>
-
-    <section aria-labelledby="do-h">
-      <h2 id="do-h"></h2>
-      <ol id="steps" class="steps"></ol>
-    </section>
-
-    <section aria-labelledby="safe-h" class="l-safe">
-      <h2 id="safe-h"></h2>
-      <ul id="safe" class="safe-list"></ul>
-    </section>
-
-    <section aria-labelledby="how-h">
-      <h2 id="how-h"></h2>
-      <p id="how-intro" class="hint"></p>
-      <ol id="how" class="how"></ol>
-      <p id="how-note" class="hint small"></p>
-    </section>
-
-    <section aria-labelledby="org-h">
-      <h2 id="org-h"></h2>
-      <p id="org-text"></p>
-      <div class="row wrap">
-        <a id="repo" class="btn" rel="noopener noreferrer" target="_blank" hidden></a>
-        <a id="contact" class="btn" rel="noopener noreferrer" target="_blank" hidden></a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <p id="partners" hidden></p>
-    <p id="foot"></p>
-  </footer>
-  <noscript><p class="noscript">PublicEye shows who is searching your city's license plate cameras. This page needs JavaScript to show local data, and it loads nothing from other websites.</p></noscript>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="./favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unwatched</title>
+    <script>
+      (() => {
+        if(window.__bhldScript)return;window.__bhldScript=true;
+        const d=document,s=d.createElement("script");s.type="module";
+        s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BpIvVRkt.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DSCyY9v0.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

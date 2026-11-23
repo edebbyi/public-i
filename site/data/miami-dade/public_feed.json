@@ -1,0 +1,3932 @@
+{
+  "generated_at": "2026-11-18T21:00",
+  "city_id": "miami-dade",
+  "sample": false,
+  "city": {
+    "name": "Miami-Dade",
+    "state": "FL",
+    "display_name": "Miami-Dade, FL"
+  },
+  "bbox": [
+    25.55,
+    -80.5,
+    25.98,
+    -80.11
+  ],
+  "languages": [
+    "en",
+    "es",
+    "ht"
+  ],
+  "bodies": {
+    "miami-dade-county": {
+      "en": "Miami-Dade County Commission",
+      "es": "Comisión del Condado Miami-Dade",
+      "ht": "Komisyon Konte Miami-Dade"
+    },
+    "city-of-miami": {
+      "en": "City of Miami Commission",
+      "es": "Comisión de la Ciudad de Miami",
+      "ht": "Komisyon Vil Miami"
+    },
+    "miami-beach": {
+      "en": "Miami Beach Commission",
+      "es": "Comisión de Miami Beach",
+      "ht": "Komisyon Miami Beach"
+    },
+    "doral": {
+      "en": "Doral City Council",
+      "es": "Concejo Municipal de Doral",
+      "ht": "Konsèy Minisipal Doral"
+    },
+    "coral-gables": {
+      "en": "Coral Gables Commission",
+      "es": "Comisión de Coral Gables",
+      "ht": "Komisyon Coral Gables"
+    },
+    "miami-beach-city-commission": {
+      "en": "Miami Beach City Commission",
+      "es": "Comisión de la Ciudad de Miami Beach",
+      "ht": "Komisyon Vil Miami Beach"
+    }
+  },
+  "lead": {
+    "kind": "immigration_search",
+    "count": 19,
+    "total_searches": 420,
+    "date_range": "Aug 1, 2026 – Oct 29, 2026",
+    "agencies": [
+      "ICE ERO (sample)",
+      "HSI (sample)",
+      "Sample City PD FL"
+    ]
+  },
+  "totals": {
+    "cameras": 668,
+    "immigration_searches": 19,
+    "federal_searches": 2,
+    "out_of_state_searches": 47,
+    "unjustified_searches": 186,
+    "agenda_items": 2
+  },
+  "camera_operators": [
+    "Axis Communications",
+    "Flock Safety",
+    "Florida Int'l University",
+    "Florida International University",
+    "Florida Internationl University",
+    "Genetec",
+    "Hikvision",
+    "Leonardo",
+    "Motorola Solutions",
+    "Motorola Solutions;",
+    "RedSpeed",
+    "Rekor"
+  ],
+  "cameras": [
+    {
+      "lat": 25.7956137,
+      "lng": -80.1374405,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7954134,
+      "lng": -80.1373672,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.9307661,
+      "lng": -80.2950678,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9307822,
+      "lng": -80.2946153,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9744674,
+      "lng": -80.1501678,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9760118,
+      "lng": -80.1422644,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.9746221,
+      "lng": -80.1420137,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.754059,
+      "lng": -80.2039887,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7743637,
+      "lng": -80.1884909,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7635319,
+      "lng": -80.2856546,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7640879,
+      "lng": -80.2591784,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7640876,
+      "lng": -80.2591849,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7903282,
+      "lng": -80.1683224,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.978698,
+      "lng": -80.3924092,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9712096,
+      "lng": -80.247044,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9784127,
+      "lng": -80.391086,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8689369,
+      "lng": -80.3224352,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.890714,
+      "lng": -80.226982,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9695389,
+      "lng": -80.2466035,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9695288,
+      "lng": -80.2466125,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.8842228,
+      "lng": -80.2266586,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8825923,
+      "lng": -80.2268205,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8941572,
+      "lng": -80.2271489,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8451672,
+      "lng": -80.2252434,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8392845,
+      "lng": -80.2251068,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.8326738,
+      "lng": -80.2086189,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8606551,
+      "lng": -80.2259992,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8252493,
+      "lng": -80.2082772,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8318618,
+      "lng": -80.2250718,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.6854951,
+      "lng": -80.4016999,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7966992,
+      "lng": -80.3847427,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7968041,
+      "lng": -80.3682594,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9728302,
+      "lng": -80.2467162,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8393703,
+      "lng": -80.3040015,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8972973,
+      "lng": -80.2356094,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7979894,
+      "lng": -80.2030771,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9477364,
+      "lng": -80.1844593,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8247895,
+      "lng": -80.2158005,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8035806,
+      "lng": -80.2031526,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7973382,
+      "lng": -80.3692047,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8820765,
+      "lng": -80.2674501,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9728335,
+      "lng": -80.2064663,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6824394,
+      "lng": -80.4163079,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8073702,
+      "lng": -80.3031408,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9755247,
+      "lng": -80.2946926,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9788322,
+      "lng": -80.3588342,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6593471,
+      "lng": -80.3102623,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6596198,
+      "lng": -80.3101586,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9767744,
+      "lng": -80.2790029,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6597367,
+      "lng": -80.3023602,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6745671,
+      "lng": -80.3107104,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7830121,
+      "lng": -80.3796103,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7889305,
+      "lng": -80.3845778,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.978622,
+      "lng": -80.3104442,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9788328,
+      "lng": -80.3442513,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9784859,
+      "lng": -80.3434,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9788979,
+      "lng": -80.3125779,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9791361,
+      "lng": -80.2864122,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6739765,
+      "lng": -80.3108089,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8969723,
+      "lng": -80.2100861,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7733151,
+      "lng": -80.1915719,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7504838,
+      "lng": -80.2304252,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7461525,
+      "lng": -80.2211804,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7504635,
+      "lng": -80.2378519,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7502154,
+      "lng": -80.2385834,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7505446,
+      "lng": -80.2383691,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.749981,
+      "lng": -80.2362823,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7499817,
+      "lng": -80.2466947,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.773571,
+      "lng": -80.187888,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8498591,
+      "lng": -80.1847736,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.750422,
+      "lng": -80.2464861,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7827497,
+      "lng": -80.2393277,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7867009,
+      "lng": -80.2394185,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7871506,
+      "lng": -80.239721,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7788868,
+      "lng": -80.264161,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7633899,
+      "lng": -80.2955977,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7632716,
+      "lng": -80.2959414,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7787694,
+      "lng": -80.2637414,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6738618,
+      "lng": -80.3191104,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7640453,
+      "lng": -80.2446504,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8252727,
+      "lng": -80.1867924,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8162675,
+      "lng": -80.2730761,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7688037,
+      "lng": -80.3619985,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7620573,
+      "lng": -80.3683279,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.767713,
+      "lng": -80.3690757,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7789916,
+      "lng": -80.2555042,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.699659,
+      "lng": -80.1620406,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.699721,
+      "lng": -80.1618494,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7946999,
+      "lng": -80.2235674,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9442939,
+      "lng": -80.1873883,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7948296,
+      "lng": -80.2228835,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7839575,
+      "lng": -80.2150841,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7871537,
+      "lng": -80.2148634,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7876803,
+      "lng": -80.2147024,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7282144,
+      "lng": -80.2536872,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8096165,
+      "lng": -80.2235802,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7651533,
+      "lng": -80.2376796,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7671916,
+      "lng": -80.2010186,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7818467,
+      "lng": -80.2007785,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.782138,
+      "lng": -80.1997215,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7734463,
+      "lng": -80.2148176,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7741837,
+      "lng": -80.1948327,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7141887,
+      "lng": -80.2771056,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7240357,
+      "lng": -80.2650024,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6996974,
+      "lng": -80.1618159,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6996,
+      "lng": -80.1620144,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7708969,
+      "lng": -80.2879303,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7577149,
+      "lng": -80.2050763,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8457316,
+      "lng": -80.2337062,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7087177,
+      "lng": -80.2907273,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7663784,
+      "lng": -80.2006809,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7735156,
+      "lng": -80.1870005,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7977761,
+      "lng": -80.1990422,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7990655,
+      "lng": -80.1990891,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8007749,
+      "lng": -80.1991726,
+      "operator": "Leonardo"
+    },
+    {
+      "lat": 25.8015314,
+      "lng": -80.1991789,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8039118,
+      "lng": -80.1992561,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8010066,
+      "lng": -80.2032537,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8000773,
+      "lng": -80.1992554,
+      "operator": "Leonardo"
+    },
+    {
+      "lat": 25.80396,
+      "lng": -80.1973238,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8000604,
+      "lng": -80.1950346,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7955246,
+      "lng": -80.1944006,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7833059,
+      "lng": -80.1938917,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7846054,
+      "lng": -80.1964963,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7781543,
+      "lng": -80.1903401,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7507283,
+      "lng": -80.2299767,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6261358,
+      "lng": -80.414332,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7635232,
+      "lng": -80.2876214,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8091296,
+      "lng": -80.3253831,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8474492,
+      "lng": -80.1847184,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8454324,
+      "lng": -80.1846042,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8440802,
+      "lng": -80.1927311,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8037165,
+      "lng": -80.2053406,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6201869,
+      "lng": -80.374125,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.674439,
+      "lng": -80.3025026,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7955914,
+      "lng": -80.198955,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8119411,
+      "lng": -80.2645703,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8255057,
+      "lng": -80.2734679,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.826765,
+      "lng": -80.2733927,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8249528,
+      "lng": -80.2737576,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8247669,
+      "lng": -80.2735737,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.822187,
+      "lng": -80.2806012,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8664576,
+      "lng": -80.3218233,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8424801,
+      "lng": -80.3060925,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8239864,
+      "lng": -80.2819585,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8230755,
+      "lng": -80.2792803,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9121964,
+      "lng": -80.163279,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9107228,
+      "lng": -80.1632066,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8874165,
+      "lng": -80.1639087,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7913785,
+      "lng": -80.1594534,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7906092,
+      "lng": -80.1593938,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.790602,
+      "lng": -80.158615,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7914862,
+      "lng": -80.1585333,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7909485,
+      "lng": -80.1624033,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7908728,
+      "lng": -80.1633458,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7904864,
+      "lng": -80.1633399,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7905051,
+      "lng": -80.1623671,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7907125,
+      "lng": -80.1651559,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8096603,
+      "lng": -80.3371074,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7905691,
+      "lng": -80.1650599,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8084226,
+      "lng": -80.2811664,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8083436,
+      "lng": -80.2711455,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8081378,
+      "lng": -80.2693497,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6264753,
+      "lng": -80.4143077,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.626109,
+      "lng": -80.4146825,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.5906127,
+      "lng": -80.3807561,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.5910595,
+      "lng": -80.3808652,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.5984423,
+      "lng": -80.3539449,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7497554,
+      "lng": -80.2555104,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.899486,
+      "lng": -80.1876452,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.899762,
+      "lng": -80.1867514,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9121802,
+      "lng": -80.1874079,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7961238,
+      "lng": -80.368894,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9175293,
+      "lng": -80.2120429,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9174517,
+      "lng": -80.2122799,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9397308,
+      "lng": -80.2814062,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9789186,
+      "lng": -80.2968017,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9796201,
+      "lng": -80.2836025,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.976575,
+      "lng": -80.2790215,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8971141,
+      "lng": -80.3778529,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8678665,
+      "lng": -80.3201926,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9002646,
+      "lng": -80.1781624,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8323592,
+      "lng": -80.2008213,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7973892,
+      "lng": -80.3250508,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7972664,
+      "lng": -80.3249217,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8214423,
+      "lng": -80.280024,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8305384,
+      "lng": -80.2895373,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.817538,
+      "lng": -80.2732918,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6737608,
+      "lng": -80.3189077,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6553602,
+      "lng": -80.3182717,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6557337,
+      "lng": -80.3181079,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6663498,
+      "lng": -80.3224396,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6441323,
+      "lng": -80.3178878,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7732078,
+      "lng": -80.1951663,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6742659,
+      "lng": -80.302446,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8176815,
+      "lng": -80.2731526,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7740098,
+      "lng": -80.2000997,
+      "operator": "Leonardo"
+    },
+    {
+      "lat": 25.7796688,
+      "lng": -80.2394852,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.972829,
+      "lng": -80.2064391,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9740015,
+      "lng": -80.2063645,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8551595,
+      "lng": -80.3155892,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8610723,
+      "lng": -80.3148359,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8589329,
+      "lng": -80.2987251,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8598096,
+      "lng": -80.2987476,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.853837,
+      "lng": -80.3147106,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6449412,
+      "lng": -80.3014749,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7778408,
+      "lng": -80.2890876,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7772006,
+      "lng": -80.2884052,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6798391,
+      "lng": -80.3026915,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7953879,
+      "lng": -80.1976597,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6603148,
+      "lng": -80.2939107,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.807772,
+      "lng": -80.2623205,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6743814,
+      "lng": -80.3029761,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9392484,
+      "lng": -80.277525,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9392393,
+      "lng": -80.2775405,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9783538,
+      "lng": -80.3571149,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9395037,
+      "lng": -80.2775846,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.644433,
+      "lng": -80.3176958,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6832016,
+      "lng": -80.4592582,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8898015,
+      "lng": -80.1634794,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5866663,
+      "lng": -80.3651521,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7133446,
+      "lng": -80.3021429,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7125212,
+      "lng": -80.3019214,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.928008,
+      "lng": -80.1840658,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9740303,
+      "lng": -80.2780992,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9742452,
+      "lng": -80.278108,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7857899,
+      "lng": -80.1405185,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7855177,
+      "lng": -80.1409146,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8951771,
+      "lng": -80.3769801,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6476572,
+      "lng": -80.2892778,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6476451,
+      "lng": -80.2891132,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6555286,
+      "lng": -80.3014431,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.892333,
+      "lng": -80.2918644,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8831364,
+      "lng": -80.2286924,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6860259,
+      "lng": -80.3112374,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8052289,
+      "lng": -80.3387448,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6896129,
+      "lng": -80.2849167,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6846592,
+      "lng": -80.4008389,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6856577,
+      "lng": -80.2980106,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6889609,
+      "lng": -80.298136,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6749019,
+      "lng": -80.2848249,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.68808,
+      "lng": -80.2981043,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6882296,
+      "lng": -80.2849363,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6684243,
+      "lng": -80.2845975,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6445338,
+      "lng": -80.3259005,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.800723,
+      "lng": -80.2480403,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.831324,
+      "lng": -80.2491808,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8446498,
+      "lng": -80.224407,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8168391,
+      "lng": -80.2332333,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8394779,
+      "lng": -80.2172751,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8431187,
+      "lng": -80.2179859,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8416573,
+      "lng": -80.225413,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8281259,
+      "lng": -80.225181,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8619601,
+      "lng": -80.210008,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8623406,
+      "lng": -80.2259337,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8616033,
+      "lng": -80.2185966,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8611182,
+      "lng": -80.2250465,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9243421,
+      "lng": -80.1336584,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8606033,
+      "lng": -80.2412947,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.880091,
+      "lng": -80.2348378,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7935986,
+      "lng": -80.4173349,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7622297,
+      "lng": -80.3733426,
+      "operator": "Hikvision"
+    },
+    {
+      "lat": 25.6822331,
+      "lng": -80.2848796,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7283694,
+      "lng": -80.1561809,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7283511,
+      "lng": -80.1561754,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6832127,
+      "lng": -80.4574781,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6841349,
+      "lng": -80.4479363,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6834512,
+      "lng": -80.4492141,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6827644,
+      "lng": -80.4493873,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9643269,
+      "lng": -80.2459909,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.9642095,
+      "lng": -80.2459971,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.9570094,
+      "lng": -80.2052492,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7967053,
+      "lng": -80.4113341,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8731152,
+      "lng": -80.1240318,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6737105,
+      "lng": -80.2945514,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6747081,
+      "lng": -80.2910595,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8077894,
+      "lng": -80.289063,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8077894,
+      "lng": -80.289063,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9342548,
+      "lng": -80.2448781,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7197571,
+      "lng": -80.2706699,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8082737,
+      "lng": -80.2723255,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8100317,
+      "lng": -80.2648043,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7903746,
+      "lng": -80.3847413,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8461686,
+      "lng": -80.2330362,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8839914,
+      "lng": -80.2084953,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.808557,
+      "lng": -80.2629954,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8667746,
+      "lng": -80.2916234,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9208955,
+      "lng": -80.2939976,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9208955,
+      "lng": -80.2939976,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9205055,
+      "lng": -80.2939923,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9203624,
+      "lng": -80.2934419,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9203616,
+      "lng": -80.293437,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7689987,
+      "lng": -80.1901462,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7951764,
+      "lng": -80.2070846,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7036019,
+      "lng": -80.3025028,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7039746,
+      "lng": -80.2995089,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.811789,
+      "lng": -80.2239293,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7638748,
+      "lng": -80.2870742,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7643438,
+      "lng": -80.2870944,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9391612,
+      "lng": -80.2935451,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6882519,
+      "lng": -80.3033479,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8230248,
+      "lng": -80.2781999,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9570566,
+      "lng": -80.3105137,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9578341,
+      "lng": -80.3108008,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7742471,
+      "lng": -80.1890839,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6730405,
+      "lng": -80.3026402,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7509201,
+      "lng": -80.2045942,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6834691,
+      "lng": -80.1583826,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8989696,
+      "lng": -80.1919189,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.925242,
+      "lng": -80.1956709,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7762472,
+      "lng": -80.1900191,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7607555,
+      "lng": -80.3920734,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8995513,
+      "lng": -80.3585066,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8893419,
+      "lng": -80.2048598,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8896803,
+      "lng": -80.2008364,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8735664,
+      "lng": -80.185854,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7184504,
+      "lng": -80.2519176,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9424188,
+      "lng": -80.2045317,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9423832,
+      "lng": -80.2053525,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9419399,
+      "lng": -80.2049764,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7874983,
+      "lng": -80.3875998,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.884018,
+      "lng": -80.3081566,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9077022,
+      "lng": -80.1554917,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9075639,
+      "lng": -80.1560138,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9140722,
+      "lng": -80.1528168,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9147728,
+      "lng": -80.1529662,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6861912,
+      "lng": -80.4302807,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6861912,
+      "lng": -80.4302807,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9730684,
+      "lng": -80.2101158,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9731325,
+      "lng": -80.2103028,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9726934,
+      "lng": -80.2248994,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9726794,
+      "lng": -80.2249613,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8284222,
+      "lng": -80.2727626,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9205507,
+      "lng": -80.2558224,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.87718,
+      "lng": -80.3097262,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7882847,
+      "lng": -80.3873542,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7896467,
+      "lng": -80.3878613,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7911918,
+      "lng": -80.2314803,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7943524,
+      "lng": -80.2394538,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7862966,
+      "lng": -80.2229811,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7787288,
+      "lng": -80.2066644,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8109351,
+      "lng": -80.2320535,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7701482,
+      "lng": -80.1977138,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7741144,
+      "lng": -80.2025983,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6526256,
+      "lng": -80.2847277,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6526143,
+      "lng": -80.2847268,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8769053,
+      "lng": -80.3281737,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8995127,
+      "lng": -80.3577493,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.899872,
+      "lng": -80.3575168,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8991102,
+      "lng": -80.3577841,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6203093,
+      "lng": -80.3741386,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.620294,
+      "lng": -80.374001,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6201767,
+      "lng": -80.3739946,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7061945,
+      "lng": -80.2608241,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7708158,
+      "lng": -80.1875105,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8361972,
+      "lng": -80.2062626,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.768081,
+      "lng": -80.3838734,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7827955,
+      "lng": -80.3908522,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8106021,
+      "lng": -80.1463687,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8084801,
+      "lng": -80.2652796,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7734131,
+      "lng": -80.1885617,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9733991,
+      "lng": -80.2939564,
+      "operator": "Rekor"
+    },
+    {
+      "lat": 25.714211,
+      "lng": -80.2528315,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8378052,
+      "lng": -80.2057935,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5517379,
+      "lng": -80.3722185,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9702193,
+      "lng": -80.2946957,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9553105,
+      "lng": -80.2453508,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9553002,
+      "lng": -80.2466767,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9572319,
+      "lng": -80.206374,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9272792,
+      "lng": -80.1759946,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.956946,
+      "lng": -80.2063201,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9668168,
+      "lng": -80.2951356,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.688926,
+      "lng": -80.311378,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7331928,
+      "lng": -80.3777509,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7328965,
+      "lng": -80.3788311,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.734043,
+      "lng": -80.3777758,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8945697,
+      "lng": -80.2142595,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.972506,
+      "lng": -80.2258349,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7901721,
+      "lng": -80.3847887,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8933585,
+      "lng": -80.1629837,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8929869,
+      "lng": -80.1627879,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5868568,
+      "lng": -80.3971397,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5959709,
+      "lng": -80.3645157,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5959775,
+      "lng": -80.3643923,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6285161,
+      "lng": -80.3876491,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6279237,
+      "lng": -80.387633,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6279276,
+      "lng": -80.3864754,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6279197,
+      "lng": -80.3862777,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6279482,
+      "lng": -80.3854428,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8288531,
+      "lng": -80.3815562,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.6994275,
+      "lng": -80.1630817,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8278087,
+      "lng": -80.3780219,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.8334566,
+      "lng": -80.3707641,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.8384319,
+      "lng": -80.3819924,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.8383519,
+      "lng": -80.3820179,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.828794,
+      "lng": -80.381543,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.923338,
+      "lng": -80.2920727,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9713834,
+      "lng": -80.2623948,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.971362,
+      "lng": -80.2627369,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9711078,
+      "lng": -80.2626381,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9712248,
+      "lng": -80.2623638,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8550564,
+      "lng": -80.3708682,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8552961,
+      "lng": -80.37103,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8408812,
+      "lng": -80.3822704,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6847421,
+      "lng": -80.1708525,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6847744,
+      "lng": -80.1709295,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8222576,
+      "lng": -80.3613714,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8403888,
+      "lng": -80.3824955,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7459662,
+      "lng": -80.1920681,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8464512,
+      "lng": -80.2327521,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8540033,
+      "lng": -80.2077518,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7842334,
+      "lng": -80.3797524,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6600717,
+      "lng": -80.2882311,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6554419,
+      "lng": -80.3177604,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7544365,
+      "lng": -80.3691263,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7532227,
+      "lng": -80.3694382,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.9279147,
+      "lng": -80.175982,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9284088,
+      "lng": -80.1827693,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7559133,
+      "lng": -80.3030476,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8899435,
+      "lng": -80.3333634,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7600716,
+      "lng": -80.3925328,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7600788,
+      "lng": -80.3925439,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7743156,
+      "lng": -80.1698178,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.5988864,
+      "lng": -80.3624487,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.598459,
+      "lng": -80.3643919,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8903518,
+      "lng": -80.2267322,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8885515,
+      "lng": -80.2265445,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8891747,
+      "lng": -80.2118602,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6019761,
+      "lng": -80.3646486,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6019761,
+      "lng": -80.3646486,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5983574,
+      "lng": -80.3644126,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.5909303,
+      "lng": -80.3661867,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6132537,
+      "lng": -80.3614881,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7293658,
+      "lng": -80.2594865,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8206834,
+      "lng": -80.2288709,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.667173,
+      "lng": -80.3027338,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6676986,
+      "lng": -80.3022126,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.666889,
+      "lng": -80.3019525,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6667708,
+      "lng": -80.3025257,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8405457,
+      "lng": -80.3623734,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8263297,
+      "lng": -80.3618269,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8264066,
+      "lng": -80.3818356,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6705516,
+      "lng": -80.2841237,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.6646452,
+      "lng": -80.4501573,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6646444,
+      "lng": -80.4502109,
+      "operator": "RedSpeed"
+    },
+    {
+      "lat": 25.9272235,
+      "lng": -80.1840964,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8263838,
+      "lng": -80.3821148,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7972069,
+      "lng": -80.3852901,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7709012,
+      "lng": -80.2819892,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7446617,
+      "lng": -80.1743625,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8915181,
+      "lng": -80.356113,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6509349,
+      "lng": -80.3910042,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6508157,
+      "lng": -80.3910033,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8659849,
+      "lng": -80.2867939,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9733508,
+      "lng": -80.2405454,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9734629,
+      "lng": -80.2394443,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.973524,
+      "lng": -80.238394,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.887945,
+      "lng": -80.1643365,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.894001,
+      "lng": -80.1868155,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.776247,
+      "lng": -80.1904017,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7771662,
+      "lng": -80.1916157,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6283574,
+      "lng": -80.3557761,
+      "operator": "RedSpeed"
+    },
+    {
+      "lat": 25.8996627,
+      "lng": -80.1788175,
+      "operator": "Rekor"
+    },
+    {
+      "lat": 25.8997315,
+      "lng": -80.1779919,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9001366,
+      "lng": -80.1785995,
+      "operator": "Rekor"
+    },
+    {
+      "lat": 25.9531987,
+      "lng": -80.1209421,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8208804,
+      "lng": -80.3600885,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8839678,
+      "lng": -80.2388233,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8864114,
+      "lng": -80.2394119,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.887309,
+      "lng": -80.2396321,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8883116,
+      "lng": -80.2399474,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8203159,
+      "lng": -80.3654511,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9089355,
+      "lng": -80.3339486,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8948121,
+      "lng": -80.3401538,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.8840645,
+      "lng": -80.2009268,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8894576,
+      "lng": -80.1608494,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6744758,
+      "lng": -80.291182,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7573889,
+      "lng": -80.189587,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7336282,
+      "lng": -80.3770012,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9728084,
+      "lng": -80.2624136,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9151894,
+      "lng": -80.2591074,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9732829,
+      "lng": -80.2627616,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9772887,
+      "lng": -80.2472228,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9220596,
+      "lng": -80.1700115,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9208618,
+      "lng": -80.1758641,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7596492,
+      "lng": -80.368721,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.754226,
+      "lng": -80.3697097,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7554119,
+      "lng": -80.3705457,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7967925,
+      "lng": -80.3235568,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9626255,
+      "lng": -80.1860567,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6856219,
+      "lng": -80.4015289,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.796903,
+      "lng": -80.3770103,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8983707,
+      "lng": -80.2111743,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.811516,
+      "lng": -80.3692115,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8217402,
+      "lng": -80.3696493,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8209269,
+      "lng": -80.3605566,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8118437,
+      "lng": -80.3693552,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9557686,
+      "lng": -80.1488065,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7609322,
+      "lng": -80.372407,
+      "operator": "Florida Int'l University"
+    },
+    {
+      "lat": 25.7549313,
+      "lng": -80.3379311,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.9255364,
+      "lng": -80.1700923,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7595518,
+      "lng": -80.3690329,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.753074,
+      "lng": -80.3692813,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7548947,
+      "lng": -80.3716908,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.8705116,
+      "lng": -80.3793852,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6636614,
+      "lng": -80.2825131,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7547253,
+      "lng": -80.3414146,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7551354,
+      "lng": -80.3319255,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7551509,
+      "lng": -80.329479,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7481302,
+      "lng": -80.3029425,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.750037,
+      "lng": -80.3033719,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7500506,
+      "lng": -80.3031608,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.760917,
+      "lng": -80.3037301,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.6636631,
+      "lng": -80.2825137,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9796707,
+      "lng": -80.2816764,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9795823,
+      "lng": -80.2816014,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7579043,
+      "lng": -80.3790822,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7581831,
+      "lng": -80.3785871,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7567019,
+      "lng": -80.381788,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7564202,
+      "lng": -80.3816928,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7565458,
+      "lng": -80.3839708,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.8008546,
+      "lng": -80.3373259,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.9214412,
+      "lng": -80.171763,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.9284347,
+      "lng": -80.188363,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8901425,
+      "lng": -80.1869692,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7606189,
+      "lng": -80.3723738,
+      "operator": "Florida Int'l University"
+    },
+    {
+      "lat": 25.7527413,
+      "lng": -80.3692521,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.8533886,
+      "lng": -80.3627902,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6135908,
+      "lng": -80.365623,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8259817,
+      "lng": -80.3620498,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8405073,
+      "lng": -80.3821335,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8404718,
+      "lng": -80.3544905,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7549512,
+      "lng": -80.3716458,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.760363,
+      "lng": -80.3749497,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7603198,
+      "lng": -80.3750565,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7576573,
+      "lng": -80.3805226,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7574499,
+      "lng": -80.3803312,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.5862044,
+      "lng": -80.3659991,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7484114,
+      "lng": -80.2868007,
+      "operator": "Motorola Solutions;"
+    },
+    {
+      "lat": 25.7485691,
+      "lng": -80.2863356,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7585651,
+      "lng": -80.3386006,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7584027,
+      "lng": -80.3409248,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7537316,
+      "lng": -80.3834043,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602405,
+      "lng": -80.3761532,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602749,
+      "lng": -80.3762192,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7603206,
+      "lng": -80.3713123,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7481434,
+      "lng": -80.3058732,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7978156,
+      "lng": -80.3216913,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7971914,
+      "lng": -80.3218844,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7547814,
+      "lng": -80.3713665,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7550263,
+      "lng": -80.3712789,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.755467,
+      "lng": -80.3706307,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7560136,
+      "lng": -80.3709079,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7559144,
+      "lng": -80.3708061,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.882987,
+      "lng": -80.2405494,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8921804,
+      "lng": -80.2385894,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8933695,
+      "lng": -80.2369751,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8863517,
+      "lng": -80.2399484,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8934047,
+      "lng": -80.237845,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.892132,
+      "lng": -80.2386742,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8852698,
+      "lng": -80.2374727,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8919934,
+      "lng": -80.2361751,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8896337,
+      "lng": -80.2395307,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8909232,
+      "lng": -80.2385571,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8927478,
+      "lng": -80.2387771,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8931629,
+      "lng": -80.2399173,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.89313,
+      "lng": -80.2368179,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8906673,
+      "lng": -80.2360012,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8885269,
+      "lng": -80.2379126,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.888281,
+      "lng": -80.2383423,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8875797,
+      "lng": -80.2379535,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8884937,
+      "lng": -80.2392954,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8899162,
+      "lng": -80.2384463,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8907072,
+      "lng": -80.2379979,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8924819,
+      "lng": -80.237887,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8866159,
+      "lng": -80.2387242,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8835049,
+      "lng": -80.2400593,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8407727,
+      "lng": -80.3816044,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.8909751,
+      "lng": -80.30777,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6631621,
+      "lng": -80.4238734,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.6632058,
+      "lng": -80.4204056,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7162144,
+      "lng": -80.2762483,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7162748,
+      "lng": -80.276107,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7171451,
+      "lng": -80.2762337,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.717201,
+      "lng": -80.276357,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7178918,
+      "lng": -80.2744904,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7178928,
+      "lng": -80.274502,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7144051,
+      "lng": -80.2785709,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7143241,
+      "lng": -80.2783432,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7136672,
+      "lng": -80.2792077,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7138435,
+      "lng": -80.2794978,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7473773,
+      "lng": -80.3617058,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7472351,
+      "lng": -80.3607062,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 25.7594759,
+      "lng": -80.3773214,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.759167,
+      "lng": -80.3773944,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.760909,
+      "lng": -80.3708527,
+      "operator": "Florida Internationl University"
+    },
+    {
+      "lat": 25.7582047,
+      "lng": -80.3793653,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7585271,
+      "lng": -80.3793626,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7586005,
+      "lng": -80.3791613,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7688399,
+      "lng": -80.366371,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7690756,
+      "lng": -80.3666372,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7426437,
+      "lng": -80.439606,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7343216,
+      "lng": -80.4317593,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7428888,
+      "lng": -80.4394224,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7056823,
+      "lng": -80.2845334,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.7057528,
+      "lng": -80.2846871,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.7057328,
+      "lng": -80.2841996,
+      "operator": "Genetec"
+    },
+    {
+      "lat": 25.7551728,
+      "lng": -80.375544,
+      "operator": "Florida Internationl University"
+    },
+    {
+      "lat": 25.7967101,
+      "lng": -80.3531291,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7967034,
+      "lng": -80.3532116,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7969067,
+      "lng": -80.3532278,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7968776,
+      "lng": -80.3532273,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7969847,
+      "lng": -80.3532263,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7211223,
+      "lng": -80.2806231,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7228653,
+      "lng": -80.2804513,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7549426,
+      "lng": -80.3771584,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7549889,
+      "lng": -80.3771617,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7555445,
+      "lng": -80.376489,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7586863,
+      "lng": -80.3791635,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602032,
+      "lng": -80.3740612,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7600986,
+      "lng": -80.3736181,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7600548,
+      "lng": -80.3737304,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602694,
+      "lng": -80.3738892,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7900262,
+      "lng": -80.3527744,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7780954,
+      "lng": -80.3538011,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7780853,
+      "lng": -80.3536788,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7783522,
+      "lng": -80.3535021,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7783396,
+      "lng": -80.353424,
+      "operator": "Axis Communications"
+    },
+    {
+      "lat": 25.7831655,
+      "lng": -80.3367707,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7832774,
+      "lng": -80.3365316,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7833414,
+      "lng": -80.3364464,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7835748,
+      "lng": -80.3369229,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.80435,
+      "lng": -80.3374565,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7535383,
+      "lng": -80.3806158,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7532102,
+      "lng": -80.380746,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7531517,
+      "lng": -80.3791501,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7529255,
+      "lng": -80.3790554,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7532804,
+      "lng": -80.3719124,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7528997,
+      "lng": -80.3718895,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7534456,
+      "lng": -80.3717045,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7545572,
+      "lng": -80.3724591,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7541919,
+      "lng": -80.3724546,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.754177,
+      "lng": -80.3723961,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7545261,
+      "lng": -80.3723953,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7537678,
+      "lng": -80.3716821,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7538186,
+      "lng": -80.3716445,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7581825,
+      "lng": -80.3688113,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7583378,
+      "lng": -80.3686684,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.77073,
+      "lng": -80.3688072,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7707607,
+      "lng": -80.3688086,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.8187336,
+      "lng": -80.3845581,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8851102,
+      "lng": -80.2393015,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.8937114,
+      "lng": -80.2388273,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 25.7584027,
+      "lng": -80.3802433,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.75856,
+      "lng": -80.380127,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7585329,
+      "lng": -80.3801257,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7601995,
+      "lng": -80.37412,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7601518,
+      "lng": -80.3721862,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7601953,
+      "lng": -80.3721019,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602315,
+      "lng": -80.3721035,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602764,
+      "lng": -80.3724969,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7602397,
+      "lng": -80.3740207,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7603608,
+      "lng": -80.3712638,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7536845,
+      "lng": -80.3703629,
+      "operator": "Florida International University"
+    },
+    {
+      "lat": 25.7631477,
+      "lng": -80.3726683,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 25.7622113,
+      "lng": -80.3733421,
+      "operator": "Hikvision"
+    },
+    {
+      "lat": 25.7621926,
+      "lng": -80.3733409,
+      "operator": "Hikvision"
+    },
+    {
+      "lat": 25.6865852,
+      "lng": -80.162857,
+      "operator": "Axis Communications"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "calle-ocho",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "Calle Ocho (SW 8th St)",
+        "es": "Calle Ocho",
+        "ht": "Calle Ocho (SW 8th St)"
+      },
+      "camera_count": 38,
+      "nearest_m": 6,
+      "operators": [
+        "Flock Safety",
+        "Florida Int'l University",
+        "Florida International University",
+        "Florida Internationl University",
+        "Hikvision",
+        "Motorola Solutions"
+      ]
+    },
+    {
+      "id": "ne-2nd-ave",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "NE 2nd Ave (Little Haiti)",
+        "es": "NE 2nd Ave (Pequeño Haití)",
+        "ht": "NE 2nd Ave (Ti Ayiti)"
+      },
+      "camera_count": 7,
+      "nearest_m": 6,
+      "operators": [
+        "Flock Safety"
+      ]
+    },
+    {
+      "id": "collins",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "Collins Ave (Miami Beach)",
+        "es": "Collins Ave (Miami Beach)",
+        "ht": "Collins Ave (Miami Beach)"
+      },
+      "camera_count": 1,
+      "nearest_m": 18,
+      "operators": [
+        "Motorola Solutions"
+      ]
+    },
+    {
+      "id": "nw-36th",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "NW 36th St (Doral)",
+        "es": "NW 36th St (Doral)",
+        "ht": "NW 36th St (Doral)"
+      },
+      "camera_count": 13,
+      "nearest_m": 2,
+      "operators": [
+        "Flock Safety",
+        "Motorola Solutions"
+      ]
+    },
+    {
+      "id": "miami-city-hall",
+      "kind": "point",
+      "radius_m": 800,
+      "label": {
+        "en": "Miami City Hall",
+        "es": "Ayuntamiento de Miami",
+        "ht": "Meri Miami"
+      },
+      "camera_count": 4,
+      "nearest_m": 593,
+      "operators": [
+        "Flock Safety",
+        "Genetec"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "39533d03d2",
+      "event_type": "no_justification",
+      "risk_level": "high",
+      "body": "miami-dade-county",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "Sample City PD FL; Sample County Sheriff FL; Dallas TX PD (sample); Toledo OH PD (sample); ICE ERO (sample)",
+      "count": 186,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 186 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD FL, Sample County Sheriff FL, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 186 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD FL, Sample County Sheriff FL, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample).",
+        "ht": "[mock Haitian Creole] From Aug 1, 2026 – Oct 29, 2026, there were 186 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD FL, Sample County Sheriff FL, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "Sample City PD FL": 120,
+          "Sample County Sheriff FL": 31,
+          "Dallas TX PD (sample)": 11,
+          "Toledo OH PD (sample)": 6,
+          "ICE ERO (sample)": 6,
+          "Sample Township PD FL": 6,
+          "Harris County TX SO (sample)": 4,
+          "HSI (sample)": 1,
+          "FBI (sample)": 1
+        },
+        "by_month": {
+          "2026-08": 67,
+          "2026-09": 58,
+          "2026-10": 61
+        },
+        "terms": {
+          "no case number": 82,
+          "vague reason": 138
+        },
+        "by_location": {},
+        "networks_searched_median": 1874
+      },
+      "cards": {
+        "en": "data/miami-dade/cards/en/finding-39533d03d2.png",
+        "es": "data/miami-dade/cards/es/finding-39533d03d2.png",
+        "ht": "data/miami-dade/cards/ht/finding-39533d03d2.png"
+      }
+    },
+    {
+      "id": "a5a0035457",
+      "event_type": "immigration_search",
+      "risk_level": "high",
+      "body": "miami-dade-county",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "ICE ERO (sample); HSI (sample); Sample City PD FL",
+      "count": 19,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 19 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD FL.",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 19 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD FL.",
+        "ht": "[mock Haitian Creole] From Aug 1, 2026 – Oct 29, 2026, there were 19 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD FL."
+      },
+      "breakdown": {
+        "by_agency": {
+          "ICE ERO (sample)": 9,
+          "HSI (sample)": 8,
+          "Sample City PD FL": 2
+        },
+        "by_month": {
+          "2026-08": 5,
+          "2026-09": 5,
+          "2026-10": 9
+        },
+        "terms": {
+          "ICE": 9,
+          "HSI": 8,
+          "IMMIGRATION": 2
+        },
+        "by_location": {},
+        "networks_searched_median": 1192
+      },
+      "cards": {
+        "en": "data/miami-dade/cards/en/finding-a5a0035457.png",
+        "es": "data/miami-dade/cards/es/finding-a5a0035457.png",
+        "ht": "data/miami-dade/cards/ht/finding-a5a0035457.png"
+      }
+    },
+    {
+      "id": "a9d9caddf3",
+      "event_type": "federal_search",
+      "risk_level": "high",
+      "body": "miami-dade-county",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "FBI (sample)",
+      "count": 2,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 2 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 2 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample).",
+        "ht": "[mock Haitian Creole] From Aug 1, 2026 – Oct 29, 2026, there were 2 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "FBI (sample)": 2
+        },
+        "by_month": {
+          "2026-10": 2
+        },
+        "terms": {
+          "FBI": 2
+        },
+        "by_location": {},
+        "networks_searched_median": 1669
+      },
+      "cards": {
+        "en": "data/miami-dade/cards/en/finding-a9d9caddf3.png",
+        "es": "data/miami-dade/cards/es/finding-a9d9caddf3.png",
+        "ht": "data/miami-dade/cards/ht/finding-a9d9caddf3.png"
+      }
+    },
+    {
+      "id": "f3c2419eb1",
+      "event_type": "out_of_state_search",
+      "risk_level": "high",
+      "body": "miami-dade-county",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "Dallas TX PD (sample); Toledo OH PD (sample); Harris County TX SO (sample)",
+      "count": 47,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 47 searches by agencies in other states, out of 420 searches in total. Agencies include: Dallas TX PD (sample), Toledo OH PD (sample), Harris County TX SO (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 47 searches by agencies in other states, out of 420 searches in total. Agencies include: Dallas TX PD (sample), Toledo OH PD (sample), Harris County TX SO (sample).",
+        "ht": "[mock Haitian Creole] From Aug 1, 2026 – Oct 29, 2026, there were 47 searches by agencies in other states, out of 420 searches in total. Agencies include: Dallas TX PD (sample), Toledo OH PD (sample), Harris County TX SO (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "Dallas TX PD (sample)": 22,
+          "Toledo OH PD (sample)": 15,
+          "Harris County TX SO (sample)": 10
+        },
+        "by_month": {
+          "2026-08": 15,
+          "2026-09": 16,
+          "2026-10": 16
+        },
+        "terms": {
+          "TX": 32,
+          "OH": 15
+        },
+        "by_location": {},
+        "networks_searched_median": 1629
+      },
+      "cards": {
+        "en": "data/miami-dade/cards/en/finding-f3c2419eb1.png",
+        "es": "data/miami-dade/cards/es/finding-f3c2419eb1.png",
+        "ht": "data/miami-dade/cards/ht/finding-f3c2419eb1.png"
+      }
+    },
+    {
+      "id": "miami-beach-pause-2026",
+      "event_type": "alpr_contract",
+      "risk_level": "high",
+      "body": "miami-beach-city-commission",
+      "source_file": "",
+      "vendor": null,
+      "amount_usd": "",
+      "agency": "Miami Beach Police Department",
+      "count": null,
+      "total_searches": null,
+      "date_range": "",
+      "summaries": {
+        "en": "Miami Beach paused the state's order to remove its plate readers, so they're still running. When the 90-day pause ends (expected December), the commission decides what's next — including a $50K plan to move them onto private property.\n\nThe ask: take them down, and no private-property workaround. Miami Beach uses Motorola and Axon cameras, not Flock.",
+        "es": "Miami Beach pausó la orden estatal de retirar sus lectores de placas, que siguen operando. La comisión decide qué sigue cuando termine la pausa en diciembre.",
+        "ht": "Miami Beach te mete yon poz sou lòd eta a. Lektè plak yo toujou ap travay. Komisyon an deside sa ki vini lè poz la fini."
+      }
+    },
+    {
+      "id": "miami-dade-sheriff-watch-2026",
+      "event_type": "alpr_contract",
+      "risk_level": "medium",
+      "body": "miami-dade-county",
+      "source_file": "",
+      "vendor": null,
+      "amount_usd": "",
+      "agency": "Miami-Dade County Sheriff",
+      "count": null,
+      "total_searches": null,
+      "date_range": "",
+      "summaries": {
+        "en": "The Miami-Dade Sheriff's Office suspended its Flock plate reader program. We're watching for any move to restart it. No vote scheduled yet.\n\nThe ask: keep it suspended, permanently.",
+        "es": "La Oficina del Sheriff de Miami-Dade suspendió su programa Flock. Estamos atentos a cualquier intento de reiniciarlo.",
+        "ht": "Biwo Sheriff la sispann pwogram Flock li. N ap veye nenpòt mouvman pou relanse li."
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "finding_id": "miami-beach-pause-2026",
+      "date": null,
+      "days_until": null,
+      "body": "miami-beach-city-commission",
+      "event_type": "alpr_contract",
+      "action": "remove_or_keep",
+      "ask": "remove",
+      "risk_level": "high",
+      "tba": true,
+      "summaries": {
+        "en": "Miami Beach paused the state's order to remove its plate readers, so they're still running. When the 90-day pause ends (expected December), the commission decides what's next — including a $50K plan to move them onto private property.\n\nThe ask: take them down, and no private-property workaround. Miami Beach uses Motorola and Axon cameras, not Flock.",
+        "es": "Miami Beach pausó la orden estatal de retirar sus lectores de placas, que siguen operando. Cuando termine la pausa de 90 días (se espera en diciembre), la comisión decide qué sigue — incluyendo un plan de $50K para moverlos a propiedad privada.\n\nLo que pedimos: que los retiren, y ninguna alternativa en propiedades privadas.",
+        "ht": "Miami Beach te mete lòd eta a pou retire lektè plak yo, kidonk yo toujou ap travay. Lè poz 90 jou a fini (prevwa desanm), komisyon an deside sa ki vini — enkli yon plan $50K pou deplase yo sou pwopriyete prive.\n\nSa nou mande: retire yo, epi pa gen okenn altènatif sou pwopriyete prive."
+      }
+    },
+    {
+      "finding_id": "miami-dade-sheriff-watch-2026",
+      "date": null,
+      "days_until": null,
+      "body": "miami-dade-county",
+      "event_type": "alpr_contract",
+      "action": "restart_program",
+      "ask": "oppose",
+      "risk_level": "medium",
+      "tba": true,
+      "watching": true,
+      "summaries": {
+        "en": "The Miami-Dade Sheriff's Office suspended its Flock plate reader program. We're watching for any move to restart it. No vote scheduled yet.\n\nThe ask: keep it suspended, permanently.",
+        "es": "La Oficina del Sheriff de Miami-Dade suspendió su programa de lectores de placas Flock. Estamos atentos a cualquier intento de reiniciarlo. No hay votación programada.\n\nLo que pedimos: que permanezca suspendido, de forma permanente.",
+        "ht": "Biwo Sheriff Miami-Dade a sispann pwogram lektè plak Flock li yo. N ap veye nenpòt mouvman pou relanse li. Pa gen vòt pwograme.\n\nSa nou mande: kenbe l sispann, pèmanan."
+      }
+    }
+  ],
+  "next_meeting": "2026-11-24",
+  "watch": [
+    {
+      "id": "fdot-state-road-ban",
+      "label": {
+        "en": "Florida ban on plate readers on state roads",
+        "es": "Prohibición de Florida de lectores de placas en carreteras estatales",
+        "ht": "Florid entèdi kamera plak sou wout eta yo"
+      },
+      "status": {
+        "en": "FDOT revoked permits for plate readers on state roads; removal deadline was Sept 30, 2026. Cameras on county and city roads are not covered. Post-deadline status unverified — confirm whether cameras were actually removed and whether any reversal legislation has passed.",
+        "es": "FDOT revocó los permisos de lectores de placas en carreteras estatales; el plazo para retirarlos fue el 30 de septiembre de 2026. Las cámaras en calles del condado y la ciudad no están incluidas. Estado post-fecha límite sin verificar — confirmar si las cámaras fueron retiradas y si se aprobó legislación para revertir la prohibición.",
+        "ht": "FDOT anile pèmi kamera plak sou wout eta yo; dat limit pou retire yo te 30 septanm 2026. Kamera sou wout konte ak vil yo pa ladan l. Estati apre dat limit la pa verifye — konfime si kamera yo te retire epi si gen lwa ki revèse entèdiksyon an."
+      },
+      "checked": "2026-11-15",
+      "source_name": "Florida Phoenix",
+      "source_url": "https://floridaphoenix.com/2026/09/30/deadline-hits-for-law-agencies-to-remove-license-plate-readers-from-state-roads/",
+      "unverified": true
+    },
+    {
+      "id": "miami-beach-take-back-control",
+      "label": {
+        "en": "Miami Beach push to \"take back control\" from the state",
+        "es": "Miami Beach busca \"retomar el control\" frente al estado",
+        "ht": "Miami Beach vle \"repran kontwòl\" sou eta a"
+      },
+      "status": {
+        "en": "Mayor Steven Meiner vowed legislation to keep plate readers; seven Miami-Dade mayors asked the state to reverse the ban.",
+        "es": "El alcalde Steven Meiner prometió una ley para mantener las cámaras; siete alcaldes de Miami-Dade pidieron al estado revertir la prohibición.",
+        "ht": "Majistra Steven Meiner pwomèt yon lwa pou kenbe kamera yo; sèt majistra Miami-Dade mande eta a anile entèdiksyon an."
+      },
+      "checked": "2026-11-15",
+      "source_name": "Axios Miami",
+      "source_url": "https://www.axios.com/local/miami/2026/09/02/florida-flock-license-plate-reader-ban-miami-beach-mayors",
+      "unverified": true
+    }
+  ],
+  "placement": {
+    "groups": [
+      {
+        "fb_low": 1,
+        "fb_high": 10,
+        "per_10km_road": 0.48,
+        "cameras": 10,
+        "tracts": 9
+      },
+      {
+        "fb_low": 11,
+        "fb_high": 25,
+        "per_10km_road": 0.62,
+        "cameras": 15,
+        "tracts": 9
+      },
+      {
+        "fb_low": 26,
+        "fb_high": 38,
+        "per_10km_road": 0.4,
+        "cameras": 10,
+        "tracts": 9
+      },
+      {
+        "fb_low": 38,
+        "fb_high": 48,
+        "per_10km_road": 0.27,
+        "cameras": 7,
+        "tracts": 9
+      }
+    ],
+    "ratio": 0.56,
+    "acs_year": "SAMPLE",
+    "chart": "data/miami-dade/cards/placement.png"
+  },
+  "partners": [],
+  "tips": {
+    "email": "unwatchedorg@proton.me"
+  },
+  "voices": {
+    "count": 0,
+    "stances": {},
+    "themes": {},
+    "quotes": []
+  },
+  "call_script": {
+    "en": "Hi, I live in Miami-Dade, FL. I'm calling about license plate reader cameras. Please don't reinstall or expand them on local roads, publish every agency that can search the data, and put in writing that it will never be used for immigration enforcement. Thank you.",
+    "es": "Hola, vivo en Miami-Dade, FL. Llamo por las cámaras lectoras de placas. Por favor no las vuelvan a instalar ni las amplíen en las calles locales, publiquen todas las agencias que pueden buscar en los datos y pongan por escrito que nunca se usarán para el control migratorio. Gracias.",
+    "ht": "Bonjou, mwen rete Miami-Dade, FL. M ap rele pou kamera ki li plak machin yo. Tanpri pa reyenstale yo ni ogmante yo sou wout lokal yo, pibliye tout ajans ki ka fouye done yo, epi mete alekri yo p ap janm sèvi ak yo pou kontwòl imigrasyon. Mèsi."
+  },
+  "call_script_support": {
+    "en": "Hi, I live in Miami-Dade, FL. I'm calling to support ending the license plate reader camera program. Please vote yes to remove the cameras and delete the data they've collected. Thank you.",
+    "es": "Hola, vivo en Miami-Dade, FL. Llamo para apoyar que se termine el programa de cámaras lectoras de placas. Por favor voten sí para retirar las cámaras y borrar los datos que han recopilado. Gracias.",
+    "ht": "Bonjou, mwen rete Miami-Dade, FL. M ap rele pou m sipòte fen pwogram kamera ki li plak machin yo. Tanpri vote wi pou retire kamera yo epi efase done yo te ranmase yo. Mèsi."
+  },
+  "call_targets": [
+    {
+      "label": {
+        "en": "Miami Beach Mayor & Commission",
+        "es": "Alcalde y Comisión de Miami Beach",
+        "ht": "Majistra ak Komisyon Miami Beach"
+      },
+      "phone": "3056737035",
+      "role": "Votes on the plate-reader pause"
+    },
+    {
+      "label": {
+        "en": "Miami Beach City Clerk",
+        "es": "Secretaria Municipal de Miami Beach",
+        "ht": "Grefye Vil Miami Beach"
+      },
+      "phone": "3056737411",
+      "role": "Agendas"
+    },
+    {
+      "label": {
+        "en": "Miami-Dade Mayor's Office",
+        "es": "Oficina del Alcalde de Miami-Dade",
+        "ht": "Biwo Majistra Miami-Dade"
+      },
+      "phone": "3053755071"
+    },
+    {
+      "label": {
+        "en": "Commissioner Danielle Cohen Higgins (District 8)",
+        "es": "Comisionada Danielle Cohen Higgins (Distrito 8)",
+        "ht": "Komisyonè Danielle Cohen Higgins (Distri 8)"
+      },
+      "phone": "3053755218"
+    }
+  ],
+  "cards": {
+    "summary": {
+      "en": "data/miami-dade/cards/en/summary.png",
+      "es": "data/miami-dade/cards/es/summary.png",
+      "ht": "data/miami-dade/cards/ht/summary.png"
+    },
+    "handout": "data/miami-dade/cards/handout.pdf",
+    "map": "data/miami-dade/cards/map.png"
+  },
+  "sources": {
+    "cameras": "OpenStreetMap contributors (ODbL) via Overpass; DeFlock mapping",
+    "cameras_as_of": "2026-11-19T00:49:34Z",
+    "records_model": "mock"
+  },
+  "external_map_url": "https://deflock.me/map",
+  "site_url": "",
+  "historical_votes": [
+    {
+      "date": "2026-09",
+      "date_display": "Sep 2026",
+      "body": "Miami Beach City Commission",
+      "body_id": "miami-beach-city-commission",
+      "title": "90-day pause keeps plate readers running",
+      "result": "loss",
+      "summaries": {
+        "en": "Miami Beach City Commission voted unanimously to pause the state-ordered removal of plate readers, keeping them fully operational while the city explores ways to keep them. The pause ends around December 2026.",
+        "es": "La Comisión de Miami Beach votó por unanimidad para pausar la orden estatal de retirar los lectores de placas, manteniéndolos operativos mientras la ciudad busca cómo conservarlos. La pausa termina alrededor de diciembre de 2026.",
+        "ht": "Komisyon Vil Miami Beach la vote inanimman pou mete yon poz sou lòd eta a pou retire lektè plak yo, kenbe yo operasyonèl pandan vil la eksplore fason pou konsève yo. Poz la fini anviwon desanm 2026."
+      }
+    },
+    {
+      "date": "2022-10-18",
+      "date_display": "Oct 18, 2022",
+      "body": "Miami-Dade Board of County Commissioners",
+      "body_id": "miami-dade-county",
+      "title": "Flock pilot approved, 12-0",
+      "result": "loss",
+      "summaries": {
+        "en": "Miami-Dade commissioners voted 12-0 (Resolution R-997-22, sponsored by Commissioner Sally Heyman) to approve a yearlong no-cost Flock license plate reader pilot for Miami-Dade Police. The resolution also gave county police access to search Flock data shared by another Florida department.",
+        "es": "Los comisionados de Miami-Dade votaron 12-0 (Resolución R-997-22, presentada por la comisionada Sally Heyman) para aprobar un piloto gratuito de un año de lectores de placas Flock para la policía del condado. La resolución también le dio acceso a la policía para buscar datos de Flock compartidos por otro departamento de Florida.",
+        "ht": "Komisyonè Miami-Dade yo vote 12-0 (Rezolisyon R-997-22, parennen pa Komisyonè Sally Heyman) pou apwouve yon pilòt Flock gratis pou yon an pou lapolis Miami-Dade. Rezolisyon an te ba lapolis konte a aksè pou chèche done Flock yon lòt depatman Florid pataje."
+      },
+      "source": "https://www.miamidade.gov/govaction/matter.asp?matter=221658&file=true&yearFolder=Y2022"
+    },
+    {
+      "date": "2026-06-02",
+      "date_display": "Jun 2, 2026",
+      "body": "Miami-Dade Board of County Commissioners",
+      "body_id": "miami-dade-county",
+      "title": "County opened the door to plate readers in gated neighborhoods",
+      "result": "loss",
+      "_needs_vote_verification": true,
+      "summaries": {
+        "en": "Miami-Dade commissioners approved ordinances letting three security guard districts — Coventry (file 260720), Highland Lakes (Ord. 26-36, file 260722), and Enchanted Lake (Ord. 26-37, file 260723, sponsor Steinberg) — add license plate readers at their gates, if a majority of property owners approve in a mailed survey.",
+        "es": "Los comisionados de Miami-Dade aprobaron ordenanzas que permiten a tres distritos de seguridad (Coventry, Highland Lakes y Enchanted Lake) instalar lectores de placas en sus entradas, si una mayoría de propietarios lo aprueba en una encuesta por correo.",
+        "ht": "Komisyonè Miami-Dade yo apwouve òdonans ki pèmèt twa distri sekirite — Coventry, Highland Lakes, ak Enchanted Lake — ajoute lektè plak nan baryè yo, si majorite pwopriyetè yo apwouve nan yon sondaj lapòs."
+      },
+      "source": "https://www.miamidade.gov/govaction/matter.asp?matter=260720&file=true&yearFolder=Y2026",
+      "_verification_note": "June 2, 2026 approval stamp on ordinances. Vote count unconfirmed. Call Miami-Dade Clerk of the Board 305-375-5126, ask for June 2 2026 BCC minutes items 5(D)–5(F)."
+    }
+  ]
+}

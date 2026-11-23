@@ -1,0 +1,4464 @@
+{
+  "generated_at": "2026-11-18T21:00",
+  "city_id": "detroit",
+  "sample": false,
+  "city": {
+    "name": "Detroit",
+    "state": "MI",
+    "display_name": "Detroit, MI"
+  },
+  "bbox": [
+    42.255,
+    -83.288,
+    42.451,
+    -82.91
+  ],
+  "languages": [
+    "en",
+    "es",
+    "ar"
+  ],
+  "bodies": {
+    "city-council": {
+      "en": "Detroit City Council",
+      "es": "Concejo Municipal de Detroit",
+      "ar": "مجلس مدينة ديترويت"
+    },
+    "bopc": {
+      "en": "Board of Police Commissioners",
+      "es": "Junta de Comisionados de Policía",
+      "ar": "مجلس مفوضي الشرطة"
+    }
+  },
+  "lead": {
+    "kind": "immigration_search",
+    "count": 28,
+    "total_searches": 420,
+    "date_range": "Aug 1, 2026 – Oct 29, 2026",
+    "agencies": [
+      "ICE ERO (sample)",
+      "HSI (sample)",
+      "Sample City PD MI"
+    ]
+  },
+  "totals": {
+    "cameras": 787,
+    "immigration_searches": 28,
+    "federal_searches": 9,
+    "out_of_state_searches": 53,
+    "unjustified_searches": 204,
+    "agenda_items": 2
+  },
+  "camera_operators": [
+    "Dearborn Heights Police Department",
+    "Dearborn Police Department",
+    "Detroit Police Department",
+    "Eastpointe Police Department",
+    "Ecorse Police Department",
+    "Flock Safety",
+    "Grosse Pointe Farms Department of Public Safety",
+    "Grosse Pointe Park Department of Public Safety",
+    "Grosse Pointe Woods Department of Public Safety",
+    "Hamtramck Police Department",
+    "Harper Woods Police Department",
+    "Hazel Park Police Department",
+    "Hazel Park Police Department/Warren Police Department",
+    "Highland Park Police Department",
+    "Lincoln Park Police Department",
+    "Melvindale Police Department",
+    "Michigan State Police",
+    "Motorola Solutions",
+    "Oak Park Police Department",
+    "Redford Township Police Department",
+    "River Rouge Police Department",
+    "Rock Security",
+    "Saint Clair Shores Police Department",
+    "Southfield Police Department",
+    "Taylor Police Department",
+    "University of Michigan-Dearborn Department of Public Safety",
+    "Warren Police Department"
+  ],
+  "cameras": [
+    {
+      "lat": 42.2826816,
+      "lng": -83.2315404,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.4505958,
+      "lng": -82.9858276,
+      "operator": "Warren Police Department"
+    },
+    {
+      "lat": 42.4507838,
+      "lng": -83.0058369,
+      "operator": "Warren Police Department"
+    },
+    {
+      "lat": 42.4490728,
+      "lng": -83.0346485,
+      "operator": "Warren Police Department"
+    },
+    {
+      "lat": 42.4500871,
+      "lng": -83.0443601,
+      "operator": "Warren Police Department"
+    },
+    {
+      "lat": 42.4501064,
+      "lng": -83.0445714,
+      "operator": "Warren Police Department"
+    },
+    {
+      "lat": 42.4487522,
+      "lng": -83.0640589,
+      "operator": "Warren Police Department"
+    },
+    {
+      "lat": 42.4485761,
+      "lng": -83.0835593,
+      "operator": "Hazel Park Police Department/Warren Police Department"
+    },
+    {
+      "lat": 42.3396273,
+      "lng": -83.2158324,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3753718,
+      "lng": -83.2171454,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3860412,
+      "lng": -83.2565899,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4273117,
+      "lng": -83.2189167,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.4132314,
+      "lng": -83.2185155,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.397184,
+      "lng": -83.2179273,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3764113,
+      "lng": -83.2164874,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3863827,
+      "lng": -83.2560893,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3849863,
+      "lng": -83.2558283,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3849092,
+      "lng": -83.2565125,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4170607,
+      "lng": -83.219189,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.4464111,
+      "lng": -83.2201715,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.382258,
+      "lng": -83.2177565,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3855623,
+      "lng": -83.2369637,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3895275,
+      "lng": -83.2180617,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3826049,
+      "lng": -83.2171057,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3714486,
+      "lng": -83.1780181,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3861737,
+      "lng": -83.2362138,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3282571,
+      "lng": -83.213282,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3799425,
+      "lng": -83.1670716,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3804721,
+      "lng": -83.1672063,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4433105,
+      "lng": -83.220075,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.335361,
+      "lng": -83.2133275,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.4279529,
+      "lng": -83.2188703,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.414477,
+      "lng": -83.2528858,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4032595,
+      "lng": -83.2186252,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.4427232,
+      "lng": -83.2193827,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.4323794,
+      "lng": -83.2197437,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3353616,
+      "lng": -83.2129762,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3597654,
+      "lng": -83.2168033,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3235301,
+      "lng": -83.2159015,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3716283,
+      "lng": -83.2667187,
+      "operator": "Redford Township Police Department"
+    },
+    {
+      "lat": 42.3740999,
+      "lng": -83.1779267,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.352611,
+      "lng": -83.2160874,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.3452629,
+      "lng": -83.2165108,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.4003529,
+      "lng": -83.2575262,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3717094,
+      "lng": -83.262847,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3694728,
+      "lng": -83.2162903,
+      "operator": "Michigan State Police"
+    },
+    {
+      "lat": 42.4144619,
+      "lng": -83.2760747,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3863543,
+      "lng": -83.2374377,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.415016,
+      "lng": -83.2534462,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3444043,
+      "lng": -83.1566493,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3445223,
+      "lng": -83.1169781,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3508371,
+      "lng": -83.1963527,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3435582,
+      "lng": -83.1958935,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3587924,
+      "lng": -83.1601809,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3511176,
+      "lng": -83.1772951,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2982113,
+      "lng": -83.2829898,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3447238,
+      "lng": -83.1179589,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3246153,
+      "lng": -83.1670845,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3517215,
+      "lng": -83.1545484,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3438032,
+      "lng": -83.1948135,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3250247,
+      "lng": -83.1666676,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3586294,
+      "lng": -83.1381769,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.330989,
+      "lng": -83.1196877,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3511705,
+      "lng": -83.1576074,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3453861,
+      "lng": -83.1158424,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3445928,
+      "lng": -83.157841,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3571652,
+      "lng": -83.2666346,
+      "operator": "Redford Township Police Department"
+    },
+    {
+      "lat": 42.3076346,
+      "lng": -83.2386929,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2678474,
+      "lng": -83.1357338,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2671746,
+      "lng": -83.1363084,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2616217,
+      "lng": -83.1377239,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2617966,
+      "lng": -83.137342,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2617523,
+      "lng": -83.1351569,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2629988,
+      "lng": -83.1405003,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2588733,
+      "lng": -83.1424919,
+      "operator": "Ecorse Police Department"
+    },
+    {
+      "lat": 42.2601951,
+      "lng": -83.1448279,
+      "operator": "Ecorse Police Department"
+    },
+    {
+      "lat": 42.2614971,
+      "lng": -83.1471807,
+      "operator": "Ecorse Police Department"
+    },
+    {
+      "lat": 42.2628735,
+      "lng": -83.1495421,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.261852,
+      "lng": -83.1474204,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2632637,
+      "lng": -83.1503702,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2634076,
+      "lng": -83.1511259,
+      "operator": "Ecorse Police Department"
+    },
+    {
+      "lat": 42.2641207,
+      "lng": -83.1522081,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.26605,
+      "lng": -83.1504414,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2681421,
+      "lng": -83.1487487,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2701777,
+      "lng": -83.1473498,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2719646,
+      "lng": -83.1454434,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2756791,
+      "lng": -83.1436544,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2788648,
+      "lng": -83.1305037,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2786628,
+      "lng": -83.1302463,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2732785,
+      "lng": -83.1345055,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2741692,
+      "lng": -83.1439612,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2755457,
+      "lng": -83.1423303,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2652373,
+      "lng": -83.130942,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2650053,
+      "lng": -83.1301109,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2645695,
+      "lng": -83.1291034,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2795244,
+      "lng": -83.1405961,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2793464,
+      "lng": -83.1399096,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2610016,
+      "lng": -83.1458824,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2604877,
+      "lng": -83.1334733,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.2607781,
+      "lng": -83.2707838,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2607705,
+      "lng": -83.2705243,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2616095,
+      "lng": -83.2701532,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2620588,
+      "lng": -83.2703726,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2699787,
+      "lng": -83.2330157,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2780583,
+      "lng": -83.2175307,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2903195,
+      "lng": -83.2074694,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.307875,
+      "lng": -83.1754363,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3094578,
+      "lng": -83.1752351,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3117638,
+      "lng": -83.1235802,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3948634,
+      "lng": -82.9227252,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.2553116,
+      "lng": -83.2836648,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2651217,
+      "lng": -83.2318275,
+      "operator": "Taylor Police Department"
+    },
+    {
+      "lat": 42.2590459,
+      "lng": -83.1695585,
+      "operator": "Lincoln Park Police Department"
+    },
+    {
+      "lat": 42.2605119,
+      "lng": -83.1681175,
+      "operator": "Lincoln Park Police Department"
+    },
+    {
+      "lat": 42.2618162,
+      "lng": -83.1678072,
+      "operator": "Lincoln Park Police Department"
+    },
+    {
+      "lat": 42.2617015,
+      "lng": -83.1675503,
+      "operator": "Lincoln Park Police Department"
+    },
+    {
+      "lat": 42.2714686,
+      "lng": -83.2700478,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2715494,
+      "lng": -83.2703217,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2779869,
+      "lng": -83.2179346,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.283331,
+      "lng": -83.2712715,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2833918,
+      "lng": -83.2710809,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2970645,
+      "lng": -83.2715267,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.297446,
+      "lng": -83.284947,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2976053,
+      "lng": -83.2853027,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2977151,
+      "lng": -83.2853594,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.304958,
+      "lng": -83.2859515,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3122701,
+      "lng": -83.28595,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3121416,
+      "lng": -83.2859447,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.302225,
+      "lng": -83.2631759,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3004606,
+      "lng": -83.2634733,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3117379,
+      "lng": -83.2532617,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3265246,
+      "lng": -83.2615462,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3261101,
+      "lng": -83.24987,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3109222,
+      "lng": -83.2415487,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3267432,
+      "lng": -83.2345282,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.330159,
+      "lng": -83.2345609,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3214047,
+      "lng": -83.2193992,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3276697,
+      "lng": -83.2170936,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3303874,
+      "lng": -83.2142122,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3307794,
+      "lng": -83.2171336,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3296263,
+      "lng": -83.2201541,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3303152,
+      "lng": -83.2189447,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.329029,
+      "lng": -83.2102957,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.329347,
+      "lng": -83.2097468,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.311922,
+      "lng": -83.2098614,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.301737,
+      "lng": -83.1841996,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3040094,
+      "lng": -83.1450665,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3050582,
+      "lng": -83.143118,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3110588,
+      "lng": -83.1408202,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.330012,
+      "lng": -83.1578191,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3297393,
+      "lng": -83.158606,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3505897,
+      "lng": -83.1573382,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3504253,
+      "lng": -83.1770226,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3502183,
+      "lng": -83.1869545,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3493361,
+      "lng": -83.1867352,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.342261,
+      "lng": -83.1960686,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3362773,
+      "lng": -83.1962176,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3250924,
+      "lng": -83.1955435,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3257956,
+      "lng": -83.2729087,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3255111,
+      "lng": -83.2726281,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3249618,
+      "lng": -83.2724455,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3264867,
+      "lng": -83.2722716,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2642656,
+      "lng": -83.1529287,
+      "operator": "Ecorse Police Department"
+    },
+    {
+      "lat": 42.3859462,
+      "lng": -83.2748514,
+      "operator": "Redford Township Police Department"
+    },
+    {
+      "lat": 42.4002033,
+      "lng": -83.2757953,
+      "operator": "Redford Township Police Department"
+    },
+    {
+      "lat": 42.4143587,
+      "lng": -83.2869451,
+      "operator": "Redford Township Police Department"
+    },
+    {
+      "lat": 42.3974435,
+      "lng": -83.0694651,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.3970697,
+      "lng": -83.0670769,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.401459,
+      "lng": -83.0701059,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.390665,
+      "lng": -83.0614622,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.405841,
+      "lng": -83.0641284,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.4079549,
+      "lng": -83.0563759,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.4000743,
+      "lng": -83.0599224,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.4018809,
+      "lng": -83.0544722,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.40443,
+      "lng": -83.0475228,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.3965456,
+      "lng": -83.048538,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.3904387,
+      "lng": -83.0443715,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.390086,
+      "lng": -83.0532398,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.4506678,
+      "lng": -82.9494123,
+      "operator": "Eastpointe Police Department"
+    },
+    {
+      "lat": 42.4508721,
+      "lng": -82.9459982,
+      "operator": "Eastpointe Police Department"
+    },
+    {
+      "lat": 42.4479411,
+      "lng": -83.1028393,
+      "operator": "Hazel Park Police Department"
+    },
+    {
+      "lat": 42.4438657,
+      "lng": -83.2588249,
+      "operator": "Southfield Police Department"
+    },
+    {
+      "lat": 42.4444612,
+      "lng": -83.2393238,
+      "operator": "Southfield Police Department"
+    },
+    {
+      "lat": 42.3951684,
+      "lng": -83.0520877,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.3914844,
+      "lng": -83.0986605,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4000735,
+      "lng": -83.1034508,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4037601,
+      "lng": -83.1056344,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4081146,
+      "lng": -83.0955513,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4171034,
+      "lng": -83.0938691,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4172697,
+      "lng": -83.1163868,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.3976657,
+      "lng": -83.0803569,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4059267,
+      "lng": -83.0865914,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4073487,
+      "lng": -83.086889,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4074705,
+      "lng": -83.0860672,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4068912,
+      "lng": -83.0875912,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.3356071,
+      "lng": -83.0408574,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3348964,
+      "lng": -83.0424597,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3348929,
+      "lng": -83.0424589,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3503461,
+      "lng": -83.0333066,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3753069,
+      "lng": -83.01724,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.343689,
+      "lng": -83.0103375,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.334584,
+      "lng": -83.0307582,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3388456,
+      "lng": -83.0646218,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3481822,
+      "lng": -83.0882986,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3432334,
+      "lng": -83.2355406,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3721805,
+      "lng": -83.2148927,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3871494,
+      "lng": -83.1980412,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3871445,
+      "lng": -83.1980359,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3869541,
+      "lng": -83.1983154,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3869634,
+      "lng": -83.1983198,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3924617,
+      "lng": -83.1981571,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3928313,
+      "lng": -83.198197,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3928638,
+      "lng": -83.1985447,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3925537,
+      "lng": -83.1985256,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.394477,
+      "lng": -83.1985465,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3941905,
+      "lng": -83.1982593,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3941915,
+      "lng": -83.1982543,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4158395,
+      "lng": -83.1994762,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4158437,
+      "lng": -83.1994762,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4161008,
+      "lng": -83.1995251,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4161284,
+      "lng": -83.1991856,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4305575,
+      "lng": -83.1997504,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4305618,
+      "lng": -83.1997486,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4342474,
+      "lng": -83.0144473,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4342465,
+      "lng": -83.0144507,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4341146,
+      "lng": -83.0144377,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.434114,
+      "lng": -83.0144466,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4343361,
+      "lng": -83.0048044,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4343378,
+      "lng": -83.0048015,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.434568,
+      "lng": -83.0045748,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4345658,
+      "lng": -83.0045752,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4351899,
+      "lng": -82.9774094,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4349837,
+      "lng": -82.9780214,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4349938,
+      "lng": -82.9774617,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4356824,
+      "lng": -82.9619313,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4356426,
+      "lng": -82.9622548,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4353959,
+      "lng": -82.9617134,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4343969,
+      "lng": -82.953349,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.434398,
+      "lng": -82.9533481,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.434765,
+      "lng": -82.9528714,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4347649,
+      "lng": -82.9528758,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.416304,
+      "lng": -82.937142,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3274565,
+      "lng": -83.0520656,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3362611,
+      "lng": -83.0588667,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3382188,
+      "lng": -83.0556205,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3397631,
+      "lng": -83.0658489,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3413819,
+      "lng": -83.0677152,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3288036,
+      "lng": -83.057338,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3310368,
+      "lng": -83.0522554,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3317854,
+      "lng": -83.053845,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3321534,
+      "lng": -83.0528371,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.331579,
+      "lng": -83.0519017,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.332396,
+      "lng": -83.0580495,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3278206,
+      "lng": -83.048634,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3279656,
+      "lng": -83.0484392,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3281078,
+      "lng": -83.0485681,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4296671,
+      "lng": -83.2198036,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4157385,
+      "lng": -83.2183023,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4149465,
+      "lng": -83.219275,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4018811,
+      "lng": -83.2178291,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.398504,
+      "lng": -83.2185523,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3875031,
+      "lng": -83.2172726,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3835896,
+      "lng": -83.2178877,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3819007,
+      "lng": -83.2168763,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3771452,
+      "lng": -83.2174413,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3714375,
+      "lng": -83.2171011,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3585885,
+      "lng": -83.2160572,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3537924,
+      "lng": -83.2166518,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3442102,
+      "lng": -83.2157189,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3429425,
+      "lng": -83.2165662,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.444899,
+      "lng": -83.2777749,
+      "operator": "Southfield Police Department"
+    },
+    {
+      "lat": 42.3712026,
+      "lng": -83.2610913,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.429784,
+      "lng": -83.2581857,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4290065,
+      "lng": -83.2577501,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4292401,
+      "lng": -83.2592123,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4148704,
+      "lng": -83.2546237,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4294718,
+      "lng": -83.238154,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3647891,
+      "lng": -83.2362616,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4021515,
+      "lng": -83.1796917,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4028176,
+      "lng": -83.1790651,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4020142,
+      "lng": -83.1784662,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.41673,
+      "lng": -83.1796723,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4166877,
+      "lng": -83.1802221,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4164935,
+      "lng": -83.1791492,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4415477,
+      "lng": -83.1996942,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4415512,
+      "lng": -83.1984784,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.431227,
+      "lng": -83.1878501,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.431013,
+      "lng": -83.1867024,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4303451,
+      "lng": -83.1869631,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.430266,
+      "lng": -83.1858542,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4142182,
+      "lng": -83.1693641,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4139172,
+      "lng": -83.169866,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4057975,
+      "lng": -83.1600605,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4054608,
+      "lng": -83.158945,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4043016,
+      "lng": -83.1590482,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4044227,
+      "lng": -83.1418992,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4053126,
+      "lng": -83.1417316,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4053769,
+      "lng": -83.1389919,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4044526,
+      "lng": -83.1400384,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.404742,
+      "lng": -83.1272005,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4047175,
+      "lng": -83.1280234,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.405646,
+      "lng": -83.1276053,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4056456,
+      "lng": -83.126877,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3973076,
+      "lng": -83.1111222,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3978613,
+      "lng": -83.1112576,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4312575,
+      "lng": -83.1602644,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4308499,
+      "lng": -83.1610697,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4314572,
+      "lng": -83.1614799,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.417693,
+      "lng": -83.1602655,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4170161,
+      "lng": -83.1610321,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4168809,
+      "lng": -83.1600616,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4024623,
+      "lng": -83.1590915,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4031911,
+      "lng": -83.1596103,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4026,
+      "lng": -83.1604074,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3884257,
+      "lng": -83.1591669,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3889739,
+      "lng": -83.1589807,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4355861,
+      "lng": -83.1415351,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4347136,
+      "lng": -83.1417141,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4229851,
+      "lng": -83.1409225,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4221209,
+      "lng": -83.1412316,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4101278,
+      "lng": -83.1403666,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4098421,
+      "lng": -83.1401786,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4095387,
+      "lng": -83.1406925,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4099719,
+      "lng": -83.1408626,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3867219,
+      "lng": -83.1402666,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3867287,
+      "lng": -83.1384772,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4178389,
+      "lng": -83.1059378,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4322204,
+      "lng": -83.1157225,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4320939,
+      "lng": -83.1143082,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3332907,
+      "lng": -83.2162605,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3336745,
+      "lng": -83.2153196,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3897315,
+      "lng": -83.1040574,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3875398,
+      "lng": -83.1026327,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3876106,
+      "lng": -83.1014225,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3820746,
+      "lng": -83.0953371,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3826733,
+      "lng": -83.0947821,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3818462,
+      "lng": -83.0920373,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3786371,
+      "lng": -83.0902234,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3792083,
+      "lng": -83.0892079,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3707464,
+      "lng": -83.0849077,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3722232,
+      "lng": -83.0847964,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3680951,
+      "lng": -83.0831031,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3678874,
+      "lng": -83.0818483,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3656285,
+      "lng": -83.0814347,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3520255,
+      "lng": -83.073059,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.351298,
+      "lng": -83.0726282,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3511482,
+      "lng": -83.0712985,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3519199,
+      "lng": -83.0717528,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3589206,
+      "lng": -83.1631396,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3602445,
+      "lng": -83.1386026,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3606914,
+      "lng": -83.1356681,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3615061,
+      "lng": -83.1339647,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.37401,
+      "lng": -83.1517186,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3738647,
+      "lng": -83.1519887,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3741068,
+      "lng": -83.1504206,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3744126,
+      "lng": -83.1507226,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3521588,
+      "lng": -83.1363037,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3567221,
+      "lng": -83.1100658,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3573276,
+      "lng": -83.1088302,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3569601,
+      "lng": -83.1084954,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3568995,
+      "lng": -83.0967812,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3557699,
+      "lng": -83.0959484,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3488749,
+      "lng": -83.0893918,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3486854,
+      "lng": -83.0897623,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3489621,
+      "lng": -83.0884051,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3634931,
+      "lng": -83.0915983,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3636215,
+      "lng": -83.0907481,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3341619,
+      "lng": -83.0976621,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3155785,
+      "lng": -83.1091551,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3151608,
+      "lng": -83.1097459,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3156673,
+      "lng": -83.1103474,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3848183,
+      "lng": -83.2748686,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3849418,
+      "lng": -83.2539426,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3860001,
+      "lng": -83.2533684,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3848149,
+      "lng": -83.1473383,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3851299,
+      "lng": -83.1483701,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3820761,
+      "lng": -83.2398889,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3827558,
+      "lng": -83.2369679,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3826025,
+      "lng": -83.2368897,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3837215,
+      "lng": -83.1785377,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.38335,
+      "lng": -83.1746573,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3848624,
+      "lng": -83.1742264,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3861233,
+      "lng": -83.1597393,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3861578,
+      "lng": -83.1580916,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3847178,
+      "lng": -83.1598677,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3845323,
+      "lng": -83.1568568,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3729196,
+      "lng": -83.1465657,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3726296,
+      "lng": -83.145178,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.367685,
+      "lng": -83.1412165,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3683518,
+      "lng": -83.1401123,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3666605,
+      "lng": -83.1380786,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3666938,
+      "lng": -83.135707,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3564875,
+      "lng": -83.1129333,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3570169,
+      "lng": -83.1119976,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3552141,
+      "lng": -83.110275,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3561588,
+      "lng": -83.1102087,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3562111,
+      "lng": -83.1103973,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3471958,
+      "lng": -83.097887,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3467715,
+      "lng": -83.0961422,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.346036,
+      "lng": -83.0972076,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3460771,
+      "lng": -83.0957767,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3369311,
+      "lng": -83.0918479,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3365745,
+      "lng": -83.0901812,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3226554,
+      "lng": -83.0900182,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3231979,
+      "lng": -83.0893464,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3230322,
+      "lng": -83.0886216,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3223901,
+      "lng": -83.0891208,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.373475,
+      "lng": -83.1090241,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3736831,
+      "lng": -83.1087634,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3730449,
+      "lng": -83.1086399,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3802254,
+      "lng": -83.1022141,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3798494,
+      "lng": -83.102304,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3797938,
+      "lng": -83.1017186,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3866705,
+      "lng": -83.0831046,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3930542,
+      "lng": -83.1215447,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3939522,
+      "lng": -83.1224682,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3928158,
+      "lng": -83.1229675,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3923425,
+      "lng": -83.1217032,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.40284,
+      "lng": -83.136187,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4024461,
+      "lng": -83.1356779,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.2988444,
+      "lng": -83.1223654,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3239225,
+      "lng": -83.1325534,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3254577,
+      "lng": -83.1334762,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3810714,
+      "lng": -83.1692275,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4011441,
+      "lng": -83.2199212,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4153687,
+      "lng": -83.2333109,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4156448,
+      "lng": -83.231615,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4152274,
+      "lng": -83.23071,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4454286,
+      "lng": -83.2004154,
+      "operator": "Southfield Police Department"
+    },
+    {
+      "lat": 42.3324641,
+      "lng": -83.073734,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3338855,
+      "lng": -83.0736013,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3246951,
+      "lng": -83.0828797,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3148986,
+      "lng": -83.0890376,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3138662,
+      "lng": -83.0917203,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3132858,
+      "lng": -83.0904142,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3127641,
+      "lng": -83.0917318,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3023519,
+      "lng": -83.1182674,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3011384,
+      "lng": -83.1187075,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3297274,
+      "lng": -83.1550072,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3307095,
+      "lng": -83.1504231,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3309144,
+      "lng": -83.1445894,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3334123,
+      "lng": -83.1337662,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3345737,
+      "lng": -83.1333971,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3381716,
+      "lng": -83.1257164,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3370494,
+      "lng": -83.1243409,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.336764,
+      "lng": -83.1251105,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.342794,
+      "lng": -83.1147799,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3434469,
+      "lng": -83.1155181,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3474332,
+      "lng": -83.1094214,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3473377,
+      "lng": -83.1095984,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3459689,
+      "lng": -83.1083641,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3435694,
+      "lng": -83.1154034,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3504702,
+      "lng": -83.0966467,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3514975,
+      "lng": -83.0966501,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3515419,
+      "lng": -83.093282,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3527144,
+      "lng": -83.0928557,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3534179,
+      "lng": -83.0873061,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3552945,
+      "lng": -83.0813014,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.364278,
+      "lng": -83.0664388,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3649433,
+      "lng": -83.0671254,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3659048,
+      "lng": -83.0629375,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3734576,
+      "lng": -83.0476914,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3751476,
+      "lng": -83.0466602,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3741686,
+      "lng": -83.0456866,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3776036,
+      "lng": -83.0390341,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3777743,
+      "lng": -83.0358123,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3790241,
+      "lng": -83.0332508,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3802096,
+      "lng": -83.0338877,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3866128,
+      "lng": -83.0206978,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3857869,
+      "lng": -83.0195395,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3855062,
+      "lng": -83.0206885,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3868673,
+      "lng": -83.019828,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3908186,
+      "lng": -83.0064978,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3908242,
+      "lng": -83.0064974,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3920274,
+      "lng": -83.0061949,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3927197,
+      "lng": -82.996365,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3918349,
+      "lng": -82.9962541,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3919586,
+      "lng": -82.995406,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3941119,
+      "lng": -82.9850438,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3961379,
+      "lng": -82.9869087,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3962295,
+      "lng": -82.9872302,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4024414,
+      "lng": -82.9674289,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4040578,
+      "lng": -82.9646216,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4047394,
+      "lng": -82.9595204,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4130109,
+      "lng": -82.943967,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4133435,
+      "lng": -82.9441881,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.413614,
+      "lng": -82.943163,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4163726,
+      "lng": -82.9379051,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4175815,
+      "lng": -82.9375777,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4169568,
+      "lng": -82.9367915,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4180842,
+      "lng": -82.936636,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4194681,
+      "lng": -82.9340509,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.419638,
+      "lng": -82.9339319,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4237759,
+      "lng": -82.9286623,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4245422,
+      "lng": -82.9294177,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4246248,
+      "lng": -82.9279966,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.425526,
+      "lng": -82.9286462,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4306307,
+      "lng": -83.0939057,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.430763,
+      "lng": -83.0952094,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4332401,
+      "lng": -83.0954626,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4334847,
+      "lng": -83.0941967,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4325062,
+      "lng": -83.0961011,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4322358,
+      "lng": -83.1002589,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4424532,
+      "lng": -83.0945124,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4421977,
+      "lng": -83.0956918,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4465354,
+      "lng": -83.0954031,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3508298,
+      "lng": -83.048497,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.350818,
+      "lng": -83.0469244,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3516356,
+      "lng": -83.0474739,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3518165,
+      "lng": -83.0491402,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3598091,
+      "lng": -83.0530198,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3604686,
+      "lng": -83.0548899,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.361563,
+      "lng": -83.0556204,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3616871,
+      "lng": -83.0539667,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3781036,
+      "lng": -83.0631202,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3778307,
+      "lng": -83.0616268,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3786555,
+      "lng": -83.0621807,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3791797,
+      "lng": -83.0640371,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3857963,
+      "lng": -83.0684487,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3859052,
+      "lng": -83.0670151,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4190055,
+      "lng": -83.0877322,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4186983,
+      "lng": -83.0890357,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.404277,
+      "lng": -83.0232745,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4058365,
+      "lng": -83.0230212,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4434901,
+      "lng": -83.005115,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4409963,
+      "lng": -83.0048581,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4418505,
+      "lng": -83.0011754,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4210437,
+      "lng": -82.963167,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4290402,
+      "lng": -82.9574183,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4289611,
+      "lng": -82.9571913,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3381584,
+      "lng": -83.0224557,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3514319,
+      "lng": -82.9951028,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3700093,
+      "lng": -82.9601108,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3699661,
+      "lng": -82.9580965,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3728591,
+      "lng": -82.9440713,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3729618,
+      "lng": -82.9445279,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3735084,
+      "lng": -82.9444245,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3393251,
+      "lng": -83.029166,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3579246,
+      "lng": -83.0084897,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3577465,
+      "lng": -83.0085719,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3575504,
+      "lng": -83.0088567,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3584392,
+      "lng": -83.0092096,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3723143,
+      "lng": -83.0495006,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3735304,
+      "lng": -83.0504778,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.374222,
+      "lng": -83.0509088,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3737666,
+      "lng": -83.0499427,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3931716,
+      "lng": -83.0058959,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3930491,
+      "lng": -83.0048621,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3890677,
+      "lng": -82.9789605,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3897105,
+      "lng": -82.9769888,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3894873,
+      "lng": -82.9750967,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3887574,
+      "lng": -82.9747565,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3872378,
+      "lng": -82.9533647,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3865417,
+      "lng": -82.9534932,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3863077,
+      "lng": -82.9529247,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3864428,
+      "lng": -82.9523329,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4067665,
+      "lng": -82.927633,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4054882,
+      "lng": -82.929568,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3992686,
+      "lng": -82.9487368,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.399531,
+      "lng": -82.9473069,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4048081,
+      "lng": -82.9645565,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4049093,
+      "lng": -82.9642538,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4039866,
+      "lng": -82.9644903,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.404828,
+      "lng": -82.9637574,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4042708,
+      "lng": -82.9662816,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4048328,
+      "lng": -82.997768,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4052352,
+      "lng": -82.9970667,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.404509,
+      "lng": -82.9971204,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4055585,
+      "lng": -82.9981449,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4200244,
+      "lng": -82.9744449,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4207838,
+      "lng": -82.974751,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4202246,
+      "lng": -83.0029605,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4191785,
+      "lng": -83.023842,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4198958,
+      "lng": -83.0235767,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.416773,
+      "lng": -83.0167688,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4093561,
+      "lng": -83.0097178,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4184907,
+      "lng": -83.0827458,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4468512,
+      "lng": -83.0834864,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4395881,
+      "lng": -83.1028819,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4156855,
+      "lng": -83.0614755,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4150817,
+      "lng": -83.0612883,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4156659,
+      "lng": -83.0608639,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4182999,
+      "lng": -83.0544462,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4189346,
+      "lng": -83.053141,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4196486,
+      "lng": -83.0503909,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4409546,
+      "lng": -83.0454369,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4406775,
+      "lng": -83.0432704,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4414268,
+      "lng": -83.0436055,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4409055,
+      "lng": -83.0246334,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4410918,
+      "lng": -83.0238352,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4413955,
+      "lng": -83.0248523,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4419594,
+      "lng": -83.0243628,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3636573,
+      "lng": -83.0914536,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3632112,
+      "lng": -83.0908456,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4085085,
+      "lng": -82.9480618,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3231252,
+      "lng": -83.0673792,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3233535,
+      "lng": -83.0670208,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4035655,
+      "lng": -83.0963858,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.3770323,
+      "lng": -83.0784338,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3319471,
+      "lng": -83.0589616,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.2735083,
+      "lng": -83.1340692,
+      "operator": "River Rouge Police Department"
+    },
+    {
+      "lat": 42.3936814,
+      "lng": -83.0888185,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.3935984,
+      "lng": -83.0892072,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.328209,
+      "lng": -83.0456288,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3263929,
+      "lng": -83.0856805,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3205212,
+      "lng": -83.0832999,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3250833,
+      "lng": -83.056438,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3298984,
+      "lng": -83.0411425,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3299867,
+      "lng": -83.0412102,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3301579,
+      "lng": -83.0413416,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3302311,
+      "lng": -83.0413976,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3302352,
+      "lng": -83.0424095,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3302904,
+      "lng": -83.0422819,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.4448418,
+      "lng": -82.9127391,
+      "operator": "Grosse Pointe Woods Department of Public Safety"
+    },
+    {
+      "lat": 42.4327932,
+      "lng": -82.9220013,
+      "operator": "Grosse Pointe Woods Department of Public Safety"
+    },
+    {
+      "lat": 42.4122633,
+      "lng": -82.9126096,
+      "operator": "Grosse Pointe Farms Department of Public Safety"
+    },
+    {
+      "lat": 42.3753383,
+      "lng": -82.9384508,
+      "operator": "Grosse Pointe Park Department of Public Safety"
+    },
+    {
+      "lat": 42.3753155,
+      "lng": -82.9384308,
+      "operator": "Grosse Pointe Park Department of Public Safety"
+    },
+    {
+      "lat": 42.4165026,
+      "lng": -82.9108066,
+      "operator": "Grosse Pointe Farms Department of Public Safety"
+    },
+    {
+      "lat": 42.4178739,
+      "lng": -82.9105347,
+      "operator": "Grosse Pointe Farms Department of Public Safety"
+    },
+    {
+      "lat": 42.4191553,
+      "lng": -82.9151802,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4196551,
+      "lng": -82.9163805,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4197987,
+      "lng": -82.9167487,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4186369,
+      "lng": -82.915431,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4185779,
+      "lng": -82.9150913,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4462389,
+      "lng": -82.9194815,
+      "operator": "Harper Woods Police Department"
+    },
+    {
+      "lat": 42.4388817,
+      "lng": -82.9349587,
+      "operator": "Harper Woods Police Department"
+    },
+    {
+      "lat": 42.4441059,
+      "lng": -82.9458391,
+      "operator": "Harper Woods Police Department"
+    },
+    {
+      "lat": 42.3963969,
+      "lng": -82.9898646,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3499386,
+      "lng": -83.2745177,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3273827,
+      "lng": -83.2613709,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3380032,
+      "lng": -83.2604668,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3352047,
+      "lng": -83.2352282,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2815207,
+      "lng": -83.2830553,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2711944,
+      "lng": -83.2319069,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.2772875,
+      "lng": -83.2185433,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3426697,
+      "lng": -83.2521489,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3287135,
+      "lng": -83.2403233,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3127826,
+      "lng": -83.2274137,
+      "operator": "University of Michigan-Dearborn Department of Public Safety"
+    },
+    {
+      "lat": 42.31532,
+      "lng": -83.2280396,
+      "operator": "University of Michigan-Dearborn Department of Public Safety"
+    },
+    {
+      "lat": 42.3184206,
+      "lng": -83.2306015,
+      "operator": "University of Michigan-Dearborn Department of Public Safety"
+    },
+    {
+      "lat": 42.3215445,
+      "lng": -83.2331262,
+      "operator": "University of Michigan-Dearborn Department of Public Safety"
+    },
+    {
+      "lat": 42.3265023,
+      "lng": -83.2225205,
+      "operator": "University of Michigan-Dearborn Department of Public Safety"
+    },
+    {
+      "lat": 42.3217449,
+      "lng": -83.2229842,
+      "operator": "University of Michigan-Dearborn Department of Public Safety"
+    },
+    {
+      "lat": 42.3264152,
+      "lng": -83.2871558,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4019157,
+      "lng": -83.0722436,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.3806681,
+      "lng": -82.9424697,
+      "operator": "Grosse Pointe Park Department of Public Safety"
+    },
+    {
+      "lat": 42.3861517,
+      "lng": -82.9275261,
+      "operator": "Grosse Pointe Park Department of Public Safety"
+    },
+    {
+      "lat": 42.3872942,
+      "lng": -82.9924003,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3872926,
+      "lng": -82.9923997,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.2638657,
+      "lng": -83.1717251,
+      "operator": "Lincoln Park Police Department"
+    },
+    {
+      "lat": 42.2651899,
+      "lng": -83.1716868,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2693444,
+      "lng": -83.1805154,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2702576,
+      "lng": -83.1804838,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2749994,
+      "lng": -83.2001241,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2737709,
+      "lng": -83.1941719,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2835574,
+      "lng": -83.1930079,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2818998,
+      "lng": -83.1874167,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2925519,
+      "lng": -83.1789825,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.290045,
+      "lng": -83.1711885,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2877654,
+      "lng": -83.1660724,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2887866,
+      "lng": -83.1667053,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2852487,
+      "lng": -83.1638413,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.2840029,
+      "lng": -83.169343,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.33597,
+      "lng": -83.0600266,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3359769,
+      "lng": -83.0600232,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3271649,
+      "lng": -83.2730478,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3015072,
+      "lng": -83.1980189,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3304038,
+      "lng": -83.0432367,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3304184,
+      "lng": -83.043208,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3326955,
+      "lng": -83.0482955,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3971239,
+      "lng": -83.1089654,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3984672,
+      "lng": -83.1084805,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3975937,
+      "lng": -83.1087943,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.399333,
+      "lng": -83.1108014,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3942151,
+      "lng": -83.1063083,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3945065,
+      "lng": -83.1076006,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3883755,
+      "lng": -83.10155,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3653635,
+      "lng": -83.0800313,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3970881,
+      "lng": -83.068089,
+      "operator": "Hamtramck Police Department"
+    },
+    {
+      "lat": 42.4088992,
+      "lng": -83.0092628,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4430268,
+      "lng": -83.2708034,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.2788926,
+      "lng": -83.1580671,
+      "operator": "Melvindale Police Department"
+    },
+    {
+      "lat": 42.3018694,
+      "lng": -83.1196987,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.2774255,
+      "lng": -83.1568442,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3095014,
+      "lng": -83.2602883,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.310146,
+      "lng": -83.2605263,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4509317,
+      "lng": -82.9143565,
+      "operator": "Saint Clair Shores Police Department"
+    },
+    {
+      "lat": 42.3340673,
+      "lng": -83.0452038,
+      "operator": "Rock Security"
+    },
+    {
+      "lat": 42.3873706,
+      "lng": -82.946618,
+      "operator": "Grosse Pointe Park Department of Public Safety"
+    },
+    {
+      "lat": 42.4263498,
+      "lng": -82.9280343,
+      "operator": "Harper Woods Police Department"
+    },
+    {
+      "lat": 42.4362761,
+      "lng": -82.9517137,
+      "operator": "Harper Woods Police Department"
+    },
+    {
+      "lat": 42.3559984,
+      "lng": -83.2744834,
+      "operator": "Dearborn Heights Police Department"
+    },
+    {
+      "lat": 42.3018334,
+      "lng": -83.2717692,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.2628804,
+      "lng": -83.1725101,
+      "operator": "Lincoln Park Police Department"
+    },
+    {
+      "lat": 42.278209,
+      "lng": -83.214575,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4463811,
+      "lng": -83.1809614,
+      "operator": "Oak Park Police Department"
+    },
+    {
+      "lat": 42.3571502,
+      "lng": -83.2743105,
+      "operator": "Redford Township Police Department"
+    },
+    {
+      "lat": 42.293647,
+      "lng": -83.184246,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3130225,
+      "lng": -83.1951072,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3888708,
+      "lng": -83.1784312,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4166618,
+      "lng": -83.182076,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4199361,
+      "lng": -83.1815506,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4195753,
+      "lng": -83.1801336,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4185525,
+      "lng": -83.180065,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.4183265,
+      "lng": -83.1802626,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3879808,
+      "lng": -83.177523,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3885708,
+      "lng": -83.1597183,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.388066,
+      "lng": -83.1802045,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3343577,
+      "lng": -83.0482686,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.405636,
+      "lng": -83.1600025,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.327153,
+      "lng": -83.2487782,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.2974176,
+      "lng": -83.1265992,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3690339,
+      "lng": -83.0876347,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3534959,
+      "lng": -83.0532204,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.354315,
+      "lng": -83.0537135,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3544368,
+      "lng": -83.0538896,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3664908,
+      "lng": -83.0872486,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3664968,
+      "lng": -83.0872455,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3667232,
+      "lng": -83.0872668,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3691795,
+      "lng": -83.0872442,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3688512,
+      "lng": -83.0881064,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3692527,
+      "lng": -83.0872022,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3652451,
+      "lng": -83.1974042,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3654497,
+      "lng": -83.1983984,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3657614,
+      "lng": -83.1971556,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3877927,
+      "lng": -83.231929,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3337681,
+      "lng": -83.0967591,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.401795,
+      "lng": -83.0643696,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4397821,
+      "lng": -83.1025475,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3775074,
+      "lng": -83.0768971,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3877992,
+      "lng": -83.1786107,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3076214,
+      "lng": -83.2374384,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3025156,
+      "lng": -83.1849165,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3134178,
+      "lng": -83.1602177,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.4174559,
+      "lng": -83.1170822,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.4045365,
+      "lng": -83.108391,
+      "operator": "Highland Park Police Department"
+    },
+    {
+      "lat": 42.3351178,
+      "lng": -83.0591951,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3651917,
+      "lng": -83.2359342,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.3646309,
+      "lng": -83.235838,
+      "operator": "Detroit Police Department"
+    },
+    {
+      "lat": 42.4380061,
+      "lng": -83.1904473,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4377968,
+      "lng": -83.1904628,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4380753,
+      "lng": -83.1902369,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4377929,
+      "lng": -83.1902165,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4058421,
+      "lng": -83.0878762,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3031295,
+      "lng": -83.2576195,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3035519,
+      "lng": -83.2561223,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3658451,
+      "lng": -83.2375307,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3141969,
+      "lng": -83.1997455,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.313667,
+      "lng": -83.2012481,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3127213,
+      "lng": -83.1970572,
+      "operator": "Dearborn Police Department"
+    },
+    {
+      "lat": 42.3811092,
+      "lng": -83.0892744,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3243232,
+      "lng": -83.0678568,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3548908,
+      "lng": -83.2514656,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3097494,
+      "lng": -83.2218495,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.422569,
+      "lng": -83.1412269,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.414575,
+      "lng": -83.2783847,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4319063,
+      "lng": -83.0655736,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4327209,
+      "lng": -83.0675634,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4312586,
+      "lng": -83.0675294,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4312731,
+      "lng": -83.0650052,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3948637,
+      "lng": -82.9221821,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3513521,
+      "lng": -83.0783461,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4087271,
+      "lng": -83.1984201,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.414604,
+      "lng": -83.2513816,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4145978,
+      "lng": -83.251741,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.32028,
+      "lng": -83.0931296,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3196538,
+      "lng": -83.0928609,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3191233,
+      "lng": -83.0924777,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.2844214,
+      "lng": -83.2120243,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3486717,
+      "lng": -83.1050201,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3499736,
+      "lng": -83.1019613,
+      "operator": "Motorola Solutions"
+    },
+    {
+      "lat": 42.3722325,
+      "lng": -82.9442182,
+      "operator": "Unknown"
+    },
+    {
+      "lat": 42.429002,
+      "lng": -83.2783209,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.278797,
+      "lng": -83.2033738,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3484677,
+      "lng": -83.1965226,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3331817,
+      "lng": -83.176331,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3330632,
+      "lng": -83.1764561,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.339332,
+      "lng": -83.0103004,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.2647124,
+      "lng": -83.1536519,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3826916,
+      "lng": -83.096627,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3669934,
+      "lng": -83.0824693,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4394972,
+      "lng": -83.101543,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.439419,
+      "lng": -83.1026806,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3466034,
+      "lng": -83.0369848,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.3266581,
+      "lng": -83.2858016,
+      "operator": "Flock Safety"
+    },
+    {
+      "lat": 42.4291094,
+      "lng": -83.2389322,
+      "operator": "Flock Safety"
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "w-vernor",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "W. Vernor Hwy (Southwest)",
+        "es": "W. Vernor Hwy (Suroeste)",
+        "ar": "شارع ويست فيرنور (الجنوب الغربي)"
+      },
+      "camera_count": 12,
+      "nearest_m": 7,
+      "operators": [
+        "Dearborn Police Department",
+        "Detroit Police Department",
+        "Flock Safety"
+      ]
+    },
+    {
+      "id": "michigan-ave",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "Michigan Ave corridor",
+        "es": "Corredor de Michigan Ave",
+        "ar": "ممر شارع ميشيغان"
+      },
+      "camera_count": 27,
+      "nearest_m": 6,
+      "operators": [
+        "Dearborn Police Department",
+        "Detroit Police Department",
+        "Flock Safety",
+        "Rock Security"
+      ]
+    },
+    {
+      "id": "w-warren",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "W. Warren Ave corridor",
+        "es": "Corredor de W. Warren Ave",
+        "ar": "ممر شارع ويست وارن"
+      },
+      "camera_count": 23,
+      "nearest_m": 8,
+      "operators": [
+        "Dearborn Police Department",
+        "Detroit Police Department",
+        "Flock Safety"
+      ]
+    },
+    {
+      "id": "woodward",
+      "kind": "corridor",
+      "radius_m": 150,
+      "label": {
+        "en": "Woodward Ave corridor",
+        "es": "Corredor de Woodward Ave",
+        "ar": "ممر شارع وودوارد"
+      },
+      "camera_count": 12,
+      "nearest_m": 14,
+      "operators": [
+        "Detroit Police Department",
+        "Highland Park Police Department",
+        "Rock Security"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "7c41c43b74",
+      "event_type": "out_of_state_search",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "Dallas TX PD (sample); Toledo OH PD (sample); Harris County TX SO (sample)",
+      "count": 53,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 53 searches by agencies in other states, out of 420 searches in total. Agencies include: Dallas TX PD (sample), Toledo OH PD (sample), Harris County TX SO (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 53 searches by agencies in other states, out of 420 searches in total. Agencies include: Dallas TX PD (sample), Toledo OH PD (sample), Harris County TX SO (sample).",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 53 searches by agencies in other states, out of 420 searches in total. Agencies include: Dallas TX PD (sample), Toledo OH PD (sample), Harris County TX SO (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "Dallas TX PD (sample)": 21,
+          "Toledo OH PD (sample)": 20,
+          "Harris County TX SO (sample)": 12
+        },
+        "by_month": {
+          "2026-08": 19,
+          "2026-09": 14,
+          "2026-10": 20
+        },
+        "terms": {
+          "TX": 33,
+          "OH": 20
+        },
+        "by_location": {},
+        "networks_searched_median": 2117
+      },
+      "cards": {
+        "en": "data/detroit/cards/en/finding-7c41c43b74.png",
+        "es": "data/detroit/cards/es/finding-7c41c43b74.png",
+        "ar": "data/detroit/cards/ar/finding-7c41c43b74.png"
+      }
+    },
+    {
+      "id": "a68325e44b",
+      "event_type": "no_justification",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "Sample City PD MI; Sample County Sheriff MI; Dallas TX PD (sample); Toledo OH PD (sample); ICE ERO (sample)",
+      "count": 204,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 204 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD MI, Sample County Sheriff MI, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 204 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD MI, Sample County Sheriff MI, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample).",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 204 searches without a clear stated reason or case number, out of 420 searches in total. Agencies include: Sample City PD MI, Sample County Sheriff MI, Dallas TX PD (sample), Toledo OH PD (sample), ICE ERO (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "Sample City PD MI": 118,
+          "Sample County Sheriff MI": 38,
+          "Dallas TX PD (sample)": 12,
+          "Toledo OH PD (sample)": 10,
+          "ICE ERO (sample)": 7,
+          "HSI (sample)": 6,
+          "FBI (sample)": 5,
+          "Harris County TX SO (sample)": 4,
+          "Sample Township PD MI": 4
+        },
+        "by_month": {
+          "2026-08": 64,
+          "2026-09": 65,
+          "2026-10": 75
+        },
+        "terms": {
+          "no case number": 92,
+          "vague reason": 134
+        },
+        "by_location": {},
+        "networks_searched_median": 1820
+      },
+      "cards": {
+        "en": "data/detroit/cards/en/finding-a68325e44b.png",
+        "es": "data/detroit/cards/es/finding-a68325e44b.png",
+        "ar": "data/detroit/cards/ar/finding-a68325e44b.png"
+      }
+    },
+    {
+      "id": "b1ae280896",
+      "event_type": "federal_search",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "FBI (sample)",
+      "count": 9,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 9 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample).",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 9 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample).",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 9 searches by federal agencies, out of 420 searches in total. Agencies include: FBI (sample)."
+      },
+      "breakdown": {
+        "by_agency": {
+          "FBI (sample)": 9
+        },
+        "by_month": {
+          "2026-08": 3,
+          "2026-09": 2,
+          "2026-10": 4
+        },
+        "terms": {
+          "FBI": 9
+        },
+        "by_location": {},
+        "networks_searched_median": 2274
+      },
+      "cards": {
+        "en": "data/detroit/cards/en/finding-b1ae280896.png",
+        "es": "data/detroit/cards/es/finding-b1ae280896.png",
+        "ar": "data/detroit/cards/ar/finding-b1ae280896.png"
+      }
+    },
+    {
+      "id": "ca154c299a",
+      "event_type": "immigration_search",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "SAMPLE_alpr_network_audit.csv",
+      "agency": "ICE ERO (sample); HSI (sample); Sample City PD MI",
+      "count": 28,
+      "total_searches": 420,
+      "date_range": "Aug 1, 2026 – Oct 29, 2026",
+      "summaries": {
+        "en": "From Aug 1, 2026 – Oct 29, 2026, there were 28 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD MI.",
+        "es": "[mock Spanish] From Aug 1, 2026 – Oct 29, 2026, there were 28 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD MI.",
+        "ar": "[mock Arabic] From Aug 1, 2026 – Oct 29, 2026, there were 28 searches that mention immigration enforcement, out of 420 searches in total. Agencies include: ICE ERO (sample), HSI (sample), Sample City PD MI."
+      },
+      "breakdown": {
+        "by_agency": {
+          "ICE ERO (sample)": 18,
+          "HSI (sample)": 9,
+          "Sample City PD MI": 1
+        },
+        "by_month": {
+          "2026-08": 11,
+          "2026-09": 10,
+          "2026-10": 7
+        },
+        "terms": {
+          "ICE": 18,
+          "HSI": 9,
+          "IMMIGRATION": 1
+        },
+        "by_location": {},
+        "networks_searched_median": 2033
+      },
+      "cards": {
+        "en": "data/detroit/cards/en/finding-ca154c299a.png",
+        "es": "data/detroit/cards/es/finding-ca154c299a.png",
+        "ar": "data/detroit/cards/ar/finding-ca154c299a.png"
+      }
+    },
+    {
+      "id": "detroit-flock-2026",
+      "event_type": "alpr_contract",
+      "risk_level": "high",
+      "body": "city-council",
+      "source_file": "",
+      "vendor": "Flock Safety",
+      "amount_usd": "",
+      "agency": "Detroit Police Department",
+      "count": null,
+      "total_searches": null,
+      "date_range": "",
+      "summaries": {
+        "en": "No vote scheduled yet. We're pushing for one.\n\nUnwatched is asking Council to introduce a no-sharing + public audit ordinance. Get alerts when it's on the agenda.",
+        "es": "Todavía no hay votación programada. Estamos empujando para que haya una.\n\nUnwatched le está pidiendo al Concejo que presente una ordenanza de no compartir datos + auditoría pública.",
+        "ar": "لم يُحدَّد موعد للتصويت بعد. نحن ندفع باتجاه ذلك.\n\nتطلب Unwatched من المجلس تقديم قانون يمنع مشاركة البيانات ويُلزم بإجراء تدقيق عام."
+      }
+    }
+  ],
+  "alerts": [
+    {
+      "finding_id": "detroit-flock-2026",
+      "date": null,
+      "days_until": null,
+      "body": "city-council",
+      "event_type": "alpr_contract",
+      "action": "renew_contract",
+      "ask": "oppose",
+      "risk_level": "high",
+      "tba": true,
+      "summaries": {
+        "en": "No vote scheduled yet. We're pushing for one.\n\nUnwatched is asking Council to introduce a no-sharing + public audit ordinance. Get alerts when it's on the agenda.",
+        "es": "Todavía no hay votación programada. Estamos empujando para que haya una.\n\nUnwatched le está pidiendo al Concejo que presente una ordenanza de no compartir datos + auditoría pública. Recibe alertas cuando esté en la agenda.",
+        "ar": "لم يُحدَّد موعد للتصويت بعد. نحن ندفع باتجاه ذلك.\n\nتطلب Unwatched من المجلس تقديم قانون يمنع مشاركة البيانات ويُلزم بإجراء تدقيق عام. احصل على تنبيهات عند إدراجه في جدول الأعمال."
+      }
+    }
+  ],
+  "next_meeting": "2026-11-24",
+  "watch": [
+    {
+      "id": "council-alpr-report",
+      "label": {
+        "en": "Council request for a report on how plate-reader data is used and shared",
+        "es": "Solicitud del concejo de un informe sobre cómo se usan y comparten los datos de las cámaras",
+        "ar": "طلب المجلس تقريراً عن كيفية استخدام بيانات الكاميرات ومشاركتها"
+      },
+      "status": {
+        "en": "Council members requested the report in early 2026. Police say they do not share data with ICE; department policy bars use for immigration enforcement. NOTE: Verify whether this is a written DPD policy or a city ordinance — framing needs confirmation before publishing.",
+        "es": "Miembros del concejo pidieron el informe a principios de 2026. La policía dice que no comparte datos con ICE; su política prohíbe usarlos para control migratorio. NOTA: Verificar si es una política escrita del DPD o una ordenanza municipal.",
+        "ar": "طلب أعضاء المجلس التقرير مطلع 2026. تقول الشرطة إنها لا تشارك البيانات مع ICE، وتمنع سياسة القسم استخدامها لإنفاذ قوانين الهجرة. ملاحظة: تحقق مما إذا كانت هذه سياسة مكتوبة للشرطة أم مرسوماً بلدياً."
+      },
+      "checked": "2026-11-15",
+      "source_name": "Bridge Michigan",
+      "source_url": "https://civicmedia.us/news/2026/02/02/michigan-license-plate-cameras-face-backlash-big-help-or-big-brother",
+      "unverified": true
+    },
+    {
+      "id": "tlaib-federal-funding-bill",
+      "label": {
+        "en": "Federal bill to bar federal funding for Flock-style surveillance",
+        "es": "Proyecto de ley federal para prohibir fondos federales para vigilancia tipo Flock",
+        "ar": "مشروع قانون فيدرالي لمنع التمويل الفيدرالي لمراقبة على غرار Flock"
+      },
+      "status": {
+        "en": "Introduced by Rep. Rashida Tlaib on Oct 14, 2026.",
+        "es": "Presentado por la representante Rashida Tlaib el 14 de octubre de 2026.",
+        "ar": "قدّمته النائبة رشيدة طليب في 14 أكتوبر 2026."
+      },
+      "checked": "2026-11-15",
+      "source_name": "Michigan Advance",
+      "source_url": "https://www.newsfromthestates.com/node/432712",
+      "unverified": true
+    }
+  ],
+  "placement": {
+    "groups": [
+      {
+        "fb_low": 1,
+        "fb_high": 9,
+        "per_10km_road": 0.3,
+        "cameras": 4,
+        "tracts": 9
+      },
+      {
+        "fb_low": 12,
+        "fb_high": 25,
+        "per_10km_road": 0.65,
+        "cameras": 9,
+        "tracts": 9
+      },
+      {
+        "fb_low": 26,
+        "fb_high": 34,
+        "per_10km_road": 0.8,
+        "cameras": 12,
+        "tracts": 9
+      },
+      {
+        "fb_low": 34,
+        "fb_high": 50,
+        "per_10km_road": 0.82,
+        "cameras": 13,
+        "tracts": 9
+      }
+    ],
+    "ratio": 2.73,
+    "acs_year": "SAMPLE",
+    "chart": "data/detroit/cards/placement.png"
+  },
+  "partners": [],
+  "tips": {
+    "email": "unwatchedorg@proton.me"
+  },
+  "voices": {
+    "count": 0,
+    "stances": {},
+    "themes": {},
+    "quotes": []
+  },
+  "call_script": {
+    "en": "Hi, I live in Detroit, MI. I'm calling about license plate reader cameras. Please publish the full list of agencies that can search Detroit's camera data, prohibit any search connected to immigration enforcement in writing, require a case number for every search, and hold a public hearing before any new or renewed contract. Thank you.",
+    "es": "Hola, vivo en Detroit, MI. Llamo por las cámaras lectoras de placas. Por favor publiquen la lista completa de agencias que pueden buscar en los datos de las cámaras de Detroit, prohíban por escrito cualquier búsqueda relacionada con el control migratorio, exijan un número de caso para cada búsqueda y hagan una audiencia pública antes de cualquier contrato nuevo o renovado. Gracias.",
+    "ar": "مرحباً، أنا أسكن في Detroit, MI. أتصل بخصوص كاميرات قراءة لوحات السيارات. أرجو نشر القائمة الكاملة للجهات التي تستطيع البحث في بيانات كاميرات ديترويت، ومنع أي بحث مرتبط بإنفاذ قوانين الهجرة كتابياً، واشتراط رقم قضية لكل عملية بحث، وعقد جلسة استماع علنية قبل أي عقد جديد أو تجديد. شكراً."
+  },
+  "call_script_support": {
+    "en": "Hi, I live in Detroit, MI. I'm calling to support ending the license plate reader camera program. Please vote yes to remove the cameras and delete the data they've collected. Thank you.",
+    "es": "Hola, vivo en Detroit, MI. Llamo para apoyar que se termine el programa de cámaras lectoras de placas. Por favor voten sí para retirar las cámaras y borrar los datos que han recopilado. Gracias.",
+    "ar": "مرحباً، أنا أسكن في Detroit, MI. أتصل لدعم إنهاء برنامج كاميرات قراءة لوحات السيارات. أرجو التصويت بنعم لإزالة الكاميرات وحذف البيانات التي جمعتها. شكراً."
+  },
+  "call_targets": [
+    {
+      "label": {
+        "en": "Council Member Gabriela Santiago-Romero",
+        "es": "Concejal Gabriela Santiago-Romero",
+        "ar": "عضو المجلس غابرييلا سانتياغو-روميرو"
+      },
+      "phone": "3132242450",
+      "email": "CouncilMemberGabriela@detroitmi.gov",
+      "role": "Champion — voted no on 2023 LPR expansion"
+    },
+    {
+      "label": {
+        "en": "Detroit Board of Police Commissioners",
+        "es": "Junta de Comisionados de Policía de Detroit",
+        "ar": "مجلس مفوضي شرطة ديترويت"
+      },
+      "phone": "3135961830",
+      "email": "bopc@detroitmi.gov"
+    },
+    {
+      "label": {
+        "en": "Rep. Rashida Tlaib (district office)",
+        "es": "Rep. Rashida Tlaib (oficina distrital)",
+        "ar": "النائبة رشيدة طليب (مكتب المقاطعة)"
+      },
+      "phone": "3134636220"
+    }
+  ],
+  "cards": {
+    "summary": {
+      "en": "data/detroit/cards/en/summary.png",
+      "es": "data/detroit/cards/es/summary.png",
+      "ar": "data/detroit/cards/ar/summary.png"
+    },
+    "handout": "data/detroit/cards/handout.pdf",
+    "map": "data/detroit/cards/map.png"
+  },
+  "sources": {
+    "cameras": "OpenStreetMap contributors (ODbL) via Overpass; DeFlock mapping",
+    "cameras_as_of": "2026-11-19T00:43:14Z",
+    "records_model": "mock"
+  },
+  "external_map_url": "https://deflock.me/map",
+  "site_url": "",
+  "historical_votes": [
+    {
+      "date": "2024-06-04",
+      "date_display": "Jun 4, 2024",
+      "body": "Detroit City Council",
+      "body_id": "city-council",
+      "title": "$6.25M Flock freeway contract — 100% grant funding",
+      "result": "loss",
+      "summaries": {
+        "en": "Council voted 6-1 to approve a $6.25M grant-funded Flock Safety contract for license plate readers at freeway locations through June 2029. Santiago-Romero was the sole no vote.",
+        "es": "El Concejo votó 6-1 para aprobar un contrato de $6.25M financiado con fondos externos con Flock Safety para lectores de placas en autopistas hasta junio de 2029. Santiago-Romero fue el único voto en contra.",
+        "ar": "صوّت المجلس 6-1 للموافقة على عقد بقيمة 6.25 مليون دولار ممول بمنحة مع Flock Safety لقراء لوحات الأرقام على الطرق السريعة حتى يونيو 2029. كانت سانتياغو-روميرو صوت الرفض الوحيد."
+      },
+      "source": "https://www.bridgedetroit.com/detroit-council-wants-assurance-that-police-data-isnt-shared/",
+      "proposal_coming_soon": false,
+      "notable_no_votes": [
+        "Gabriela Santiago-Romero"
+      ],
+      "proposal_url": "./data/detroit/CCFS_Jun04_2024_Minutes.pdf"
+    },
+    {
+      "date": "2023-09-26",
+      "date_display": "Sep 26, 2023",
+      "body": "Detroit City Council",
+      "body_id": "city-council",
+      "title": "$5M expansion: 100 plate readers with ARPA funds",
+      "result": "loss",
+      "summaries": {
+        "en": "Council voted 7-2 to approve a $5M Motorola Solutions contract for 100 license plate readers at 25 intersections, paid with federal pandemic relief funds. Council Members Gabriela Santiago-Romero and Latisha Johnson voted no.",
+        "es": "El Concejo votó 7-2 para aprobar un contrato de $5M con Motorola Solutions para 100 lectores de placas en 25 intersecciones, pagados con fondos federales de alivio pandémico. Los concejales Santiago-Romero y Johnson votaron en contra.",
+        "ar": "صوّت المجلس 7-2 للموافقة على عقد بقيمة 5 ملايين دولار مع Motorola Solutions لـ 100 قارئ لوحة أرقام في 25 تقاطعاً، ممولة من أموال إغاثة الجائحة الفيدرالية. صوّتت سانتياغو-روميرو وجونسون ضد القرار."
+      },
+      "notable_no_votes": [
+        "Gabriela Santiago-Romero",
+        "Latisha Johnson"
+      ],
+      "source": "https://www.axios.com/local/detroit/2023/09/27/dpd-police-more-license-plate-cameras",
+      "proposal_url": "./data/detroit/LPR_Specification_Report_05182023.pdf"
+    }
+  ]
+}
