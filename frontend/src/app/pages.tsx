@@ -430,6 +430,11 @@ export function HomePage() {
           <img src="./assets/logo-fiu.webp" alt="Florida International University" title="FIU: Florida International University" />
           <img src="./assets/logo-wsu.png" alt="Wayne State University" title="WSU: Wayne State University" />
           <img src="./assets/logo-blocbybloc.png" alt="Block by Bloc" title="Block by Bloc" />
+          {/* Duplicate set for seamless mobile marquee loop */}
+          <img src="./assets/logo-hgo.png" alt="" className="logo-dupe" aria-hidden="true" />
+          <img src="./assets/logo-fiu.webp" alt="" className="logo-dupe" aria-hidden="true" />
+          <img src="./assets/logo-wsu.png" alt="" className="logo-dupe" aria-hidden="true" />
+          <img src="./assets/logo-blocbybloc.png" alt="" className="logo-dupe" aria-hidden="true" />
         </div>
       </section>
 

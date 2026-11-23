@@ -544,6 +544,7 @@
   opacity: 0.85;
   filter: grayscale(20%);
 }
+.logo-dupe { display: none; }
 .home-partners h3 {
   font-size: 13px;
   font-weight: 850;
@@ -2423,6 +2424,24 @@ button.vote-history-title.accordion-toggle:hover {
   .home-partners article > div {
     grid-template-columns: 1fr;
   }
+  .home-partners {
+    overflow: hidden;
+  }
+  .partner-logos {
+    flex-wrap: nowrap;
+    gap: 36px;
+    animation: partner-marquee 14s linear infinite;
+  }
+  .partner-logos:hover {
+    animation-play-state: paused;
+  }
+  .logo-dupe {
+    display: block;
+  }
+  @keyframes partner-marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
   .home-connect {
     padding: 28px 20px;
     border-radius: 20px;
@@ -3682,6 +3701,12 @@ button.vote-history-title.accordion-toggle:hover {
   background-image: radial-gradient(circle, rgb(10 26 54 / 0.10) 1.5px, transparent 1.5px);
   background-size: 28px 28px;
 }
+@media (max-width: 720px) {
+  .home-newsletter-top {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}
 .home-connect .newsletter-signup {
   background: transparent;
   border-color: rgb(247 245 240 / 15%);
@@ -3718,6 +3743,7 @@ button.vote-history-title.accordion-toggle:hover {
 @media (max-width: 720px) {
   .newsletter-signup {
     padding: 28px 20px;
+    margin: 24px 0 20px;
   }
   .newsletter-inner {
     flex-direction: column;
@@ -3725,6 +3751,10 @@ button.vote-history-title.accordion-toggle:hover {
   }
   .newsletter-fields {
     flex-direction: column;
+  }
+  .newsletter-form .button {
+    width: 100%;
+    justify-content: center;
   }
 }
 
@@ -4196,7 +4226,9 @@ a.cs-source:hover { color: rgb(247 245 240 / 70%); }
 }
 
 @media (max-width: 720px) {
-  .ct-screen  { grid-template-columns: 1fr; padding: 44px 24px 28px; }
+  .carousel-terminal { min-height: 0; }
+  .ct-screen  { grid-template-columns: 1fr; padding: 36px 24px 20px; gap: 24px; }
   .ct-right   { text-align: left; min-width: 0; max-width: none; }
-  .carousel-nav { padding: 0 24px 24px; }
+  .ct-source  { font-size: clamp(16px, 4vw, 22px); }
+  .carousel-nav { padding: 0 24px 20px; }
 }
