@@ -3676,6 +3676,12 @@ button.vote-history-title.accordion-toggle:hover {
   margin: 0;
 }
 /* Dark-background variant — when inside home-connect (navy) */
+.home-newsletter-top {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-image: radial-gradient(circle, rgb(10 26 54 / 0.10) 1.5px, transparent 1.5px);
+  background-size: 28px 28px;
+}
 .home-connect .newsletter-signup {
   background: transparent;
   border-color: rgb(247 245 240 / 15%);
@@ -3812,7 +3818,7 @@ button.vote-history-title.accordion-toggle:hover {
 /* ── Story carousel ──────────────────────────────────── */
 /* ── Terminal carousel ───────────────────────────────────────────── */
 .carousel-terminal {
-  background: #fff;
+  background: var(--cream);
   color: #2a7de1;
   font-family: ui-monospace, 'Courier New', Courier, monospace;
   display: flex;

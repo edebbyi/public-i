@@ -349,6 +349,12 @@ export function HomePage() {
         </figure>
       </section>
 
+      <div className="home-newsletter-top">
+        <div className="shell">
+          <NewsletterSignup />
+        </div>
+      </div>
+
       <section className="shell home-why" id="why">
         <header className="home-section-heading">
           <p className="eyebrow">{copy.whyLabel}</p>
