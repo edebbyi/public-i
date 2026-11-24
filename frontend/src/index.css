@@ -3742,15 +3742,28 @@ button.vote-history-title.accordion-toggle:hover {
 }
 @media (max-width: 720px) {
   .newsletter-signup {
-    padding: 28px 20px;
-    margin: 24px 0 20px;
+    padding: 24px 20px;
+    margin: 20px 0 16px;
   }
   .newsletter-inner {
     flex-direction: column;
-    gap: 24px;
+    gap: 20px;
+  }
+  .newsletter-text,
+  .newsletter-form {
+    flex: 0 0 auto;
+    width: 100%;
   }
   .newsletter-fields {
     flex-direction: column;
+  }
+  .newsletter-field {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  .newsletter-field input {
+    width: 100%;
+    box-sizing: border-box;
   }
   .newsletter-form .button {
     width: 100%;
