@@ -11,6 +11,27 @@ export const router = createHashRouter([
         index: true,
         lazy: async () => ({ Component: (await import("./pages")).HomePage }),
       },
+      // Static paths come before :city so that city isn't matched against them.
+      {
+        path: "campuses",
+        lazy: async () => ({ Component: (await import("./CommunityPages")).CampusesPage }),
+      },
+      {
+        path: "partners",
+        lazy: async () => ({ Component: (await import("./CommunityPages")).PartnersPage }),
+      },
+      {
+        path: "toolkit",
+        lazy: async () => ({ Component: (await import("./programs/ToolkitPage")).ToolkitPage }),
+      },
+      {
+        path: "join",
+        lazy: async () => ({ Component: (await import("./programs/JoinPage")).JoinPage }),
+      },
+      {
+        path: "points",
+        lazy: async () => ({ Component: (await import("./programs/PointsPage")).PointsPage }),
+      },
       {
         path: ":city",
         lazy: async () => ({ Component: (await import("./pages")).OverviewPage }),

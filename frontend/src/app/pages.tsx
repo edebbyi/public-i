@@ -419,8 +419,6 @@ export function HomePage() {
             @unwatchedorg ↗
           </a>
         </div>
-        {/* @ts-expect-error — Behold custom element */}
-        <behold-widget feed-id="krm8lIBTanMVT7h8vJ44"></behold-widget>
       </section>
 
       <section className="shell home-partners">
