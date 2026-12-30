@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { PhotoStrip } from "./HomeMedia";
 import { FaFacebook, FaInstagram, FaXTwitter } from "react-icons/fa6";
 import { MdCampaign, MdEmail, MdFactCheck, MdOutlineDescription } from "react-icons/md";
 import { Link, useOutletContext, useParams } from "react-router";
@@ -7,7 +8,6 @@ import type { PublicFeed } from "./types";
 import { AgencyProfile, RecordsExplorer, SearchRecordDetail } from "./RecordsExplorer";
 import type { AppContext } from "./RootLayout";
 import { ShareCard } from "./ShareCard";
-import { NewsletterSignup } from "./NewsletterSignup";
 import { CarouselSection } from "./CarouselSection";
 
 function useApp() {
@@ -45,10 +45,14 @@ const homeCopy = {
     alertsLabel: "Stay connected",
     alertsTitle: "Get vote alerts",
     alertsBody: "Short, useful updates when a camera contract is headed to a public vote.",
-    signal: "Join our Signal channel",
-    whatsapp: "WhatsApp channel",
+    signal: "Join our Signal group",
+    discord: "Join the Discord",
+    substack: "Read the Substack",
+    spotify: "Listen on Spotify",
     emailPrefix: "Prefer email?",
     emailLink: "Get updates",
+    photosLabel: "The team at work!",
+    photosBlurb: "Chapters at work: meetings, council hearings and the cameras themselves.",
   },
   es: {
     heroTitle: "Acabando con la vigilancia masiva.",
@@ -78,10 +82,14 @@ const homeCopy = {
     alertsLabel: "Mantente en contacto",
     alertsTitle: "Recibe alertas de votación",
     alertsBody: "Actualizaciones breves cuando un contrato de cámaras va a votación pública.",
-    signal: "Únete a nuestro canal de Signal",
-    whatsapp: "Canal de WhatsApp",
+    signal: "Únete a nuestro grupo de Signal",
+    discord: "Únete al Discord",
+    substack: "Lee el Substack",
+    spotify: "Escucha en Spotify",
     emailPrefix: "¿Prefieres email?",
     emailLink: "Recibe noticias",
+    photosLabel: "¡El equipo en acción!",
+    photosBlurb: "Los capítulos en acción: reuniones, audiencias municipales y las cámaras mismas.",
   },
   ar: {
     heroTitle: "إنهاء المراقبة الجماعية.",
@@ -110,10 +118,14 @@ const homeCopy = {
     alertsLabel: "ابق على اتصال",
     alertsTitle: "احصل على تنبيهات التصويت",
     alertsBody: "تحديثات قصيرة ومفيدة عندما يُعرض عقد كاميرات للتصويت العام.",
-    signal: "انضم إلى قناة Signal",
-    whatsapp: "قناة WhatsApp",
+    signal: "انضم إلى مجموعة Signal",
+    discord: "انضم إلى Discord",
+    substack: "اقرأ Substack",
+    spotify: "استمع على Spotify",
     emailPrefix: "تفضل البريد الإلكتروني؟",
     emailLink: "احصل على التحديثات",
+    photosLabel: "الفريق أثناء العمل!",
+    photosBlurb: "الفروع أثناء العمل: اجتماعات وجلسات المجلس والكاميرات نفسها.",
   },
   ht: {
     heroTitle: "Fini ak siveyans mas la.",
@@ -143,10 +155,14 @@ const homeCopy = {
     alertsLabel: "Rete konekte",
     alertsTitle: "Resevwa alèt vòt",
     alertsBody: "Mizajou kout lè yon kontra kamera pral nan yon vòt piblik.",
-    signal: "Antre nan chanèl Signal nou",
-    whatsapp: "Chanèl WhatsApp",
+    signal: "Antre nan gwoup Signal nou",
+    discord: "Antre nan Discord la",
+    substack: "Li Substack la",
+    spotify: "Koute sou Spotify",
     emailPrefix: "Ou prefere imèl?",
     emailLink: "Resevwa mizajou",
+    photosLabel: "Ekip la nan travay!",
+    photosBlurb: "Chapit yo nan travay: reyinyon, odyans konsèy ak kamera yo menm.",
   },
 } as const;
 
@@ -351,7 +367,6 @@ export function HomePage() {
 
       <div className="home-newsletter-top">
         <div className="shell">
-          <NewsletterSignup />
         </div>
       </div>
 
@@ -419,8 +434,6 @@ export function HomePage() {
             @unwatchedorg ↗
           </a>
         </div>
-        {/* @ts-expect-error — Behold custom element */}
-        <behold-widget feed-id="krm8lIBTanMVT7h8vJ44"></behold-widget>
       </section>
 
       <section className="shell home-partners">
@@ -445,16 +458,37 @@ export function HomePage() {
           <p>{copy.alertsBody}</p>
         </div>
         <div className="connect-actions">
-          <a className="button light" href="https://signal.org/" rel="noreferrer" target="_blank">
+          <a
+            className="button light"
+            href="https://signal.group/#CjQKIAKqXD1VtFfJfk8RCeeHlGP_7wkizWQgH4vyg4-ggZSlEhD5MZbLrcWA3tMgO0kdk8mC"
+            rel="noreferrer"
+            target="_blank"
+          >
             {copy.signal} ↗
           </a>
           <a
             className="button outline"
-            href="https://www.whatsapp.com/channel/"
+            href="https://discord.gg/mHQ9tw4SV"
             rel="noreferrer"
             target="_blank"
           >
-            {copy.whatsapp} ↗
+            {copy.discord} ↗
+          </a>
+          <a
+            className="button outline"
+            href="https://unwatchedorg.substack.com/"
+            rel="noreferrer"
+            target="_blank"
+          >
+            {copy.substack} ↗
+          </a>
+          <a
+            className="button outline"
+            href="https://open.spotify.com/show/0njhq3GFjlcuebHNbnFomB"
+            rel="noreferrer"
+            target="_blank"
+          >
+            {copy.spotify} ↗
           </a>
           <a className="button outline" href="https://www.facebook.com/share/14xSyN2UcEB/?mibextid=wwXIfr" rel="noreferrer" target="_blank">
             Join our Facebook group ↗
@@ -475,6 +509,7 @@ export function HomePage() {
           </a>
         </nav>
       </section>
+      <PhotoStrip blurb={copy.photosBlurb} heading={copy.photosLabel} />
     </div>
   );
 }
@@ -1097,7 +1132,6 @@ const callPhone = feed.call_targets?.[0]?.phone
       </div>
       {/* ── Newsletter signup ──────────────────────────── */}
       <div className="shell">
-        <NewsletterSignup />
       </div>
 
       <div className="shell">

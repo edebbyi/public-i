@@ -5,6 +5,15 @@ import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useParams } 
 import { fetchCities, type CityMeta } from "./feedData";
 import { isLocale, locales, messages, type Locale } from "./i18n";
 
+// Labels for the two Unwatched pages. Kept here rather than in i18n.ts so that
+// adding them touches nothing the city pages depend on.
+const navLabels: Record<string, { campuses: string; partners: string; points: string; join: string; toolkit: string }> = {
+  en: { campuses: "Campuses", partners: "Partners", points: "Points", join: "Join", toolkit: "Toolkit" },
+  es: { campuses: "Campus", partners: "Aliados", points: "Puntos", join: "Únete", toolkit: "Herramientas" },
+  ar: { campuses: "الجامعات", partners: "الشركاء", points: "النقاط", join: "انضم", toolkit: "الأدوات" },
+  ht: { campuses: "Kanpis", partners: "Patnè", points: "Pwen", join: "Antre", toolkit: "Zouti" },
+};
+
 export type AppContext = {
   locale: Locale;
   t: (typeof messages)["en"];
@@ -18,8 +27,12 @@ export function RootLayout() {
   const location = useLocation();
   const locale = isLocale(params.locale) ? params.locale : "en";
   const t = messages[locale] as (typeof messages)["en"];
-  const cityId = params.city ?? "";
+  // "campuses" and "partners" are Unwatched pages, not cities, so the city
+  // chrome (city picker, section nav, city footer) must not switch on for them.
+  const cityParam = params.city ?? "";
+  const cityId = ["campuses", "partners", "points", "join", "toolkit"].includes(cityParam) ? "" : cityParam;
   const inCity = Boolean(cityId);
+  const nav = navLabels[locale] ?? navLabels.en;
 
   const [cities, setCities] = useState<CityMeta[]>([]);
 
@@ -55,16 +68,23 @@ export function RootLayout() {
           <img src="./assets/logo-unwatched.png" alt="" aria-hidden="true" className="logo-icon" />
           unwatched
         </Link>
-        {inCity && (
-          <nav className="desktop-nav" aria-label="Primary">
-            <NavLink end to={`/${locale}/${cityId}`}>
-              {t.overview}
-            </NavLink>
-            <NavLink to={`/${locale}/${cityId}/map`}>{t.map}</NavLink>
-            <NavLink to={`/${locale}/${cityId}/records`}>{t.records}</NavLink>
-            <NavLink to={`/${locale}/${cityId}/action`}>{t.action}</NavLink>
-          </nav>
-        )}
+        <nav className="desktop-nav" aria-label="Primary">
+          {inCity && (
+            <>
+              <NavLink end to={`/${locale}/${cityId}`}>
+                {t.overview}
+              </NavLink>
+              <NavLink to={`/${locale}/${cityId}/map`}>{t.map}</NavLink>
+              <NavLink to={`/${locale}/${cityId}/records`}>{t.records}</NavLink>
+              <NavLink to={`/${locale}/${cityId}/action`}>{t.action}</NavLink>
+            </>
+          )}
+          <NavLink to={`/${locale}/campuses`}>{nav.campuses}</NavLink>
+          <NavLink to={`/${locale}/partners`}>{nav.partners}</NavLink>
+          <NavLink to={`/${locale}/points`}>{nav.points}</NavLink>
+          <NavLink to={`/${locale}/join`}>{nav.join}</NavLink>
+          <NavLink to={`/${locale}/toolkit`}>{nav.toolkit}</NavLink>
+        </nav>
         <div className="header-selects">
           {inCity && cities.length > 0 && (
             <label className="city-select">
@@ -107,16 +127,25 @@ export function RootLayout() {
           </label>
         </div>
       )}
-      {inCity && (
-        <nav className="mobile-nav shell" aria-label="Section navigation">
-          <NavLink end to={`/${locale}/${cityId}`}>
-            {t.overview}
-          </NavLink>
-          <NavLink to={`/${locale}/${cityId}/map`}>{t.map}</NavLink>
-          <NavLink to={`/${locale}/${cityId}/records`}>{t.records}</NavLink>
-          <NavLink to={`/${locale}/${cityId}/action`}>{t.action}</NavLink>
-        </nav>
-      )}
+      {/* Always rendered: .desktop-nav is hidden on narrow screens, so without
+          this the Unwatched pages would be unreachable on a phone. */}
+      <nav className="mobile-nav shell" aria-label="Section navigation">
+        {inCity && (
+          <>
+            <NavLink end to={`/${locale}/${cityId}`}>
+              {t.overview}
+            </NavLink>
+            <NavLink to={`/${locale}/${cityId}/map`}>{t.map}</NavLink>
+            <NavLink to={`/${locale}/${cityId}/records`}>{t.records}</NavLink>
+            <NavLink to={`/${locale}/${cityId}/action`}>{t.action}</NavLink>
+          </>
+        )}
+        <NavLink to={`/${locale}/campuses`}>{nav.campuses}</NavLink>
+        <NavLink to={`/${locale}/partners`}>{nav.partners}</NavLink>
+        <NavLink to={`/${locale}/points`}>{nav.points}</NavLink>
+        <NavLink to={`/${locale}/join`}>{nav.join}</NavLink>
+        <NavLink to={`/${locale}/toolkit`}>{nav.toolkit}</NavLink>
+      </nav>
       <Outlet context={{ locale, t, cityId, cityName } satisfies AppContext} />
       {inCity ? (
         <footer className="shell site-footer">
