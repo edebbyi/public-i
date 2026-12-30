@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { InstagramGrid, PhotoStrip } from "./HomeMedia";
+import { PhotoStrip } from "./HomeMedia";
 import { FaFacebook, FaInstagram, FaXTwitter } from "react-icons/fa6";
 import { MdCampaign, MdEmail, MdFactCheck, MdOutlineDescription } from "react-icons/md";
 import { Link, useOutletContext, useParams } from "react-router";
@@ -436,7 +436,6 @@ export function HomePage() {
             @unwatchedorg ↗
           </a>
         </div>
-        <InstagramGrid />
       </section>
 
       <section className="shell home-partners">
