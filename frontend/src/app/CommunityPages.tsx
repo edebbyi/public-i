@@ -58,6 +58,26 @@ const CAMPUSES: Entry[] = [
     },
   },
   {
+    name: "Morgan State University",
+    place: "Baltimore, MD",
+    note: {
+      en: "New chapter. Starting with a campus surveillance audit and first records requests.",
+      es: "Capítulo nuevo. Empezando con una auditoría de vigilancia en el campus y las primeras solicitudes de registros.",
+      ar: "فرع جديد. يبدأ بتدقيق المراقبة في الحرم الجامعي وأولى طلبات السجلات.",
+      ht: "Nouvo chapit. N ap kòmanse ak yon odit siveyans sou kanpis la ak premye demann dosye yo.",
+    },
+  },
+  {
+    name: "Western Michigan University",
+    place: "Kalamazoo, MI",
+    note: {
+      en: "New chapter. Mapping local plate readers and tracking the city's contracts.",
+      es: "Capítulo nuevo. Mapeando los lectores de matrículas locales y siguiendo los contratos de la ciudad.",
+      ar: "فرع جديد. رسم خريطة قارئات اللوحات المحلية ومتابعة عقود المدينة.",
+      ht: "Nouvo chapit. N ap kat kamera plak lokal yo epi swiv kontra vil la.",
+    },
+  },
+  {
     name: "University of Miami",
     place: "Miami, FL",
     note: {
@@ -160,7 +180,6 @@ const EXPANDING = [
   "University of Richmond",
   "Brown",
   "Miami of Ohio",
-  "Morgan State",
 ];
 
 function EntryGrid({ items, locale }: { items: Entry[]; locale: keyof typeof copy }) {
