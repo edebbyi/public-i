@@ -8,7 +8,6 @@ import type { PublicFeed } from "./types";
 import { AgencyProfile, RecordsExplorer, SearchRecordDetail } from "./RecordsExplorer";
 import type { AppContext } from "./RootLayout";
 import { ShareCard } from "./ShareCard";
-import { NewsletterSignup } from "./NewsletterSignup";
 import { CarouselSection } from "./CarouselSection";
 
 function useApp() {
@@ -53,7 +52,7 @@ const homeCopy = {
     emailPrefix: "Prefer email?",
     emailLink: "Get updates",
     photosLabel: "The team at work!",
-    photosBlurb: "Chapters at work — meetings, council hearings and the cameras themselves.",
+    photosBlurb: "Chapters at work: meetings, council hearings and the cameras themselves.",
   },
   es: {
     heroTitle: "Acabando con la vigilancia masiva.",
@@ -368,7 +367,6 @@ export function HomePage() {
 
       <div className="home-newsletter-top">
         <div className="shell">
-          <NewsletterSignup />
         </div>
       </div>
 
@@ -1134,7 +1132,6 @@ const callPhone = feed.call_targets?.[0]?.phone
       </div>
       {/* ── Newsletter signup ──────────────────────────── */}
       <div className="shell">
-        <NewsletterSignup />
       </div>
 
       <div className="shell">

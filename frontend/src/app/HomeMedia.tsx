@@ -10,9 +10,9 @@ import { useState } from "react";
    true any more. There is deliberately no Instagram embed here: the home page
    links to @unwatchedorg instead.
 
-   TO ADD OR CHANGE PHOTOS, JUST DROP IN FILES — no code change needed:
+   TO ADD OR CHANGE PHOTOS, JUST DROP IN FILES. No code change needed:
 
-     public/assets/photos/photo-1.jpg … photo-8.jpg
+     public/assets/photos/photo-1.jpg ... photo-12.jpg
 
    A tile whose file isn't there removes itself, so the strip always looks
    finished however many you add, and with none the section stays off the page
@@ -20,7 +20,7 @@ import { useState } from "react";
    fixed box, so nobody loses their head out of a group shot.
    --------------------------------------------------------------------------- */
 
-const PHOTOS = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => `./assets/photos/photo-${n}.jpg`);
+const PHOTOS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((n) => `./assets/photos/photo-${n}.jpg`);
 
 export function PhotoStrip({ heading, blurb }: { heading: string; blurb?: string }) {
   const [broken, setBroken] = useState<Record<string, boolean>>({});

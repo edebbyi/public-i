@@ -10,7 +10,7 @@ import type { AppContext } from "./RootLayout";
    nothing leaves the site.
 
    The four organisations below are the same four already shown on the home
-   page under "In coalition with" — this does not name anyone new.
+   page under "In coalition with". This does not name anyone new.
    --------------------------------------------------------------------------- */
 
 function useApp() {
@@ -22,6 +22,7 @@ type Entry = {
   logo?: string;
   place: string;
   note: Record<string, string>;
+  goal?: Record<string, string>;
 };
 
 const CAMPUSES: Entry[] = [
@@ -30,10 +31,16 @@ const CAMPUSES: Entry[] = [
     logo: "./assets/logo-wsu.png",
     place: "Detroit, MI",
     note: {
-      en: "Our first campus. Working on the city's no-sharing ordinance and plate-reader oversight.",
-      es: "Nuestro primer campus. Trabajando en la ordenanza de no compartir datos y la supervisión de los lectores de placas.",
-      ar: "أول حرم جامعي لنا. نعمل على مرسوم منع مشاركة البيانات والرقابة على قارئات اللوحات.",
-      ht: "Premye kanpis nou. N ap travay sou lwa vil la kont pataj done ak sipèvizyon kamera plak yo.",
+      en: "Our first chapter. Detroit police ran plate searches for ICE after promising they would not, and this is where we found it.",
+      es: "Nuestro primer capítulo. La policía de Detroit hizo búsquedas de matrículas para ICE tras prometer que no lo haría, y aquí lo descubrimos.",
+      ar: "أول فرع لنا. أجرت شرطة ديترويت عمليات بحث عن اللوحات لصالح الهجرة بعد أن وعدت بعدم ذلك، وهنا اكتشفنا الأمر.",
+      ht: "Premye chapit nou. Lapolis Detroit te fè rechèch plak pou ICE apre yo te pwomèt yo pa t ap fè l, se la nou te jwenn sa.",
+    },
+    goal: {
+      en: "Get the no-sharing ordinance passed, with a public log of every search.",
+      es: "Lograr que se apruebe la ordenanza de no compartir datos, con un registro público de cada búsqueda.",
+      ar: "تمرير مرسوم منع المشاركة، مع سجل علني لكل عملية بحث.",
+      ht: "Fè lwa kont pataj la pase, ak yon rejis piblik pou chak rechèch.",
     },
   },
   {
@@ -41,50 +48,83 @@ const CAMPUSES: Entry[] = [
     logo: "./assets/logo-fiu.webp",
     place: "Miami, FL",
     note: {
-      en: "Keeping the Miami-Dade camera suspensions permanent, and watching the state roads ban.",
-      es: "Manteniendo permanentes las suspensiones de cámaras en Miami-Dade y vigilando la prohibición en carreteras estatales.",
-      ar: "الإبقاء على تعليق الكاميرات في ميامي-ديد بشكل دائم، ومتابعة الحظر على الطرق السريعة بالولاية.",
-      ht: "Kenbe sispansyon kamera Miami-Dade yo pou toutan, epi siveye entèdiksyon sou wout eta yo.",
+      en: "Ninety-six cameras ring Westchester, one of Florida's most heavily Latino communities. This chapter got several of them suspended.",
+      es: "Noventa y seis cámaras rodean Westchester, una de las comunidades más latinas de Florida. Este capítulo logró suspender varias.",
+      ar: "ستّ وتسعون كاميرا تُطوّق ويستتشستر، إحدى أكثر مجتمعات فلوريدا كثافة باللاتينيين. أوقف هذا الفرع عدداً منها.",
+      ht: "Katrevensèz kamera antoure Westchester, youn nan kominote ki gen plis Latino nan Florid. Chapit sa a fè sispann plizyè nan yo.",
+    },
+    goal: {
+      en: "Make the Miami-Dade suspensions permanent before the next budget vote.",
+      es: "Hacer permanentes las suspensiones de Miami-Dade antes de la próxima votación del presupuesto.",
+      ar: "جعل تعليق الكاميرات في ميامي-ديد دائماً قبل التصويت على الميزانية القادمة.",
+      ht: "Fè sispansyon Miami-Dade yo vin pèmanan anvan pwochen vòt bidjè a.",
     },
   },
   {
     name: "University of Michigan",
+    logo: "./assets/logo-umich.png",
     place: "Ann Arbor, MI",
     note: {
-      en: "Campus surveillance audit, student privacy policy and records transparency.",
-      es: "Auditoría de vigilancia en el campus, política de privacidad estudiantil y transparencia de registros.",
-      ar: "تدقيق المراقبة في الحرم الجامعي، وسياسة خصوصية الطلاب، وشفافية السجلات.",
-      ht: "Odit siveyans sou kanpis la, politik vi prive elèv yo ak transparans dosye yo.",
+      en: "A big campus with no published list of what watches it. We are building that list from the university's own records.",
+      es: "Un campus grande sin una lista pública de lo que lo vigila. Estamos armando esa lista con los registros de la propia universidad.",
+      ar: "حرم جامعي كبير بلا قائمة معلنة لما يراقبه. نبني تلك القائمة من سجلات الجامعة نفسها.",
+      ht: "Yon gwo kanpis san okenn lis piblik sou sa k ap gade l. N ap bati lis sa a ak dosye inivèsite a li menm.",
+    },
+    goal: {
+      en: "A full camera inventory and a student privacy policy the university has to publish.",
+      es: "Un inventario completo de cámaras y una política de privacidad estudiantil que la universidad deba publicar.",
+      ar: "جرد كامل للكاميرات وسياسة خصوصية للطلاب تُلزم الجامعة بنشرها.",
+      ht: "Yon envantè konplè kamera ak yon politik vi prive elèv inivèsite a dwe pibliye.",
     },
   },
   {
     name: "Morgan State University",
+    logo: "./assets/logo-morgan.png",
     place: "Baltimore, MD",
     note: {
-      en: "New chapter. Starting with a campus surveillance audit and first records requests.",
-      es: "Capítulo nuevo. Empezando con una auditoría de vigilancia en el campus y las primeras solicitudes de registros.",
-      ar: "فرع جديد. يبدأ بتدقيق المراقبة في الحرم الجامعي وأولى طلبات السجلات.",
-      ht: "Nouvo chapit. N ap kòmanse ak yon odit siveyans sou kanpis la ak premye demann dosye yo.",
+      en: "Our newest chapter, in a city that has argued about aerial surveillance longer than most. Starting from the records.",
+      es: "Nuestro capítulo más nuevo, en una ciudad que lleva discutiendo sobre vigilancia aérea más tiempo que la mayoría. Empezamos por los registros.",
+      ar: "أحدث فروعنا، في مدينة تجادل حول المراقبة الجوية منذ وقت أطول من غيرها. نبدأ من السجلات.",
+      ht: "Chapit ki pi nouvo nou an, nan yon vil ki diskite sou siveyans nan syèl la depi pi lontan pase pifò. N ap kòmanse ak dosye yo.",
+    },
+    goal: {
+      en: "First records requests filed and a campus camera count this semester.",
+      es: "Presentar las primeras solicitudes de registros y contar las cámaras del campus este semestre.",
+      ar: "تقديم أولى طلبات السجلات وإحصاء كاميرات الحرم الجامعي هذا الفصل.",
+      ht: "Depoze premye demann dosye yo epi konte kamera kanpis la semès sa a.",
     },
   },
   {
     name: "Western Michigan University",
     place: "Kalamazoo, MI",
     note: {
-      en: "New chapter. Mapping local plate readers and tracking the city's contracts.",
-      es: "Capítulo nuevo. Mapeando los lectores de matrículas locales y siguiendo los contratos de la ciudad.",
-      ar: "فرع جديد. رسم خريطة قارئات اللوحات المحلية ومتابعة عقود المدينة.",
-      ht: "Nouvo chapit. N ap kat kamera plak lokal yo epi swiv kontra vil la.",
+      en: "A smaller city, where one contract covers most of the cameras. That makes it easier to read and easier to change.",
+      es: "Una ciudad más pequeña, donde un solo contrato cubre casi todas las cámaras. Eso lo hace más fácil de leer y de cambiar.",
+      ar: "مدينة أصغر، حيث يغطّي عقد واحد معظم الكاميرات. هذا يجعله أسهل في القراءة وأسهل في التغيير.",
+      ht: "Yon vil pi piti, kote yon sèl kontra kouvri pifò kamera yo. Sa fè l pi fasil pou li epi pi fasil pou chanje.",
+    },
+    goal: {
+      en: "Map every plate reader in Kalamazoo and get the contract terms on the record.",
+      es: "Mapear cada lector de matrículas en Kalamazoo y dejar constancia de los términos del contrato.",
+      ar: "رسم خريطة كل قارئ لوحات في كالامازو وتوثيق بنود العقد علناً.",
+      ht: "Kat chak kamera plak nan Kalamazoo epi mete kondisyon kontra a nan dosye piblik.",
     },
   },
   {
     name: "University of Miami",
+    logo: "./assets/logo-umiami.png",
     place: "Miami, FL",
     note: {
-      en: "Records requests to the university and coalition work across Miami-Dade.",
-      es: "Solicitudes de registros a la universidad y trabajo de coalición en Miami-Dade.",
-      ar: "طلبات السجلات من الجامعة والعمل الائتلافي في ميامي-ديد.",
-      ht: "Demann dosye bay inivèsite a ak travay kowalisyon nan tout Miami-Dade.",
+      en: "A private university, so the public records law does not reach it. We work the county's records instead, alongside FIU.",
+      es: "Una universidad privada, así que la ley de registros públicos no la alcanza. Trabajamos los registros del condado, junto a FIU.",
+      ar: "جامعة خاصة، فقانون السجلات العامة لا يطالها. نعمل على سجلات المقاطعة بدلاً من ذلك، إلى جانب FIU.",
+      ht: "Yon inivèsite prive, kidonk lwa dosye piblik la pa rive sou li. Nou travay sou dosye konte a pito, ansanm ak FIU.",
+    },
+    goal: {
+      en: "Get the county contracts that cover the campus released, and grow the Miami coalition.",
+      es: "Conseguir que se publiquen los contratos del condado que cubren el campus y ampliar la coalición de Miami.",
+      ar: "الحصول على عقود المقاطعة التي تغطي الحرم الجامعي، وتوسيع ائتلاف ميامي.",
+      ht: "Fè yo pibliye kontra konte ki kouvri kanpis la, epi elaji kowalisyon Miami an.",
     },
   },
 ];
@@ -121,10 +161,11 @@ const copy = {
     campusBody:
       "Student chapters auditing campus and city surveillance, filing records requests and bringing people to the votes that decide these contracts.",
     campusMore: "Expanding to",
+    goalLabel: "Goal",
     partnerEyebrow: "In coalition with",
     partnerTitle: "Our partners.",
     partnerBody:
-      "Organisations we work alongside. We share records, tactics and rooms — nobody here is a logo on a page.",
+      "Organisations we work alongside. We share records, tactics and rooms. Nobody here is just a logo on a page.",
     start: "Don't see your school?",
     startBody: "Chapters start with three people and a first meeting. We'll walk you through the rest.",
     startCta: "Start a chapter",
@@ -135,10 +176,11 @@ const copy = {
     campusBody:
       "Capítulos estudiantiles que auditan la vigilancia en el campus y la ciudad, piden registros públicos y llevan gente a las votaciones que deciden estos contratos.",
     campusMore: "Expandiéndonos a",
+    goalLabel: "Objetivo",
     partnerEyebrow: "En coalición con",
     partnerTitle: "Nuestros aliados.",
     partnerBody:
-      "Organizaciones con las que trabajamos. Compartimos registros, tácticas y espacios — aquí nadie es solo un logo.",
+      "Organizaciones con las que trabajamos. Compartimos registros, tácticas y espacios. Aquí nadie es solo un logo.",
     start: "¿No ves tu universidad?",
     startBody: "Un capítulo empieza con tres personas y una primera reunión. Te guiamos con el resto.",
     startCta: "Inicia un capítulo",
@@ -149,10 +191,11 @@ const copy = {
     campusBody:
       "فروع طلابية تدقّق المراقبة في الحرم الجامعي والمدينة، وتقدّم طلبات السجلات، وتحشد الناس قبل التصويت على هذه العقود.",
     campusMore: "نتوسّع إلى",
+    goalLabel: "الهدف",
     partnerEyebrow: "بالائتلاف مع",
     partnerTitle: "شركاؤنا.",
     partnerBody:
-      "منظمات نعمل إلى جانبها. نتبادل السجلات والأساليب والقاعات — لا أحد هنا مجرد شعار على صفحة.",
+      "منظمات نعمل إلى جانبها. نتبادل السجلات والأساليب والقاعات. لا أحد هنا مجرد شعار على صفحة.",
     start: "لا ترى جامعتك؟",
     startBody: "يبدأ الفرع بثلاثة أشخاص واجتماع أول. سنرشدك إلى بقية الخطوات.",
     startCta: "ابدأ فرعاً",
@@ -163,10 +206,11 @@ const copy = {
     campusBody:
       "Chapit elèv k ap odite siveyans sou kanpis la ak nan vil la, mande dosye piblik, epi mennen moun nan vòt ki deside kontra sa yo.",
     campusMore: "N ap elaji nan",
+    goalLabel: "Objektif",
     partnerEyebrow: "An kowalisyon ak",
     partnerTitle: "Patnè nou yo.",
     partnerBody:
-      "Òganizasyon nou travay ansanm avèk yo. Nou pataje dosye, taktik ak sal — pèsonn isit la se pa yon senp logo.",
+      "Òganizasyon nou travay ansanm avèk yo. Nou pataje dosye, taktik ak sal. Pèsonn isit la se pa yon senp logo.",
     start: "Ou pa wè lekòl ou?",
     startBody: "Yon chapit kòmanse ak twa moun ak yon premye reyinyon. N ap gide ou pou rès la.",
     startCta: "Kòmanse yon chapit",
@@ -182,7 +226,15 @@ const EXPANDING = [
   "Miami of Ohio",
 ];
 
-function EntryGrid({ items, locale }: { items: Entry[]; locale: keyof typeof copy }) {
+function EntryGrid({
+  items,
+  locale,
+  goalLabel,
+}: {
+  items: Entry[];
+  locale: keyof typeof copy;
+  goalLabel?: string;
+}) {
   return (
     <div className="community-grid">
       {items.map((item) => (
@@ -198,6 +250,12 @@ function EntryGrid({ items, locale }: { items: Entry[]; locale: keyof typeof cop
             <p className="eyebrow">{item.place}</p>
             <h3>{item.name}</h3>
             <p>{item.note[locale] ?? item.note.en}</p>
+            {item.goal && (
+              <p className="community-goal">
+                <span>{goalLabel}</span>
+                {item.goal[locale] ?? item.goal.en}
+              </p>
+            )}
           </div>
         </article>
       ))}
@@ -218,7 +276,7 @@ export function CampusesPage() {
       </section>
 
       <section className="shell community-section">
-        <EntryGrid items={CAMPUSES} locale={locale as keyof typeof copy} />
+        <EntryGrid goalLabel={c.goalLabel} items={CAMPUSES} locale={locale as keyof typeof copy} />
 
         <p className="eyebrow community-more-label">{c.campusMore}</p>
         <ul className="community-chips">
@@ -232,7 +290,12 @@ export function CampusesPage() {
             <h3>{c.start}</h3>
             <p>{c.startBody}</p>
           </div>
-          <a className="button" href="mailto:unwatchedorg@proton.me">
+          <a
+            className="button"
+            href="https://calendar.app.google/NLgcpH7UTqm2HSf57"
+            rel="noreferrer"
+            target="_blank"
+          >
             {c.startCta}
           </a>
         </aside>
