@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 
 /* ---------------------------------------------------------------------------
-   TeamGate — the "are you team?" door in front of the points page.
+   TeamGate  the "are you team?" door in front of the points page.
 
    Read this before relying on it: this is a doormat, not a lock. The password
    ships inside the JavaScript bundle, so anyone who opens devtools can read
@@ -9,7 +9,7 @@ import { useEffect, useState, type ReactNode } from "react";
    out of the leaderboard. It does not protect anything, and nothing secret
    should ever sit behind it.
 
-   What is stored is a flag saying this browser got in — never the password.
+   What is stored is a flag saying this browser got in  never the password.
    --------------------------------------------------------------------------- */
 
 const PASSWORD = "unwatchedfam2027!";
@@ -116,7 +116,27 @@ export function TeamGate({ children }: { children: ReactNode }) {
         )}
 
         <p className="gate-foot">
-          Genuinely one of us and locked out? It's pinned in <strong>#welcome-and-rules</strong>.
+          Not team yet? Become team:{" "}
+          <a href="https://calendar.app.google/NLgcpH7UTqm2HSf57" rel="noreferrer" target="_blank">
+            book a meeting
+          </a>
+          ,{" "}
+          <a
+            href="https://signal.group/#CjQKIAKqXD1VtFfJfk8RCeeHlGP_7wkizWQgH4vyg4-ggZSlEhD5MZbLrcWA3tMgO0kdk8mC"
+            rel="noreferrer"
+            target="_blank"
+          >
+            join our Signal
+          </a>{" "}
+          or{" "}
+          <a href="https://www.instagram.com/unwatchedorg" rel="noreferrer" target="_blank">
+            DM us on Instagram
+          </a>
+          .
+        </p>
+        <p className="gate-foot gate-foot-quiet">
+          Already one of us and locked out? The password is pinned in{" "}
+          <strong>#welcome-and-rules</strong>.
         </p>
       </div>
     </section>
