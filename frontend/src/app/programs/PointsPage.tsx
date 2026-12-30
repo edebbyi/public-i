@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { TeamGate } from "./TeamGate";
 import {
   AIRTABLE_FORM,
   STANDINGS_URL,
@@ -29,7 +30,7 @@ const FILTERS: { key: Filter; text: string }[] = [
   ...(Object.keys(TRACK_LABEL) as Track[]).map((k) => ({ key: k, text: TRACK_LABEL[k].text })),
 ];
 
-export function PointsPage() {
+function PointsBoard() {
   const [members, setMembers] = useState<Member[]>([]);
   const [updated, setUpdated] = useState("loading…");
   const [failed, setFailed] = useState(false);
@@ -337,5 +338,13 @@ export function PointsPage() {
         </form>
       </section>
     </>
+  );
+}
+
+export function PointsPage() {
+  return (
+    <TeamGate>
+      <PointsBoard />
+    </TeamGate>
   );
 }
