@@ -96,6 +96,7 @@ const CAMPUSES: Entry[] = [
   },
   {
     name: "Western Michigan University",
+    logo: "./assets/logo-wmu.png",
     place: "Kalamazoo, MI",
     note: {
       en: "A smaller city, where one contract covers most of the cameras. That makes it easier to read and easier to change.",
@@ -108,6 +109,23 @@ const CAMPUSES: Entry[] = [
       es: "Mapear cada lector de matrículas en Kalamazoo y dejar constancia de los términos del contrato.",
       ar: "رسم خريطة كل قارئ لوحات في كالامازو وتوثيق بنود العقد علناً.",
       ht: "Kat chak kamera plak nan Kalamazoo epi mete kondisyon kontra a nan dosye piblik.",
+    },
+  },
+  {
+    name: "Grand Valley State University",
+    logo: "./assets/logo-gvsu.png",
+    place: "Allendale, MI",
+    note: {
+      en: "West Michigan's largest public campus, split between Allendale and downtown Grand Rapids. Two separate police forces cover students, so this chapter is asking both what they run.",
+      es: "El campus público más grande del oeste de Michigan, repartido entre Allendale y el centro de Grand Rapids. Dos cuerpos policiales distintos cubren a los estudiantes, así que este capítulo le pregunta a ambos qué utilizan.",
+      ar: "أكبر حرم جامعي حكومي في غرب ميشيغان، موزّع بين ألينديل ووسط غراند رابيدز. يغطي الطلاب جهازا شرطة منفصلان، لذا يسأل هذا الفرع كليهما عمّا يشغّلانه.",
+      ht: "Pi gwo kanpis piblik nan lwès Michigan, separe ant Allendale ak sant vil Grand Rapids. De fòs lapolis diferan kouvri elèv yo, kidonk chapit sa a ap mande tou de kisa yo itilize.",
+    },
+    goal: {
+      en: "A written answer from both departments on what they operate and who they share it with.",
+      es: "Una respuesta por escrito de ambos departamentos sobre qué operan y con quién lo comparten.",
+      ar: "ردّ مكتوب من كلتا الإدارتين عمّا تشغّلانه ومع من تشاركانه.",
+      ht: "Yon repons alekri nan men tou de depatman yo sou sa y ap opere ak ak kiyès yo pataje l.",
     },
   },
   {
