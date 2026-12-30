@@ -5090,3 +5090,38 @@ a.cs-source:hover { color: rgb(247 245 240 / 70%); }
   height: auto;
 }
 
+
+/* ── Campus goal line ──────────────────────────────────────────────────────
+   The chapter's aim, under its description on the Campuses page. */
+
+.community-goal {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  color: var(--navy);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.community-goal span {
+  display: inline-block;
+  margin-right: 7px;
+  color: var(--royal);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* The gate's second line sits quieter than the first. */
+.gate-foot-quiet {
+  margin-top: 8px;
+  opacity: 0.75;
+  font-size: 12px;
+}
+
+.gate-foot a {
+  color: var(--royal);
+  font-weight: 700;
+  text-decoration: underline;
+}
