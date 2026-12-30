@@ -12,7 +12,7 @@ import { useEffect, useState, type ReactNode } from "react";
    What is stored is a flag saying this browser got in  never the password.
    --------------------------------------------------------------------------- */
 
-const PASSWORD = "unwatchedfam2027!";
+const PASSWORD = "unwatchedfamforLYFEEEEE!?";
 const KEY = "unwatched_team";
 
 const WRONG = [
